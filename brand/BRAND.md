@@ -29,10 +29,11 @@ A light finishing grade is one ffmpeg filter, kept in `brand/grade.txt` (vibranc
 - Long-form: Step 5 of longform/PLAYBOOK.md applies it in the final encode of the joined video (the parts stay ungraded).
 
 ## Thumbnails (long-form)
-Every long-form video gets a custom 1280x720 thumbnail from `brand/thumbnail.py` (deep-purple desk with glows, the strongest
-frame pinned like a photo on the right, a yellow outlined hook + white line with a pink underline on the left, logo top-left).
-Hook = a number or 1-2 words + a 1-4 word question; honest to the video, no party names, faces or party colours.
-Set it on YouTube after upload (longform/PLAYBOOK.md Step 5).
+Every long-form video gets a custom 1280x720 thumbnail from `brand/thumbnail.py`, in the big-channel style: one huge subject
+(a sticker cut from the video's strongest frame), 2-4 giant words (white, thick black outline, one word in yellow), a tilted
+hot-pink twist badge, a glowing yellow ring + fat arrow on the key detail, a purple/pink sunburst background, small logo.
+It adds to the title instead of repeating it, and must read at phone size (check the _phone.png preview). Honest to the video;
+no party names, faces or party colours. Set it on YouTube after upload (longform/PLAYBOOK.md Step 5).
 
 ## Everywhere else
 - A small logo bug on screen for the whole video: top-right on long-form (main.js), top-left on Shorts (brand_short.py).

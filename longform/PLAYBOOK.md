@@ -96,16 +96,21 @@ Save `longform/<cycle-id>/plan.md` (topic, title, chapter list, sources, the jok
 3. `bash tools/media_push.sh final.mp4 longform/<cycle-id>/final.mp4` (this also drops the parts of the previous cycle per the rule); it must print 200 + matching size.
 4. Drive: google_drive_upload_file with that raw URL, folder 1yW0TwDvt0Iw0g8PM_g1DFiT8bdzD0MLK, new_name = sanitized title (letters,
    digits, spaces, . _ - only), new_extension mp4. Its result's `file` value is the Zapier hydrate URL.
-5. Thumbnail (every video gets a custom one; a bad thumbnail costs more views than a bad minute):
-   - Hook: BIG = the number or 1-2 words that sell the video (2-12 chars, e.g. "+281 MPs", "₹2 LAKH CR", "DEFEATED"); SMALL =
-     1-4 words, the question/twist (e.g. "WHO ASKED?"). It must match the title's promise, make no claim the video doesn't make,
-     name no party, no faces, no party colours. Write it as two different options in plan.md and pick the stronger.
-   - Frame: pick the strongest single visual from final.mp4 (a chart/hemicycle/stamp at its FINAL value, not mid-animation):
-     grab 3-4 candidates `ffmpeg -ss <t> -i final.mp4 -frames:v 1 -q:v 2 th/f<t>.jpg`, look at them (zoom on any counter to
-     check it shows the final number), choose one.
-   - `python3 brand/thumbnail.py th/<frame>.jpg thumbnail.jpg "BIG" "SMALL"` (1280x720, < 2 MB, crops the subtitle strip,
-     brand layout). LOOK at it: text readable at phone size, nothing cut off, numbers correct, logo crisp. Fix and redo if not.
-   - Save it: copy to `longform/<cycle-id>/thumbnail.jpg` on shorts-videos, commit + push, and check the raw URL
+5. Thumbnail, in the big-channel style (every video gets one; it decides whether anyone clicks). Recipe (brand/thumbnail.py):
+   ONE huge subject (a sticker cut from the best frame), 2-4 GIANT words with one yellow highlight, a pink twist badge,
+   a yellow ring + fat arrow on the detail that matters, a purple/pink sunburst behind. Honest: no claim the video doesn't make,
+   no party names/symbols/colours, no faces.
+   - Words: the thumbnail must NOT repeat the title; it adds the number or the twist. Write 3 options in plan.md, e.g. for
+     "India's Parliament Is Getting 281 New MPs. Who Asked?": `+281|MPs` + tag `50% BIGGER?!` (used), `543 →|824` + `WHO ASKED?`,
+     `50%|BIGGER` + `WHO ASKED?`. Write the text in the caps you want (it's drawn as written; '|' = line break, 2 lines max).
+   - Frame: grab 3-4 candidates from final.mp4 at a chart/hemicycle/stamp at its FINAL value (`ffmpeg -ss <t> -i final.mp4
+     -frames:v 1 -q:v 2 th/f<t>.jpg`; zoom into counters to be sure they show the final number). Note the crop box of the
+     subject and the centre/radius of the detail to circle, in 1920x1080 frame pixels.
+   - Render all 3 options: `python3 brand/thumbnail.py th/<frame>.jpg th/vA.jpg --text "+281|MPs" --hi "+281" --tag "50% BIGGER?!"
+     --crop 330,170,1590,900 --circle 960,690,140` (also writes vA_phone.png, the 320x180 size most viewers see).
+     Put the three phone previews side by side and LOOK: pick the one whose words read instantly at phone size. Check the
+     full size too: nothing cut off, arrow/ring not covering the words or the tag, numbers right, logo crisp. Fix and re-render.
+   - Save the winner: copy to `longform/<cycle-id>/thumbnail.jpg` on shorts-videos, commit + push, and check the raw URL
      `https://raw.githubusercontent.com/Pavan1099/NextWeek/shorts-videos/longform/<cycle-id>/thumbnail.jpg` returns 200.
 6. YouTube: youtube_upload_video with video = that `file` value (NOT the Drive link); title; description = 2-3 sentence summary,
    a CHAPTERS list with timestamps (0:00 Intro, then each chapter's start in the joined video: part offsets + line start
