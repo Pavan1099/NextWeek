@@ -117,7 +117,9 @@ Save `longform/<cycle-id>/plan.md` (topic, title, chapter list, sources, the jok
    times from each part's data/lines.json), a "Sources" list (outlet + date, one per line), and the line "Satire based on reported facts.
    Every claim is sourced above."; tags = 6-8; category_id 25; privacy_status public; other fixed values above.
 7. Thumbnail on YouTube: Zapier youtube_update_video_thumbnail (selected_api YouTubeV4CLIAPI, action upload_video_thumbnail)
-   with video_id = the new video's id and thumbnail = the raw URL above (tested 2026-12-06: the raw GitHub URL works directly).
+   with video_id = the new video's id and thumbnail = the COMMIT-pinned raw URL
+   `https://raw.githubusercontent.com/Pavan1099/NextWeek/$(git rev-parse HEAD)/longform/<cycle-id>/thumbnail.jpg` (the branch URL is
+   cached for minutes and can serve an older image; check the pinned URL returns 200 + the local file size first).
    If it fails, the video stays published: report the error and that Pavan can upload thumbnail.jpg by hand in YouTube Studio.
 8. Log: Zapier google_drive_create_file_from_text in folder 1yW0TwDvt0Iw0g8PM_g1DFiT8bdzD0MLK, title 'published-<YYYY-MM-DD>-longform',
    extension txt: `date | longform | topic | title | YouTube link | thumbnail: set/failed`. Set `published_url` in state.json, commit, push.
