@@ -23,9 +23,11 @@ export function buildShots(script = {}) {
   { const st = shot('S00', 0, 'clipping: parliament votes to make itself bigger, circled', (lt, d, t, st) => {
       K.page();
       const y = lerp(-500, 470, eo(seg(lt, 0, 0.6)));
-      K.clipping(960, y, 1300, 'Parliament votes to make itself bigger', { rot: -0.02, date: 'New Delhi · December 2026', lines: 6, size: 96 });
-      K.tape(420, y - 190, 160, -0.4); K.tape(1500, y - 185, 160, 0.35);
-      const b = w('bigger', 0) - st; K.circleMark(1270, y - 2, 250, 78, seg(lt, b - 0.1, b + 0.5));
+      const h = K.clipping(960, y, 1300, 'Parliament votes to make itself bigger', { rot: 0, date: 'New Delhi · December 2026', lines: 6, size: 96 });
+      K.tape(330, y - h / 2 + 4, 150, -0.5); K.tape(1590, y - h / 2 + 4, 150, 0.45);
+      // circle the word BIGGER on the headline's second row
+      const bx = 350 + measure('ITSELF ', F.head, 96, '700'), bw = measure('BIGGER', F.head, 96, '700'), by = y - h / 2 + 100 + 96 * 1.08 + 96 * 0.45;
+      const b = w('bigger', 0) - st; K.circleMark(bx + bw / 2, by, bw / 2 + 40, 70, seg(lt, b - 0.1, b + 0.5));
     }, { cam: [960, 470], zoom: 0.08 });
     cue(st + 0.5, 'thud', { gain: 0.5 }); cue(w('bigger', 0) - 0.1, 'marker', { dur: 0.6 }); }
 
@@ -33,7 +35,7 @@ export function buildShots(script = {}) {
       K.page(0.01, 8);
       typed('Not a little bigger.', 960, 230, lt, 0.1, 1.0, { align: 'center', size: 60 });
       const f = w('fifty', 1) - st;
-      K.counter(960, 560, 0, 50, seg(lt, f, f + 0.7), { size: 360, font: F.head, suffix: '%', prefix: '+' });
+      K.counter(960, 560, 0, 50, seg(lt, f, f + 0.7), { size: 360, font: F.head, suffix: '%', prefix: '+', color: C.red });
       K.underline(700, 1330, 760, seg(lt, f + 0.7, f + 1.1));
     }); cue(w('fifty', 1) + 0.6, 'marker', { dur: 0.4 }); }
 
@@ -41,7 +43,7 @@ export function buildShots(script = {}) {
       K.page(-0.006, 9);
       const e = w('eight', 2) - st, n = Math.round(lerp(543, 824, eio(seg(lt, e, e + 1.6))));
       K.hemicycle(960, 800, 600, n, { base: 543, rows: 13 });
-      K.counter(960, 690, 543, 824, seg(lt, e, e + 1.6), { size: 150, color: n > 543 ? C.red : C.ink, hideAtZero: false });
+      K.counter(960, 690, 543, 824, seg(lt, e, e + 1.6), { size: 150, color: n > 543 ? C.pink : C.red, hideAtZero: false });
       text('LOK SABHA SEATS', 960, 860, { font: F.head, weight: '700', size: 46, color: C.ink, align: 'center', spacing: 6 });
     }, { cam: [960, 600], zoom: 0.05 }); cue(w('eight', 2), 'marker', { dur: 1.4, gain: 0.7 }); }
 
@@ -65,8 +67,8 @@ export function buildShots(script = {}) {
   { const st = shot('S05', 5, 'more democracy / more traffic', (lt, d, t, st) => {
       K.page(0.006, 12);
       const a = w('democracy', 5) - st, b = w('traffic', 5) - st;
-      K.sticky(600, 460, 'MORE\nDEMOCRACY', { rot: -0.06, s: 1.25, color: C.white });
-      K.sticky(1320, 460, 'MORE\nTRAFFIC', { rot: 0.07, s: 1.25, color: C.hi });
+      K.sticky(600, 460, 'MORE\nDEMOCRACY', { rot: -0.06, s: 1.25, color: C.cyan });
+      K.sticky(1320, 460, 'MORE\nTRAFFIC', { rot: 0.07, s: 1.25, color: C.yellow });
       text('or', 960, 470, { font: F.type, size: 70, color: C.ink, align: 'center', p: seg(lt, a + 0.3, a + 0.6) });
       K.circleMark(600, 460, 250, 240, seg(lt, a - 0.1, a + 0.5), C.red, 7, 3);
       K.circleMark(1320, 460, 250, 240, seg(lt, b - 0.1, b + 0.5), C.red, 7, 5);

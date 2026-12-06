@@ -6,12 +6,12 @@ everything feels hand-made. The jokes live in the framing and the doodles; the f
 Example: `example/` = Part 1 of "India's Parliament Is Getting 281 New MPs. Who Asked?" (4 min 48 s, 45 shots).
 
 ## 1. The look (do not break these)
-- **Palette = the Next Week brand, used on purpose everywhere:** near-black desk `#0C0B0D`, lavender-white paper `#EFEBF1`,
-  ink `#141216`, purple pen `#9A5AA8` (`C.red` — the name is kept, the colour is brand purple), lavender highlighter/stickies
-  `#D9B8E0`, dark-purple folders `#4A2F55`, logo purple `#AB6FB5` (all in `lib.js` `C`). **No party colours ever** (no saffron, green, blue).
+- **Palette = colourful, vibrant, brand-led** (see brand/BRAND.md): deep-purple desk `#160A22` with purple/pink glows, pastel pages
+  that change tint per scene (`K.page(rot, seed)` picks from `PASTEL` by seed), ink `#151018`, vivid purple pen `#8E3FD6` (`C.red` —
+  name kept), pops `C.pink` `C.yellow` `C.cyan` `C.coral` (`POP` list: stickies/folders/pie cycle them), stamps pink. No party colour coding.
 - **Fonts:** Special Elite (`F.type`, typed text), Permanent Marker (`F.marker`, the hand / jokes), Oswald Bold (`F.head`,
   headlines, numbers), Inter Black (`F.cap`, subtitles only). All free (Apache/OFL), in `fonts/`.
-- **Purple pen = the point** (circles, strikes, arrows, ticks, the punchline word). Highlighter = a key phrase. Stamps = a verdict
+- **Purple pen = the point**, pink stamps = verdicts, bright stickies = asides (circles, strikes, arrows, ticks, the punchline word). Highlighter = a key phrase. Stamps = a verdict
   that actually happened (PASSED, DEFEATED, WITHDRAWN) or an ironic label that is clearly a joke (PROBLEM SOLVED).
 - **No real faces, ever.** People are faceless paper-cut silhouettes (`K.person`, `K.crowd`). A label ("GOVT", "OPPN",
   "THE MINISTER") is fine; a drawn likeness of a real person is not. No party symbols or logos.

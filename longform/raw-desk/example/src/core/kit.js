@@ -1,6 +1,6 @@
 // Raw Desk component kit. Every component is a pure function of its arguments (+ NOW for the boil).
 // Coordinates are frame pixels (1920x1080). Progress args (p) run 0..1 so a shot can animate them with seg().
-import { IMG, ctx, C, F, W, H, NOW, clamp, lerp, seg, eo, eob, eio, rnd, TAU, jit, hand, text, measure, sheet, fillAll, circle } from './lib.js';
+import { IMG, POP, ctx, C, F, W, H, NOW, clamp, lerp, seg, eo, eob, eio, rnd, TAU, jit, hand, text, measure, sheet, fillAll, circle } from './lib.js';
 
 // ───────────── backgrounds ─────────────
 const noiseCache = [];
@@ -14,17 +14,22 @@ function noiseTile(k) {
 /** the dark desk: wood-ish streaks + vignette */
 export function desk() {
   fillAll(C.desk);
-  for (let i = 0; i < 26; i++) { ctx.fillStyle = i % 2 ? 'rgba(171,111,181,0.035)' : 'rgba(0,0,0,0.10)'; ctx.fillRect(-400, -400 + i * 75 + rnd(i) * 30, W + 800, 18 + rnd(i + 3) * 40); }
+  const g1 = ctx.createRadialGradient(W * 0.2, H * 0.15, 0, W * 0.2, H * 0.15, W * 0.75); g1.addColorStop(0, 'rgba(142,63,214,0.55)'); g1.addColorStop(1, 'rgba(142,63,214,0)');
+  ctx.fillStyle = g1; ctx.fillRect(-400, -400, W + 800, H + 800);
+  const g2 = ctx.createRadialGradient(W * 0.85, H * 0.9, 0, W * 0.85, H * 0.9, W * 0.6); g2.addColorStop(0, 'rgba(255,62,165,0.35)'); g2.addColorStop(1, 'rgba(255,62,165,0)');
+  ctx.fillStyle = g2; ctx.fillRect(-400, -400, W + 800, H + 800);
+  for (let i = 0; i < 26; i++) { ctx.fillStyle = i % 2 ? 'rgba(255,255,255,0.02)' : 'rgba(0,0,0,0.08)'; ctx.fillRect(-400, -400 + i * 75 + rnd(i) * 30, W + 800, 18 + rnd(i + 3) * 40); }
 }
 /** grain + vignette over the whole frame (main.js calls it after the shot, before subtitles) */
-export function filmGrain(strength = 0.035) {
+export function filmGrain(strength = 0.03) {
   ctx.save(); ctx.globalAlpha = strength; ctx.globalCompositeOperation = 'overlay';
   ctx.imageSmoothingEnabled = false; ctx.drawImage(noiseTile(Math.floor(NOW.t * 4) % 3), 0, 0, W, H); ctx.restore();
   const g = ctx.createRadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 0.95);
-  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.55)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(40,8,60,0.38)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 }
 /** a big sheet of newsprint filling most of the frame (the "page" most shots happen on) */
-export function page(rot = -0.012, seed = 7) { desk(); sheet(W / 2, H / 2, 1760, 980, { rot, seed, torn: 'tblr' }); }
+export const PASTEL = ['#F3E8FF', '#FFF6D6', '#FFE6F3', '#E2FAFF', '#FBF8FF', '#FFE9E6'];   // lavender, butter, pink, sky, white, peach
+export function page(rot = -0.012, seed = 7) { desk(); sheet(W / 2, H / 2, 1760, 980, { rot, seed, torn: 'tblr', color: PASTEL[seed % PASTEL.length] }); }
 
 // ───────────── marks (the hand) ─────────────
 export function circleMark(x, y, rx, ry, p = 1, color = C.red, w = 7, seed = 11) {
@@ -53,7 +58,7 @@ export function tape(x, y, w = 140, rot = 0.3) { ctx.save(); ctx.translate(x, y)
 
 // ───────────── paper things ─────────────
 /** rubber stamp: slams in (scale from 1.7) at p 0→0.25, distressed ink */
-export function stamp(label, x, y, { size = 90, rot = -0.14, p = 1, color = C.red, sub = '' } = {}) {
+export function stamp(label, x, y, { size = 90, rot = -0.14, p = 1, color = C.pink, sub = '' } = {}) {
   if (p <= 0) return;
   const s = lerp(1.7, 1, eob(seg(p, 0, 0.25))), a = clamp(p * 5) * 0.88;
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.globalAlpha = a;
@@ -84,18 +89,20 @@ export function clipping(x, y, w, head, { rot = 0, date = '', seed = 5, p = 1, l
   return h;
 }
 /** kraft file folder with a typed label on the tab */
-export function folder(x, y, label, { rot = 0, w = 420, h = 300, sub = '', p = 1 } = {}) {
+export function folder(x, y, label, { rot = 0, w = 420, h = 300, sub = '', p = 1, color = null } = {}) {
+  const fc = color || [C.kraft, C.pink, '#1FB8D6'][Math.floor(rnd(label.length * 7.7) * 3)];
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
   ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fillRect(-w / 2 + 10, -h / 2 + 14, w, h);
-  ctx.fillStyle = C.kraftDark; ctx.beginPath(); ctx.moveTo(-w / 2, -h / 2); ctx.lineTo(-w / 2 + 30, -h / 2 - 42); ctx.lineTo(-w / 2 + 200, -h / 2 - 42); ctx.lineTo(-w / 2 + 230, -h / 2); ctx.closePath(); ctx.fill();
-  ctx.fillStyle = C.kraft; ctx.fillRect(-w / 2, -h / 2, w, h);
+  ctx.fillStyle = fc; ctx.globalAlpha = 0.75; ctx.beginPath(); ctx.moveTo(-w / 2, -h / 2); ctx.lineTo(-w / 2 + 30, -h / 2 - 42); ctx.lineTo(-w / 2 + 200, -h / 2 - 42); ctx.lineTo(-w / 2 + 230, -h / 2); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 1;
+  ctx.fillStyle = fc; ctx.fillRect(-w / 2, -h / 2, w, h);
   ctx.fillStyle = C.white; ctx.fillRect(-w / 2 + 30, -h / 2 + 34, w - 60, 86);
   text(label, 0, -h / 2 + 77, { font: F.type, size: 34, color: C.ink, align: 'center', p, maxW: w - 80 });
-  if (sub) text(sub, 0, 40, { font: F.marker, size: 44, color: C.brandLight, align: 'center', maxW: w - 50 });
+  if (sub) text(sub, 0, 40, { font: F.marker, size: 44, color: C.white, align: 'center', maxW: w - 50 });
   ctx.restore();
 }
 /** sticky note with marker text (lines split by \n) */
-export function sticky(x, y, str, { rot = 0.05, s = 1, color = C.hi, p = 1 } = {}) {
+export function sticky(x, y, str, { rot = 0.05, s = 1, color = null, p = 1 } = {}) {
+  color = color || POP[Math.floor(rnd(str.length * 3.3 + str.charCodeAt(0)) * POP.length)];
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
   ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fillRect(-150 + 8, -150 + 12, 300, 300);
   ctx.fillStyle = color; ctx.fillRect(-150, -150, 300, 300); ctx.fillStyle = 'rgba(0,0,0,0.06)'; ctx.fillRect(-150, -150, 300, 50);
@@ -140,7 +147,7 @@ export function hemicycle(cx, cy, R, n, { base = n, rows = 11, dot = 0, rIn = 0.
   const shown = Math.floor(seats.length * clamp(show));
   seats.slice(0, shown).forEach(([a, rr], i) => {
     const isNew = i % total >= 0 && rankOf(i, total, base);
-    circle(cx + Math.cos(a) * rr + jit(i, 0.6), cy + Math.sin(a) * rr + jit(i + 7, 0.6), d, isNew ? C.red : C.ink);
+    circle(cx + Math.cos(a) * rr + jit(i, 0.6), cy + Math.sin(a) * rr + jit(i + 7, 0.6), d, isNew ? C.pink : C.red);
   });
 }
 // spread the "new" seats evenly through the chamber (every state grows, so new seats are everywhere)
@@ -156,7 +163,7 @@ export function voteBars(x, y, yes, no, need, p = 1, { scale = 1.6, label = true
     text(name, bx, y + 40, { font: F.type, size: 34, color: C.ink, align: 'center' });
   };
   hand([[x - 260, y], [x + 260, y]], C.ink, 5, 1, 3);
-  bar(x - 110, yes, C.ink, 'YES'); bar(x + 110, no, C.grey, 'NO');
+  bar(x - 110, yes, C.red, 'YES'); bar(x + 110, no, C.pink, 'NO');
   if (need && p > 0.6) {
     const ny = y - need * scale; ctx.setLineDash([18, 12]); hand([[x - 300, ny], [x + 300, ny]], C.red, 5, seg(p, 0.6, 0.9), 9, 0.8); ctx.setLineDash([]);
     if (label) text(`2/3 NEEDED: ${need}`, x + 310, ny, { font: F.marker, size: 40, color: C.red, p: seg(p, 0.75, 1) });
@@ -197,13 +204,13 @@ export function pie(x, y, r, shares, { s = 1, hiIdx = -1 } = {}) {
   let a = -Math.PI / 2; const tot = shares.reduce((p, q) => p + q, 0);
   shares.forEach((v, i) => {
     const b = a + v / tot * TAU; ctx.beginPath(); ctx.moveTo(x, y); ctx.arc(x, y, r * s, a, b); ctx.closePath();
-    ctx.fillStyle = i === hiIdx ? C.red : i % 2 ? C.brandLight : C.white; ctx.fill(); ctx.strokeStyle = C.ink; ctx.lineWidth = 4; ctx.stroke(); a = b;
+    ctx.fillStyle = i === hiIdx ? C.red : [C.red, C.pink, C.yellow, C.cyan, '#C9A2F2', C.coral][i % 6]; ctx.fill(); ctx.strokeStyle = C.ink; ctx.lineWidth = 4; ctx.stroke(); a = b;
   });
 }
 /** a capacity bar: value v against a cap line, both in seats; px per seat */
-export function capBar(x, y, v, cap, { px = 1.3, w = 150, label = '', capLabel = '', over = C.red } = {}) {
+export function capBar(x, y, v, cap, { px = 1.3, w = 150, label = '', capLabel = '', over = C.pink } = {}) {
   const h = v * px, ch = cap * px;
-  ctx.fillStyle = C.inkSoft; ctx.fillRect(x - w / 2, y - Math.min(h, ch), w, Math.min(h, ch));
+  ctx.fillStyle = C.red; ctx.fillRect(x - w / 2, y - Math.min(h, ch), w, Math.min(h, ch));
   if (h > ch) { ctx.fillStyle = over; ctx.fillRect(x - w / 2, y - h, w, h - ch); }
   hand([[x - w, y - ch], [x + w, y - ch]], C.ink, 6, 1, x, 0.8);
   if (capLabel) text(capLabel, x + w + 16, y - ch, { font: F.marker, size: 38, color: C.ink });
@@ -240,11 +247,11 @@ export function clock(x, y, r, p = 0) {
 
 // ───────────── chapter card + source chip ─────────────
 export function chapter(num, title, lt) {
-  fillAll(C.black);
-  text(`CHAPTER ${num}`, W / 2, H / 2 - 90, { font: F.type, size: 44, color: C.faint, align: 'center', p: seg(lt, 0.1, 0.6), spacing: 8 });
+  fillAll(C.black); { const g = ctx.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#3B0F6B'); g.addColorStop(0.6, '#160A22'); g.addColorStop(1, '#5A0F3F'); ctx.fillStyle = g; ctx.fillRect(-400, -400, W + 800, H + 800); }
+  text(`CHAPTER ${num}`, W / 2, H / 2 - 90, { font: F.type, size: 44, color: C.yellow, align: 'center', p: seg(lt, 0.1, 0.6), spacing: 8 });
   text(title.toUpperCase(), W / 2, H / 2 + 20, { font: F.head, weight: '700', size: 130, color: C.white, align: 'center', p: seg(lt, 0.5, 1.3), spacing: 2 });
   const tw = measure(title.toUpperCase(), F.head, 130, '700');
-  underline(W / 2 - tw / 2, W / 2 + tw / 2, H / 2 + 105, seg(lt, 1.2, 1.7), C.brand);
+  underline(W / 2 - tw / 2, W / 2 + tw / 2, H / 2 + 105, seg(lt, 1.2, 1.7), C.pink, 9);
   if (IMG.logo) { ctx.save(); ctx.globalAlpha = seg(lt, 0, 0.4); ctx.drawImage(IMG.logo, W / 2 - 50, 150, 100, 100); ctx.restore(); }
 }
 /** small typed source line, top-left, so viewers can see where a number comes from */
@@ -262,18 +269,19 @@ export function intro(lt, title, { channel = 'NEXT WEEK', kicker = '' } = {}) {
   // faint purple paper texture strips
   for (let i = 0; i < 14; i++) { ctx.fillStyle = i % 2 ? 'rgba(171,111,181,0.035)' : 'rgba(0,0,0,0.25)'; ctx.fillRect(-400, -400 + i * 140 + rnd(i) * 40, W + 800, 30 + rnd(i + 2) * 60); }
   const cx = W / 2, cy = 400, r = 230;
+  { const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, 900); g.addColorStop(0, 'rgba(142,63,214,0.75)'); g.addColorStop(0.45, 'rgba(255,62,165,0.25)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.globalAlpha = seg(lt, 0.1, 0.6); ctx.fillStyle = g; ctx.fillRect(-400, -400, W + 800, H + 800); ctx.globalAlpha = 1; }
   const p = seg(lt, 0.15, 0.55), s = lerp(1.9, 1, eob(p));
   if (lt > 0.15 && IMG.logo) {
     ctx.save(); ctx.globalAlpha = clamp(p * 4); ctx.translate(cx, cy); ctx.rotate(lerp(-0.35, 0, eo(p)) + jit(3, 0.004)); ctx.scale(s, s);
     ctx.drawImage(IMG.logo, -r, -r, r * 2, r * 2); ctx.restore();
   }
   // purple marker ring drawn around the logo, then an ink-splash pulse on impact
-  circleMark(cx, cy, r + 34, r + 30, seg(lt, 0.55, 1.15), C.brand, 9, 77);
+  circleMark(cx, cy, r + 34, r + 30, seg(lt, 0.55, 1.15), C.yellow, 9, 77);
   if (lt > 0.5 && lt < 0.95) { const q = seg(lt, 0.5, 0.95); ctx.save(); ctx.globalAlpha = (1 - q) * 0.6; ctx.strokeStyle = C.brand; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(cx, cy, r + lerp(10, 160, eo(q)), 0, TAU); ctx.stroke(); ctx.restore(); }
   if (kicker) text(kicker.toUpperCase(), cx, 700, { font: F.type, size: 34, color: C.brand, align: 'center', spacing: 8, p: seg(lt, 1.0, 1.5) });
   text(title, cx, 790, { font: F.head, weight: '700', size: 76, color: C.white, align: 'center', p: seg(lt, 1.3, 2.6), maxW: 1700 });
   const tw = Math.min(1700, measure(title, F.head, 76, '700'));
-  underline(cx - tw / 2, cx + tw / 2, 850, seg(lt, 2.6, 3.0), C.brand, 7, 79);
+  underline(cx - tw / 2, cx + tw / 2, 850, seg(lt, 2.6, 3.0), C.pink, 8, 79);
 }
 
 /** small channel bug, top-right (main.js draws it on every shot except the intro and chapter cards) */

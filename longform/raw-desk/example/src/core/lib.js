@@ -11,13 +11,16 @@ export const boil = () => Math.floor(NOW.t * 8);
 
 // Palette: the Next Week brand (logo black + purple) used consciously everywhere. Still no party colours (no saffron, green, blue).
 export const C = {
-  // Next Week brand palette, used on purpose almost everywhere: logo black + logo purple, with lavender paper.
-  desk: '#0C0B0D', deskHi: '#1A1520', paper: '#EFEBF1', paperShade: '#DED5E3', paperEdge: '#C9BDD0', news: '#E7E0EC',
-  ink: '#141216', inkSoft: '#3A3340', grey: '#8E8496', faint: '#BDB3C4',
-  red: '#9A5AA8', redDark: '#7E4D88',            // "red pen" is now the brand-purple pen (kept the name so shots read the same)
-  hi: '#D9B8E0', tape: 'rgba(211,166,220,0.55)', kraft: '#4A2F55', kraftDark: '#33203B', white: '#FAF7FB', black: '#0B0A0C',
+  // Next Week brand, VIBRANT: logo purple leads, backed by bright pops (magenta, yellow, cyan, coral) on deep-purple
+  // and bright-white surfaces. Colours never stand for a party (no saffron-orange/green/party-blue coding).
+  desk: '#160A22', deskHi: '#2A1240', paper: '#FBF8FF', paperShade: '#EDE4F7', paperEdge: '#D6C6E8', news: '#F4EEFB',
+  ink: '#151018', inkSoft: '#3C2F4A', grey: '#9A8AAB', faint: '#C9B8DA',
+  red: '#8E3FD6',                                     // the "pen": vivid brand purple (name kept so shots read the same)
+  redDark: '#6A2BA8', pink: '#FF3EA5', yellow: '#FFD60A', cyan: '#22D3EE', coral: '#FF5A5F',
+  hi: '#FFD60A', tape: 'rgba(255,62,165,0.45)', kraft: '#7B2FD0', kraftDark: '#56209A', white: '#FFFFFF', black: '#0B0712',
   brand: '#AB6FB5', brandDark: '#7E4D88', brandLight: '#D3A6DC',
 };
+export const POP = ['#FFD60A', '#FF3EA5', '#22D3EE', '#C9A2F2', '#FF5A5F'];   // sticky notes, pie slices, folders cycle these
 export const F = { type: 'Elite', marker: 'Marker', head: 'Oswald', cap: 'Inter' };
 
 // ---------- math ----------

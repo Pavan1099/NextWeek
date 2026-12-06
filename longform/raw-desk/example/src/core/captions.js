@@ -37,8 +37,8 @@ export function drawCaption(t) {
   const sp = size * 0.28; c.words.forEach((w) => (w.w = ctx.measureText(w.txt).width));
   const tw = c.words.reduce((a, w) => a + w.w, 0) + sp * (c.words.length - 1), sc = Math.min(1, CAP.maxW / tw);
   ctx.save(); ctx.translate(W / 2, CAP.y); ctx.scale(sc, sc);
-  ctx.fillStyle = 'rgba(10,9,8,0.88)'; ctx.fillRect(-tw / 2 - 26, -size * 0.78, tw + 52, size * 1.56);
+  ctx.fillStyle = 'rgba(40,12,70,0.92)'; ctx.fillRect(-tw / 2 - 26, -size * 0.78, tw + 52, size * 1.56);
   ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; let x = -tw / 2;
-  for (const w of c.words) { ctx.fillStyle = w.hi ? C.brandLight : C.white; ctx.fillText(w.txt, x, 2); x += w.w + sp; }
+  for (const w of c.words) { ctx.fillStyle = w.hi ? C.yellow : C.white; ctx.fillText(w.txt, x, 2); x += w.w + sp; }
   ctx.restore();
 }
