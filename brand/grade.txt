@@ -1,0 +1,1 @@
+colorbalance=rs=0.05:gs=-0.04:bs=0.08:rm=0.02:gm=-0.02:bm=0.03:rh=0.02:gh=0.0:bh=-0.02,eq=contrast=1.07:saturation=0.94:gamma=0.98

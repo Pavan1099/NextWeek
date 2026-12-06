@@ -1,0 +1,325 @@
+{
+ "duration": 292.113,
+ "voice": "bm_george",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "This week, India's Parliament voted to make itself bigger.",
+   "start": 4.4,
+   "end": 7.93
+  },
+  {
+   "i": 1,
+   "text": "Not a little bigger. Fifty percent bigger.",
+   "start": 8.35,
+   "end": 11.042
+  },
+  {
+   "i": 2,
+   "text": "The Lok Sabha would go from five hundred and forty-three seats to eight hundred and twenty-four,",
+   "start": 11.462,
+   "end": 17.102
+  },
+  {
+   "i": 3,
+   "text": "with room in the rulebook for up to eight hundred and fifty.",
+   "start": 17.562,
+   "end": 20.829
+  },
+  {
+   "i": 4,
+   "text": "That's two hundred and eighty-one brand new MPs.",
+   "start": 21.329,
+   "end": 24.712
+  },
+  {
+   "i": 5,
+   "text": "Depending on how you feel about MPs, that is either more democracy, or more traffic.",
+   "start": 25.132,
+   "end": 30.644
+  },
+  {
+   "i": 6,
+   "text": "And the official reason for all of this is women's reservation,",
+   "start": 31.344,
+   "end": 35.294
+  },
+  {
+   "i": 7,
+   "text": "a promise Parliament made back in twenty twenty-three,",
+   "start": 35.354,
+   "end": 38.034
+  },
+  {
+   "i": 8,
+   "text": "and then, very carefully, did not switch on.",
+   "start": 38.464,
+   "end": 41.474
+  },
+  {
+   "i": 9,
+   "text": "So today, let's cut through it. What actually passed, why it failed the first time,",
+   "start": 42.174,
+   "end": 47.324
+  },
+  {
+   "i": 10,
+   "text": "what the maths really does to your state,",
+   "start": 47.664,
+   "end": 49.814
+  },
+  {
+   "i": 11,
+   "text": "and whether the women's quota is finally real, or just very well wrapped.",
+   "start": 50.194,
+   "end": 54.464
+  },
+  {
+   "i": 12,
+   "text": "Chapter one. What just happened.",
+   "start": 55.364,
+   "end": 57.37
+  },
+  {
+   "i": 13,
+   "text": "On November thirtieth, the government brought a package of three bills to the Lok Sabha.",
+   "start": 58.17,
+   "end": 63.365
+  },
+  {
+   "i": 14,
+   "text": "The big one is the Constitution, One Hundred and Thirty-Second Amendment, Bill.",
+   "start": 63.785,
+   "end": 68.742
+  },
+  {
+   "i": 15,
+   "text": "Riding along with it are a new Delimitation Bill, and a bill for the Union Territories.",
+   "start": 68.942,
+   "end": 74.635
+  },
+  {
+   "i": 16,
+   "text": "Delimitation, if you've managed to avoid the word, simply means redrawing constituency boundaries,",
+   "start": 75.135,
+   "end": 81.375
+  },
+  {
+   "i": 17,
+   "text": "and deciding how many seats each state gets.",
+   "start": 81.825,
+   "end": 84.6
+  },
+  {
+   "i": 18,
+   "text": "On December first, the Lok Sabha passed the amendment, three hundred and sixty-three votes to one hundred and sixty-six,",
+   "start": 85.2,
+   "end": 92.58
+  },
+  {
+   "i": 19,
+   "text": "with one lonely abstention, which is the parliamentary version of leaving the group chat on read.",
+   "start": 92.64,
+   "end": 99.26
+  },
+  {
+   "i": 20,
+   "text": "Two days later, after a debate in the Rajya Sabha that ran for about sixteen hours,",
+   "start": 99.96,
+   "end": 105.25
+  },
+  {
+   "i": 21,
+   "text": "the Upper House passed it too, one hundred and seventy-seven to sixty-five.",
+   "start": 105.7,
+   "end": 110.662
+  },
+  {
+   "i": 22,
+   "text": "The opposition had asked for the bill to go to a select committee, where bills go to be studied slowly.",
+   "start": 111.262,
+   "end": 117.635
+  },
+  {
+   "i": 23,
+   "text": "That request was rejected by voice vote, where things go to be decided quickly.",
+   "start": 118.055,
+   "end": 123.416
+  },
+  {
+   "i": 24,
+   "text": "So, is it done? Not quite.",
+   "start": 124.116,
+   "end": 126.074
+  },
+  {
+   "i": 25,
+   "text": "Because this changes how states are represented, it also needs the approval of at least half the state legislatures.",
+   "start": 126.374,
+   "end": 133.673
+  },
+  {
+   "i": 26,
+   "text": "That's fourteen out of twenty-eight.",
+   "start": 133.823,
+   "end": 136.144
+  },
+  {
+   "i": 27,
+   "text": "Then comes the President's signature, and only then is it part of the Constitution.",
+   "start": 136.564,
+   "end": 141.806
+  },
+  {
+   "i": 28,
+   "text": "Chapter two. The April flop.",
+   "start": 142.806,
+   "end": 144.954
+  },
+  {
+   "i": 29,
+   "text": "Here's the part most people have already forgotten. This is the second attempt.",
+   "start": 145.754,
+   "end": 150.906
+  },
+  {
+   "i": 30,
+   "text": "In April this year, the government brought an almost identical idea, the One Hundred and Thirty-First Amendment.",
+   "start": 151.327,
+   "end": 158.441
+  },
+  {
+   "i": 31,
+   "text": "A constitutional amendment needs two-thirds of the members present and voting.",
+   "start": 158.941,
+   "end": 164.004
+  },
+  {
+   "i": 32,
+   "text": "On April seventeenth, five hundred and twenty-eight MPs were present, so the magic number was three hundred and fifty-two.",
+   "start": 164.424,
+   "end": 172.332
+  },
+  {
+   "i": 33,
+   "text": "The bill got two hundred and ninety-eight. It missed by fifty-four votes.",
+   "start": 172.752,
+   "end": 177.399
+  },
+  {
+   "i": 34,
+   "text": "For the first time in about twelve years, the Modi government had failed to pass a constitutional amendment.",
+   "start": 177.999,
+   "end": 184.656
+  },
+  {
+   "i": 35,
+   "text": "Home Minister Amit Shah told the opposition that the women of this country would not forgive them.",
+   "start": 185.356,
+   "end": 191.544
+  },
+  {
+   "i": 36,
+   "text": "The Congress said the government had used, in its words, an unconstitutional trick in the name of women.",
+   "start": 191.844,
+   "end": 198.566
+  },
+  {
+   "i": 37,
+   "text": "So both sides accused each other of hiding behind women,",
+   "start": 199.066,
+   "end": 202.656
+  },
+  {
+   "i": 38,
+   "text": "in a House where, for the record, only seventy-four of the five hundred and forty-three MPs elected in twenty twenty-four are women.",
+   "start": 203.066,
+   "end": 212.066
+  },
+  {
+   "i": 39,
+   "text": "The companion bills were quietly withdrawn, and everyone went home.",
+   "start": 212.766,
+   "end": 217.157
+  },
+  {
+   "i": 40,
+   "text": "Then, between April and November, a few things got fixed.",
+   "start": 217.957,
+   "end": 221.65
+  },
+  {
+   "i": 41,
+   "text": "The April version capped every state assembly at five hundred seats.",
+   "start": 222.05,
+   "end": 226.638
+  },
+  {
+   "i": 42,
+   "text": "Which sounds generous, until you remember that Uttar Pradesh already has four hundred and three,",
+   "start": 227.058,
+   "end": 232.678
+  },
+  {
+   "i": 43,
+   "text": "and four hundred and three plus half is about six hundred and five.",
+   "start": 233.108,
+   "end": 237.161
+  },
+  {
+   "i": 44,
+   "text": "So a plan to grow every state by half would have quietly skipped the biggest one.",
+   "start": 237.581,
+   "end": 242.55
+  },
+  {
+   "i": 45,
+   "text": "The new bill raises the ceiling to six hundred and fifty. Problem solved, by moving the ceiling.",
+   "start": 242.95,
+   "end": 249.062
+  },
+  {
+   "i": 46,
+   "text": "The other change was about fairness between states.",
+   "start": 249.762,
+   "end": 253.081
+  },
+  {
+   "i": 47,
+   "text": "Southern states had worried that seats handed out by population would reward the north and punish them for controlling population growth.",
+   "start": 253.381,
+   "end": 262.115
+  },
+  {
+   "i": 48,
+   "text": "So the new version gives every state and union territory the same fifty percent increase,",
+   "start": 262.515,
+   "end": 268.205
+  },
+  {
+   "i": 49,
+   "text": "and freezes each state's share of the Lok Sabha where it is today, until twenty fifty-one.",
+   "start": 268.645,
+   "end": 274.288
+  },
+  {
+   "i": 50,
+   "text": "Everyone grows, nobody shrinks. In Indian politics, that counts as a peace treaty.",
+   "start": 274.788,
+   "end": 280.583
+  },
+  {
+   "i": 51,
+   "text": "But a bigger pie still has to be cut.",
+   "start": 281.383,
+   "end": 283.8
+  },
+  {
+   "i": 52,
+   "text": "And the maths behind those eight hundred and twenty-four seats tells a rather different story.",
+   "start": 284.1,
+   "end": 289.713
+  }
+ ]
+}
