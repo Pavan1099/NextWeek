@@ -1,0 +1,295 @@
+{
+ "title": "One Vote Split India's Opposition. Who Leads It Now?",
+ "part": 2,
+ "voice": "bm_george",
+ "speed": 1.0,
+ "lead": 0.6,
+ "channel": "Next Week",
+ "outro": 2.0,
+ "gap": 0.42,
+ "music": "desk",
+ "sources": [
+  "Onmanorama / Deccan Herald / South First, 2 Dec 2026: Lok Sabha passed Constitution (132nd Amendment) Bill 363-166 on 1 Dec (353 needed); records released 2 Dec show nine opposition/independent MPs voted Aye (Misa Bharti, Surendra Prasad Yadav, Abhay Kumar Sinha of RJD; Kirti Azad of TMC; Malvinder Kang of AAP; independents incl. Pappu Yadav, Engineer Rashid); Misa Bharti and Pappu Yadav insist they voted No; TMC and AAP moving disqualification petitions",
+  "The Federal (citing Hindustan Times) / Pragativadi / OneIndia, 6 Dec 2026: seven of eight NCP(SP) MPs and three of four RJD MPs voted for the bill; Derek O'Brien said RJD and NCP(SP) kept out of Winter Session strategy talks; senior Congress leader: 'The wounds are still raw'; Bhopal rally (12 Dec) postponed indefinitely; Mamata Banerjee condemned RJD cross-voting",
+  "PRS Legislative Research, Delimitation (Second) Bill 2026: seats +50% per state, Lok Sabha 543 to 824, state shares frozen until 2051, women's reservation linked to delimitation",
+  "The Wire / ThePrint / Outlook, 17 Apr 2026: 131st Amendment Bill defeated 298-230, 352 needed",
+  "Outlook, 29 Nov 2026 / Deccan Herald, 29 Nov 2026: DMK backed revised bill on 28 Nov; Tamil Nadu 39 to 59 seats; Stalin: defeat could cut TN by six to eight seats, 'For us, Tamil Nadu comes first'; Stalin asked what the alternative was; Congress (5 MLAs) left DMK alliance in May 2026 and joined TVK government (CM C. Joseph Vijay) with two ministers",
+  "Outlook, 4 Dec 2026 / Daily Jagran, 4 Dec 2026: Stalin on X called Rahul Gandhi's stand 'sad and shameful'; Rahul Gandhi: 'Patching up with DMK is a difficult thing now'; DMK-led alliance won 38/39 TN seats in 2019 and 39/39 in 2024 (also ECI results)",
+  "Public TV / Bombay Samachar (ANI), 6 Dec 2026: PM Modi in Madurai thanked DMK, cited long-standing differences, accused Congress of calling DMK a traitor",
+  "PTI via Siasat / National Herald / Onmanorama, 2 Dec 2026: Engineer Rashid (jailed since 2019, attended under custody parole) recorded Aye via correction slip; spoke against the bill in debate; his party AIP and brother say he voted against",
+  "The Tribune / ETV Bharat / Punjab Kesari (IANS), 5 Dec 2026: Omar Abdullah said Rashid compromised his principles and helped BJP; Owaisi abstained, 'His abstention benefited BJP'; Owaisi says he is not an INDIA bloc member",
+  "Outlook / The Wire, 13 Jan 2024: Mallikarjun Kharge named INDIA bloc chairperson; Nitish Kumar declined convener role (he rejoined the NDA later that month)",
+  "Election Commission of India, 2024 results: NDA 293, INDIA bloc 234, Congress 99 (52 in 2019); Lok Sabha: Rahul Gandhi Leader of Opposition from June 2024",
+  "The Tribune / Outlook, 3 Dec 2026: Rahul Gandhi alleged 'Rs 1,000 crore-plus' spent and Rs 350 crore for three MPs; named no recipients, gave no documents; 'Not a single Congress person, not one, was bought'; said allies would have to explain their votes",
+  "Avenue Mail / The News Mill (ANI) / Particle, 5-6 Dec 2026: SP MP S P Singh Patel proposed Akhilesh Yadav lead the INDIA bloc; SP MP Chhotelal Singh Kharwar: 'Many are not willing to accept Rahul Gandhi'; Congress MP Sukhdeo Bhagat rejected the pitch, said Congress backs Rahul Gandhi; similar proposals were floated for Mamata Banerjee",
+  "The Federal / Pragativadi, 6 Dec 2026: Winter Session 21-30 December; NCP(SP) says it remains in the alliance",
+  "Deccan Herald, 2 Dec 2026: all 239 BJP MPs who voted backed the bill, all 97 Congress MPs who voted opposed it; TMC and AAP moving disqualification petitions against Kirti Azad and Malvinder Kang",
+  "Daily Jagran, 4 Dec 2026: Rahul Gandhi said the DMK's action is 'fundamentally against the Tamil people'; Daily Scrum / Swarajya (Dec 2026, prior cycle): government aims to apply new map and quota in 2029"
+ ],
+ "lines": [
+  {
+   "text": "Chapter four. The Rahul Gandhi factor.",
+   "gap": 0.8
+  },
+  {
+   "text": "Here's a fun quiz question. Who leads India's opposition alliance?",
+   "hi": [
+    "quiz"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "Officially, since January twenty twenty-four, its chairperson has been the Congress president, Mallikarjun Kharge.",
+   "hi": [
+    "Kharge"
+   ]
+  },
+  {
+   "text": "But the face most people picture is Rahul Gandhi, Leader of the Opposition in the Lok Sabha since June twenty twenty-four.",
+   "hi": [
+    "Rahul",
+    "Gandhi"
+   ]
+  },
+  {
+   "text": "And his case is a real one. In twenty nineteen, the Congress won fifty-two seats. In twenty twenty-four, it won ninety-nine.",
+   "hi": [
+    "ninety-nine"
+   ]
+  },
+  {
+   "text": "The alliance as a whole won two hundred and thirty-four, enough to deny the BJP a majority on its own.",
+   "hi": [
+    "thirty-four"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "No other opposition party comes close to the Congress in size, and that is the Congress's main argument for leading."
+  },
+  {
+   "text": "But the alliance doesn't run on seat counts alone. It runs on trust between parties that compete with each other in their own states.",
+   "hi": [
+    "trust"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "And after the delimitation vote, Rahul Gandhi's response was not exactly built for trust."
+  },
+  {
+   "text": "At a press conference on December the third, he said the allies who broke ranks would have to explain themselves.",
+   "hi": [
+    "explain"
+   ]
+  },
+  {
+   "text": "And he made a very large allegation.",
+   "gap": 0.4
+  },
+  {
+   "text": "He alleged that more than one thousand crore rupees were spent on bribes, threats and promises to win the vote,",
+   "hi": [
+    "thousand",
+    "crore"
+   ]
+  },
+  {
+   "text": "including, he said, three hundred and fifty crore for three MPs.",
+   "hi": [
+    "fifty",
+    "crore"
+   ]
+  },
+  {
+   "text": "He named no one, and offered no documents. It remains an allegation, and it has not been proven.",
+   "hi": [
+    "allegation"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "He also said that not a single Congress MP was bought, and the records do show every Congress MP who voted, voted no.",
+   "hi": [
+    "no"
+   ],
+   "gap": 0.5
+  },
+  {
+   "text": "For the record, the BJP's discipline was just as perfect. All two hundred and thirty-nine of its MPs who voted said yes.",
+   "hi": [
+    "thirty-nine"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "So the two biggest parties both voted exactly as told. It was the smaller ones that made it interesting.",
+   "gap": 0.9
+  },
+  {
+   "text": "Within days, the leadership question was out in the open."
+  },
+  {
+   "text": "A Samajwadi Party MP proposed that Akhilesh Yadav should lead the alliance instead.",
+   "hi": [
+    "Akhilesh"
+   ]
+  },
+  {
+   "text": "Another SP MP went further. Many are not willing to accept Rahul Gandhi, he said.",
+   "gap": 0.5
+  },
+  {
+   "text": "The Congress replied that it has a national reach, regional parties are strong only in their own pockets, and it stands behind Rahul Gandhi."
+  },
+  {
+   "text": "It also pointed out that similar suggestions had been floated before, for Mamata Banerjee.",
+   "hi": [
+    "Mamata"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "So, as of this week, the alliance has one official chairperson, one Leader of the Opposition, and at least two suggested replacements.",
+   "hi": [
+    "two"
+   ],
+   "gap": 0.5
+  },
+  {
+   "text": "What it does not have is a single list of who is still a member.",
+   "hi": [
+    "member"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "To be fair to Rahul Gandhi, holding together dozens of parties that fight each other at home would test anyone."
+  },
+  {
+   "text": "The alliance lost its first choice for convener, Nitish Kumar, months before the twenty twenty-four election, when he went back to the BJP's side.",
+   "hi": [
+    "Nitish"
+   ]
+  },
+  {
+   "text": "But to be fair to his critics too, the DMK split began over two ministerial berths in Tamil Nadu, long before anyone voted on delimitation.",
+   "hi": [
+    "two"
+   ],
+   "gap": 0.5
+  },
+  {
+   "text": "Stalin says Rahul Gandhi is targeting the DMK to cover up his own failure. Rahul Gandhi says the DMK's move is against the Tamil people."
+  },
+  {
+   "text": "Both stories can be partly true. That is usually how alliances end.",
+   "gap": 1.0
+  },
+  {
+   "text": "Chapter five. What happens next.",
+   "gap": 0.8
+  },
+  {
+   "text": "The bill itself still has a road ahead. It needs approval from at least fourteen of India's twenty-eight state legislatures,",
+   "hi": [
+    "fourteen"
+   ]
+  },
+  {
+   "text": "then the President's assent, and then a Delimitation Commission to redraw the map, with drafts, objections and hearings.",
+   "gap": 0.4
+  },
+  {
+   "text": "For the alliance, the next test is the Winter Session of Parliament, from the twenty-first to the thirtieth of December.",
+   "hi": [
+    "twenty-first"
+   ]
+  },
+  {
+   "text": "Its strategy talks are going ahead without the RJD and the NCP Sharad Pawar, even though the NCP Sharad Pawar says it is still in the alliance.",
+   "hi": [
+    "still"
+   ],
+   "gap": 0.5
+  },
+  {
+   "text": "Then there are the disqualification petitions. The Trinamool and AAP want their own MPs who voted yes removed from the House.",
+   "hi": [
+    "disqualification"
+   ]
+  },
+  {
+   "text": "That decision goes to the Speaker, and these cases can take a long time.",
+   "gap": 0.5
+  },
+  {
+   "text": "And then there's the question of who's in and who's out. Rahul Gandhi says the alliance will decide whether the two parties can stay.",
+   "hi": [
+    "in",
+    "out"
+   ]
+  },
+  {
+   "text": "And looming over all of it is twenty twenty-nine, when the next general election is due,",
+   "hi": [
+    "twenty-nine"
+   ]
+  },
+  {
+   "text": "which the government hopes will be fought on the new, bigger map, with a third of seats reserved for women.",
+   "hi": [
+    "bigger",
+    "map"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "So, a quick recap.",
+   "gap": 0.3
+  },
+  {
+   "text": "The government lost this vote in April, and won it in December, with help from parties that had promised to stop it.",
+   "hi": [
+    "April",
+    "December"
+   ]
+  },
+  {
+   "text": "Tamil Nadu's oldest alliance broke over ministers, then over maps.",
+   "hi": [
+    "maps"
+   ]
+  },
+  {
+   "text": "Nine MPs were recorded voting yes, and several say they pressed no."
+  },
+  {
+   "text": "And the alliance's leadership question, which everyone had politely ignored, is now being asked out loud.",
+   "hi": [
+    "out",
+    "loud"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "Parliament just voted to make itself fifty percent bigger.",
+   "hi": [
+    "bigger"
+   ],
+   "gap": 0.4
+  },
+  {
+   "text": "The opposition's problem is the opposite. It needs to find out whether it still fits in one room.",
+   "hi": [
+    "one",
+    "room"
+   ],
+   "gap": 1.0
+  },
+  {
+   "text": "This was Next Week.",
+   "gap": 0.4
+  }
+ ]
+}

@@ -64,6 +64,10 @@ Example: `example/` = Part 1 of "India's Parliament Is Getting 281 New MPs. Who 
 seats past `base` in red) · `voteBars(x, y, yes, no, need, p, {scale, w})` (with the 2/3 line) · `capBar(x, y, v, cap, {px, label, capLabel})`
 · `pie(x, y, r, shares, {s})` · `stateGrid(x, y, n, ticked, p, {cols, size})` (28 states).
 **People & doodles** `person(x, y, s, color)` · `crowd(x, y, cols, rows, {s, mark, p, gap})` · `snail` · `phone(x, y, s, msg, seen)` · `clock(x, y, r, p)` · `signature(x, y, w, p)`.
+**Added Dec 2026** `roundTable(cx, cy, rx, ry, seats[{tag, color, out}], {p, label})` (alliance meeting; `out` slides a seat away) · `bigKey(x, y, s, p)`
+· `voteConsole(x, y, s, {lit: 'AYE'|'NO'|'ABSTAIN', litP, title})` · `post(x, y, w, handle, body, {p, size, date})` (social post card, no logos) · `bingo(x, y, cells, {mark, markP, title})`
+· `stopSign(x, y, r, label, {crack, sub})` · `dotGrid(x, y, n, {cols, r, gap, on, onColor})` (seats) · `bandage(x, y, rot, p)` · `bigChair(x, y, s, label)` · `banner(x, y, w, h, label, {tear})`.
+`card()` row spacing now scales with `size` (big quote text no longer overlaps).
 **Chrome** `source(text, alpha)` (draw after resetting the transform; shots.js has a `SRC` map that does it for you).
 New topic → new doodles in the same hand: ink/red `hand()` lines, typed labels, paper. Add them to kit.js and document them here.
 

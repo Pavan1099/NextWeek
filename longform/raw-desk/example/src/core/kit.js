@@ -114,8 +114,9 @@ export function card(x, y, w, h, title, rows = [], { rot = 0, seed = 9, p = 1, s
   sheet(x, y, w, h, { rot, seed, torn: '', color: C.white, lines: true });
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
   ctx.fillStyle = 'rgba(171,111,181,0.7)'; ctx.fillRect(-w / 2, -h / 2 + 62, w, 3);
-  text(title, -w / 2 + 34, -h / 2 + 36, { font: F.head, weight: '700', size: 36, color: C.ink, p: clamp(p * 3) });
-  rows.forEach((r, i) => text(r, -w / 2 + 34, -h / 2 + 108 + i * 52, { font: F.type, size, color: C.ink, p: clamp(p * rows.length - i) }));
+  text(title, -w / 2 + 34, -h / 2 + 34, { font: F.head, weight: '700', size: Math.max(36, Math.min(46, size * 0.72)), color: C.ink, p: clamp(p * 3) });
+  const gap = Math.max(52, size * 1.22), y0 = -h / 2 + 62 + Math.max(46, size * 0.95);
+  rows.forEach((r, i) => text(r, -w / 2 + 34, y0 + i * gap, { font: F.type, size, color: C.ink, p: clamp(p * rows.length - i) }));
   ctx.restore();
 }
 /** torn calendar page */
@@ -286,3 +287,122 @@ export function intro(lt, title, { channel = 'NEXT WEEK', kicker = '' } = {}) {
 
 /** small channel bug, top-right (main.js draws it on every shot except the intro and chapter cards) */
 export function bug(a = 0.85) { if (!IMG.logo || a <= 0) return; ctx.save(); ctx.globalAlpha = a; ctx.drawImage(IMG.logo, W - 128, 34, 88, 88); ctx.restore(); }
+
+// ───────────── added for 2026-12-07 "One Vote Split India's Opposition" ─────────────
+/** a round meeting table seen from above-ish, with faceless people around it. seats: [{tag, color, out}] ; out 0..1 slides a chair away */
+export function roundTable(cx, cy, rx, ry, seats, { p = 1, label = '' } = {}) {
+  const n = seats.length;
+  seats.forEach((s, i) => {
+    const a = -Math.PI / 2 + (i / n) * TAU, o = eo(clamp(s.out || 0)), k = 1.32 + o * 0.9;
+    if (Math.sin(a) < 0) seatAt(cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k, s, i, p, o, true);
+  });
+  ctx.save(); ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.ellipse(cx + 10, cy + 16, rx, ry, 0, 0, TAU); ctx.fill();
+  ctx.fillStyle = C.kraft; ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, 0, 0, TAU); ctx.fill(); ctx.restore();
+  const pts = []; for (let i = 0; i <= 40; i++) { const a = i / 40 * TAU; pts.push([cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]); } hand(pts, C.ink, 5, 1, 4401, 1.2);
+  if (label) text(label, cx, cy, { font: F.head, weight: '700', size: 56, color: C.white, align: 'center', spacing: 3 });
+  seats.forEach((s, i) => {
+    const a = -Math.PI / 2 + (i / n) * TAU, o = eo(clamp(s.out || 0)), k = 1.32 + o * 0.9;
+    if (Math.sin(a) >= 0) seatAt(cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k, s, i, p, o);
+  });
+}
+function seatAt(x, y, s, i, p, o, top = false) {
+  if (clamp(p * 8 - i * 0.6) <= 0) return;
+  ctx.save(); ctx.globalAlpha = clamp(p * 8 - i * 0.6) * (1 - o * 0.35);
+  person(x, y, 1.45, s.color || C.inkSoft, i * 13);
+  if (s.tag) { const ty = top ? y - 190 : y + 62, w = measure(s.tag, F.head, 40, '700') + 28; ctx.fillStyle = C.white; ctx.fillRect(x - w / 2, ty, w, 54); ctx.strokeStyle = C.ink; ctx.lineWidth = 3; ctx.strokeRect(x - w / 2, ty, w, 54);
+    text(s.tag, x, ty + 28, { font: F.head, weight: '700', size: 40, color: C.ink, align: 'center' }); }
+  ctx.restore();
+}
+/** a big hand-drawn key */
+export function bigKey(x, y, s = 1, p = 1, color = C.yellow) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.globalAlpha = clamp(p * 3);
+  ctx.fillStyle = color; ctx.beginPath(); ctx.arc(-160, 0, 90, 0, TAU); ctx.fill(); ctx.fillRect(-90, -26, 330, 52); ctx.fillRect(170, 0, 30, 80); ctx.fillRect(110, 0, 30, 60);
+  ctx.fillStyle = C.desk; ctx.beginPath(); ctx.arc(-160, 0, 38, 0, TAU); ctx.fill(); ctx.restore();
+  const pts = []; for (let i = 0; i <= 30; i++) { const a = i / 30 * TAU; pts.push([x + (-160 + Math.cos(a) * 90) * s, y + Math.sin(a) * 90 * s]); } hand(pts, C.ink, 5, p, 4501, 1.2);
+}
+/** voting console with three buttons; lit = 'AYE' | 'NO' | 'ABSTAIN' | '' ; press 0..1 animates a finger-dot on `press` button */
+export function voteConsole(x, y, s = 1, { lit = '', litP = 1, title = 'DIVISION' } = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fillRect(-330 + 12, -220 + 16, 660, 440);
+  ctx.fillStyle = '#2A1240'; ctx.beginPath(); ctx.roundRect(-330, -220, 660, 440, 30); ctx.fill(); ctx.strokeStyle = C.ink; ctx.lineWidth = 6; ctx.stroke();
+  text(title, 0, -170, { font: F.head, weight: '700', size: 40, color: C.brandLight, align: 'center', spacing: 6 });
+  [['AYE', -200, C.red], ['NO', 0, C.pink], ['ABSTAIN', 200, C.cyan]].forEach(([lab, bx, col]) => {
+    const on = lab === lit ? litP : 0;
+    if (on > 0) { const g = ctx.createRadialGradient(bx, 10, 0, bx, 10, 150); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.globalAlpha = on * 0.8; ctx.fillStyle = g; ctx.fillRect(bx - 150, -140, 300, 300); ctx.globalAlpha = 1; }
+    ctx.fillStyle = on > 0.5 ? col : '#4A2A66'; ctx.beginPath(); ctx.arc(bx, 10, 78, 0, TAU); ctx.fill(); ctx.strokeStyle = on > 0.5 ? C.white : col; ctx.lineWidth = 8; ctx.stroke();
+    text(lab, bx, 150, { font: F.head, weight: '700', size: lab.length > 4 ? 38 : 48, color: C.white, align: 'center', spacing: 3 });
+  });
+  ctx.restore();
+}
+/** a social-media style post card (no logos): handle line + big text */
+export function post(x, y, w, handle, body, { p = 1, rot = 0, size = 52, date = '' } = {}) {
+  const lines = body.split('\n'), h = 150 + lines.length * size * 1.25 + (date ? 40 : 0);
+  sheet(x, y, w, h, { rot, seed: 61, torn: '', color: C.white });
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  ctx.fillStyle = C.red; ctx.beginPath(); ctx.arc(-w / 2 + 70, -h / 2 + 70, 34, 0, TAU); ctx.fill();
+  text(handle, -w / 2 + 125, -h / 2 + 70, { font: F.head, weight: '700', size: 40, color: C.ink });
+  lines.forEach((l, i) => text(l, -w / 2 + 50, -h / 2 + 160 + i * size * 1.25, { font: F.type, size, color: C.ink, p: clamp(p * lines.length - i) }));
+  if (date) text(date, -w / 2 + 50, h / 2 - 34, { font: F.type, size: 26, color: C.grey });
+  ctx.restore();
+}
+/** bingo card 3x3; cells = labels; mark = index to circle at markP */
+export function bingo(x, y, cells, { mark = -1, markP = 0, size = 230, title = 'BINGO' } = {}) {
+  const w = size * 3 + 60, h = size * 3 + 150;
+  sheet(x, y, w, h, { seed: 71, torn: '', color: C.white });
+  text(title, x, y - h / 2 + 60, { font: F.head, weight: '700', size: 64, color: C.red, align: 'center', spacing: 10 });
+  cells.forEach((c, i) => {
+    const cx = x + ((i % 3) - 1) * size, cy = y - h / 2 + 130 + Math.floor(i / 3) * size + size / 2;
+    ctx.fillStyle = [C.yellow, C.cyan, '#C9A2F2', C.pink, C.coral][i % 5]; ctx.globalAlpha = 0.45; ctx.fillRect(cx - size / 2 + 6, cy - size / 2 + 6, size - 12, size - 12); ctx.globalAlpha = 1;
+    const ls = c.split('\n'); ls.forEach((l, k) => text(l, cx, cy + (k - (ls.length - 1) / 2) * 36, { font: F.type, size: 30, color: C.ink, align: 'center', maxW: size - 24 }));
+    if (i === mark) circleMark(cx, cy, size * 0.46, size * 0.44, markP, C.red, 9, 4701);
+  });
+}
+/** STOP sign (octagon), with an optional crack */
+export function stopSign(x, y, r, label = 'STOP', { crack = 0, sub = '' } = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(Math.PI / 8);
+  ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); for (let i = 0; i < 8; i++) ctx.lineTo(12 + Math.cos(i * TAU / 8) * r, 16 + Math.sin(i * TAU / 8) * r); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = C.pink; ctx.beginPath(); for (let i = 0; i < 8; i++) ctx.lineTo(Math.cos(i * TAU / 8) * r, Math.sin(i * TAU / 8) * r); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = C.white; ctx.lineWidth = r * 0.06; ctx.beginPath(); for (let i = 0; i < 8; i++) ctx.lineTo(Math.cos(i * TAU / 8) * r * 0.9, Math.sin(i * TAU / 8) * r * 0.9); ctx.closePath(); ctx.stroke();
+  ctx.restore();
+  text(label, x, y + (sub ? -r * 0.1 : 0), { font: F.head, weight: '700', size: r * 0.5, color: C.white, align: 'center', spacing: 4 });
+  if (sub) text(sub, x, y + r * 0.35, { font: F.type, size: r * 0.14, color: C.white, align: 'center' });
+  if (crack > 0) hand([[x - r * 0.2, y - r * 1.0], [x + r * 0.05, y - r * 0.45], [x - r * 0.15, y - r * 0.1], [x + r * 0.2, y + r * 0.35], [x - r * 0.05, y + r * 1.0]], C.ink, 9, crack, 4801, 2);
+}
+/** grid of seat dots; first `on` dots in onColor */
+export function dotGrid(x, y, n, { cols = 10, r = 18, gap = 48, color = C.faint, on = 0, onColor = C.red, p = 1 } = {}) {
+  const rows = Math.ceil(n / cols), shown = Math.floor(n * clamp(p));
+  for (let i = 0; i < shown; i++) { const cx = x + (i % cols - (cols - 1) / 2) * gap, cy = y + (Math.floor(i / cols) - (rows - 1) / 2) * gap; circle(cx, cy, r, i < on ? onColor : color); }
+}
+/** a sticking plaster */
+export function bandage(x, y, rot = 0.4, p = 1, w = 300) {
+  if (p <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(lerp(1.4, 1, eob(clamp(p))), lerp(1.4, 1, eob(clamp(p)))); ctx.globalAlpha = clamp(p * 4);
+  ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.beginPath(); ctx.roundRect(-w / 2 + 6, -45 + 8, w, 90, 45); ctx.fill();
+  ctx.fillStyle = '#FFC9A8'; ctx.beginPath(); ctx.roundRect(-w / 2, -45, w, 90, 45); ctx.fill();
+  ctx.fillStyle = '#F2A98A'; ctx.fillRect(-w * 0.16, -45, w * 0.32, 90);
+  for (let i = 0; i < 10; i++) circle(-w * 0.4 + (i % 5) * 18 + (i > 4 ? w * 0.64 : 0), -14 + (i % 2) * 24, 3, '#E08C70');
+  ctx.restore();
+}
+/** a big empty chair (the leader's seat) with a label */
+export function bigChair(x, y, s = 1, label = '', color = C.red) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fillRect(-150 + 12, -320 + 16, 300, 640);
+  ctx.fillStyle = color; ctx.beginPath(); ctx.roundRect(-140, -320, 280, 330, 40); ctx.fill();
+  ctx.fillStyle = C.redDark; ctx.fillRect(-170, 10, 340, 70);
+  ctx.fillStyle = C.ink; ctx.fillRect(-150, 80, 26, 240); ctx.fillRect(124, 80, 26, 240);
+  ctx.restore();
+  if (label) text(label, x, y - 170 * s, { font: F.head, weight: '700', size: 56 * s, color: C.white, align: 'center', spacing: 4 });
+}
+/** a banner (bunting strip) that tears into two halves by tear 0..1 */
+export function banner(x, y, w, h, label, { tear = 0, color = C.yellow } = {}) {
+  const half = (side) => {
+    const o = eo(clamp(tear)) * 160 * side, r = eo(clamp(tear)) * 0.12 * side;
+    ctx.save(); ctx.translate(x + o, y + eo(clamp(tear)) * 40); ctx.rotate(r);
+    ctx.beginPath(); ctx.rect(side < 0 ? -w / 2 : 0, -h / 2 - 20, w / 2, h + 40); ctx.clip();
+    ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fillRect(-w / 2 + 12, -h / 2 + 16, w, h);
+    ctx.fillStyle = color; ctx.fillRect(-w / 2, -h / 2, w, h);
+    text(label, 0, 4, { font: F.head, weight: '700', size: h * 0.62, color: C.ink, align: 'center', spacing: 6 });
+    ctx.restore();
+  };
+  half(-1); half(1);
+  if (tear > 0) hand([[x, y - h / 2 - 10], [x + 14, y - h / 4], [x - 12, y], [x + 10, y + h / 4], [x - 4, y + h / 2 + 10]], C.ink, 5, clamp(tear * 3), 4901, 2);
+}
