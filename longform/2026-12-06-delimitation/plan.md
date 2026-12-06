@@ -12,7 +12,7 @@ voice vote; needs 14 of 28 states + President) · Ch 2 The April flop (131st Ame
 failure in ~12 years; Shah vs Congress quotes; 74 of 543 MPs are women; UP assembly cap fix 500 → 650; equal +50% and share frozen
 till 2051 to calm southern states). **Last line:** "And the maths behind those eight hundred and twenty-four seats tells a rather different story."
 
-## Part 2 (FINAL part, 7:00-7:30 of video, ~980-1,050 words): Chapter 3 "The maths" + Chapter 4 "The quota, finally?" + Chapter 5 "What happens next" + close
+## Part 2 (DONE: script-part2.json, part2.mp4, 6:45. FINAL part, 7:00-7:30 of video, ~980-1,050 words): Chapter 3 "The maths" + Chapter 4 "The quota, finally?" + Chapter 5 "What happens next" + close
 The video is now TWO parts (Pavan's rule: 10-15 min total, one part per night). Part 1 is 4:52, so Part 2 MUST be at least 5:10 and
 at most 7:30; aim for ~7:15 so the whole video is ~12 min. Open straight into Ch 3 (no title card; `"lead": 0.6`, `"part": 2`,
 first line "Chapter three. The maths."). After this part: join + publish (Step 5).

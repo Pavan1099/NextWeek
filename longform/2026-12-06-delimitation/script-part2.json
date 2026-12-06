@@ -1,0 +1,394 @@
+{
+  "title": "India's Parliament Is Getting 281 New MPs. Who Asked?",
+  "part": 2,
+  "voice": "bm_george",
+  "speed": 1.0,
+  "lead": 0.6,
+  "channel": "Next Week",
+  "outro": 2.0,
+  "gap": 0.42,
+  "music": "desk",
+  "sources": [
+    "PRS Legislative Research, The Delimitation (Second) Bill, 2026 and Issues for Consideration (30 Nov 2026): state seats +50% (UP 80-120, Maharashtra 48-72, West Bengal 42-63, Bihar 40-60, Tamil Nadu 39-59, odd numbers rounded up); state shares on 1971 census frozen until 2051; boundaries on latest published census (2011 unless govt waits for 2027); Tamil Nadu ~32% over-represented, Bihar ~22% under; Council of Ministers cap 81 to 123; Rajya Sabha unchanged (max 250), less weight in joint sittings and presidential elections; less floor time, lower question-ballot odds; women's reservation after first delimitation following the amendment, 15 years, rotation by the Delimitation Commission; 2027 census reference date 1 Mar 2027; Commission composition and process; sitting Houses unaffected until dissolved",
+    "Business Today, 2 Dec 2026: state-wise new Lok Sabha seat numbers (UP 120, Maharashtra 72, West Bengal 63, Bihar 60, Tamil Nadu 59); 2011 census for boundaries; shares frozen until 2051",
+    "Outlook, 4 Dec 2026: needs ratification by at least half of state legislatures; Amit Shah rejected allegations of inducements, 'We have never engaged in horse-trading'; P Chidambaram called it gerrymandering, Congress wanted House kept at 543",
+    "Swarajya, 3 Dec 2026 / Asianet Newsable (ANI), 3 Dec 2026 / Deccan Herald: women's quota aimed for the 2029 general election; ratification by at least half the states before presidential assent",
+    "Asianet Newsable (ANI), 3 Dec 2026: Amit Shah urged unanimous support across party lines, called it a historic milestone; PM Modi: 'A day that will be remembered forever'; Rahul Gandhi alleged MPs were bought, threatened and blackmailed; Kharge: bill was supposed to be passed in 2010",
+    "PRS Vital Stats / ADR: 74 of 543 MPs in the 18th Lok Sabha are women",
+    "PIB New India Samachar (June 2023) / Deccan Herald (May 2023): new Parliament building's Lok Sabha chamber seats 888",
+    "Rajya Sabha passed the Women's Reservation Bill in March 2010 under the UPA government; it lapsed in the Lok Sabha (PRS / The Hindu)"
+  ],
+  "lines": [
+    {
+      "text": "Chapter three. The maths.",
+      "gap": 0.8
+    },
+    {
+      "text": "Start with the headline promise. Every state gets exactly fifty percent more seats.",
+      "hi": [
+        "fifty",
+        "percent"
+      ]
+    },
+    {
+      "text": "Uttar Pradesh goes from eighty to one hundred and twenty.",
+      "hi": [
+        "twenty"
+      ]
+    },
+    {
+      "text": "Maharashtra, forty-eight to seventy-two. West Bengal, forty-two to sixty-three.",
+      "gap": 0.2
+    },
+    {
+      "text": "Bihar, forty to sixty. And Tamil Nadu, thirty-nine to fifty-nine,",
+      "gap": 0.1
+    },
+    {
+      "text": "because odd numbers get rounded up, and nobody wanted to argue about half an MP.",
+      "hi": [
+        "half"
+      ],
+      "gap": 0.7
+    },
+    {
+      "text": "So everyone got the same pay rise, and nobody's position changed.",
+      "hi": [
+        "same"
+      ],
+      "gap": 0.2
+    },
+    {
+      "text": "Which, to be fair, was the entire point.",
+      "gap": 0.7
+    },
+    {
+      "text": "But here's the detail that matters. Those shares are not based on today's population.",
+      "gap": 0.2
+    },
+    {
+      "text": "They're based on the census of nineteen seventy-one.",
+      "hi": [
+        "seventy-one"
+      ],
+      "gap": 0.4
+    },
+    {
+      "text": "The freeze now runs until twenty fifty-one. One headcount, deciding the split between states, for eighty years.",
+      "hi": [
+        "eighty"
+      ],
+      "gap": 0.6
+    },
+    {
+      "text": "Boundaries inside each state will be redrawn on the latest published census, which, unless the government waits, means twenty eleven.",
+      "gap": 0.6
+    },
+    {
+      "text": "Now, PRS Legislative Research ran the bill's numbers against projected population.",
+      "gap": 0.2
+    },
+    {
+      "text": "On its estimate, Tamil Nadu ends up about thirty-two percent over-represented compared with the national average,",
+      "hi": [
+        "thirty-two"
+      ]
+    },
+    {
+      "text": "and Bihar about twenty-two percent under-represented.",
+      "hi": [
+        "twenty-two"
+      ],
+      "gap": 0.5
+    },
+    {
+      "text": "Southern states see the freeze as fair protection for having controlled population growth.",
+      "gap": 0.2
+    },
+    {
+      "text": "The trade-off is that a vote in some states quietly counts for more than a vote in others.",
+      "hi": [
+        "more"
+      ],
+      "gap": 0.4
+    },
+    {
+      "text": "Both things are true at once, which is roughly why nobody has wanted to touch this for fifty years.",
+      "gap": 0.8
+    },
+    {
+      "text": "Then there's a number that got far less attention.",
+      "gap": 0.3
+    },
+    {
+      "text": "The Constitution caps the Council of Ministers at fifteen percent of the Lok Sabha.",
+      "hi": [
+        "fifteen"
+      ]
+    },
+    {
+      "text": "Fifteen percent of five hundred and forty-three is eighty-one. Fifteen percent of eight hundred and twenty-four is one hundred and twenty-three.",
+      "hi": [
+        "twenty-three"
+      ],
+      "gap": 0.4
+    },
+    {
+      "text": "So whatever else this reform does, it makes room for up to forty-two more ministers.",
+      "hi": [
+        "forty-two"
+      ],
+      "gap": 0.6
+    },
+    {
+      "text": "PRS politely asks whether a bigger Lok Sabha really needs a bigger government. The bill does not say.",
+      "gap": 0.8
+    },
+    {
+      "text": "And the Rajya Sabha? It stays exactly where it is, at a maximum of two hundred and fifty.",
+      "hi": [
+        "fifty"
+      ],
+      "gap": 0.3
+    },
+    {
+      "text": "So in a joint sitting, or a presidential election, the Upper House now carries less weight.",
+      "hi": [
+        "less"
+      ],
+      "gap": 0.4
+    },
+    {
+      "text": "And inside the Lok Sabha, PRS points out, each MP gets less time to speak, and lower odds in the ballot for asking questions.",
+      "gap": 0.4
+    },
+    {
+      "text": "Eight hundred and twenty-four people. Same number of hours in the day.",
+      "hi": [
+        "hours"
+      ],
+      "gap": 1.0
+    },
+    {
+      "text": "Chapter four. The quota, finally?",
+      "gap": 0.8
+    },
+    {
+      "text": "In twenty twenty-three, Parliament passed the Nari Shakti Vandan Adhiniyam, reserving one-third of seats for women.",
+      "hi": [
+        "one-third"
+      ]
+    },
+    {
+      "text": "But it came with a condition. The quota would only start after the next census, and the delimitation after that.",
+      "hi": [
+        "condition"
+      ],
+      "gap": 0.3
+    },
+    {
+      "text": "And the next census has a reference date of March twenty twenty-seven.",
+      "gap": 0.2
+    },
+    {
+      "text": "So the quota was waiting on a count, and the count was waiting on a calendar.",
+      "hi": [
+        "calendar"
+      ],
+      "gap": 0.7
+    },
+    {
+      "text": "The new amendment cuts that knot. It removes the census link entirely.",
+      "hi": [
+        "census"
+      ],
+      "gap": 0.3
+    },
+    {
+      "text": "Reservation now begins after the first delimitation following this amendment, and lasts fifteen years.",
+      "hi": [
+        "fifteen"
+      ]
+    },
+    {
+      "text": "Which seats are reserved, and how they rotate, is left to the Delimitation Commission.",
+      "gap": 0.4
+    },
+    {
+      "text": "As reported by Swarajya and Asianet, the aim is to have it in place for the twenty twenty-nine general election.",
+      "hi": [
+        "twenty-nine"
+      ],
+      "gap": 0.4
+    },
+    {
+      "text": "PRS notes the catch. The government decides when the amendment comes into force, so the timetable is, technically, its own.",
+      "hi": [
+        "own"
+      ],
+      "gap": 0.8
+    },
+    {
+      "text": "Now, the positions, as each side put them.",
+      "gap": 0.3
+    },
+    {
+      "text": "According to Asianet, Home Minister Amit Shah urged members across party lines to give it unanimous support, and called it a historic milestone.",
+      "hi": [
+        "historic"
+      ]
+    },
+    {
+      "text": "Prime Minister Modi called it a day that will be remembered forever.",
+      "gap": 0.5
+    },
+    {
+      "text": "On the other side, Rahul Gandhi alleged that MPs had been bought, threatened and blackmailed to secure the votes.",
+      "hi": [
+        "alleged"
+      ],
+      "gap": 0.3
+    },
+    {
+      "text": "That is an allegation, not a proven fact. Amit Shah rejected opposition claims of inducements, saying, as reported by Outlook,",
+      "gap": 0.1
+    },
+    {
+      "text": "we have never engaged in horse-trading.",
+      "gap": 0.5
+    },
+    {
+      "text": "P Chidambaram called the process gerrymandering, and said Congress had wanted the House kept at five hundred and forty-three.",
+      "hi": [
+        "gerrymandering"
+      ],
+      "gap": 0.4
+    },
+    {
+      "text": "And Mallikarjun Kharge said the women's bill should have passed back in twenty ten.",
+      "gap": 0.2
+    },
+    {
+      "text": "Which is true, and also a year when his own party was running the government.",
+      "hi": [
+        "own"
+      ],
+      "gap": 0.7
+    },
+    {
+      "text": "So the government gets to say it delivered what others only promised,",
+      "gap": 0.1
+    },
+    {
+      "text": "and the opposition gets to say it was rushed, while also saying it was overdue.",
+      "hi": [
+        "rushed",
+        "overdue"
+      ],
+      "gap": 0.8
+    },
+    {
+      "text": "For the record, women hold seventy-four of the five hundred and forty-three seats today.",
+      "hi": [
+        "seventy-four"
+      ]
+    },
+    {
+      "text": "If the quota works as written, that floor rises to about a third of eight hundred and twenty-four, which is roughly two hundred and seventy-five.",
+      "hi": [
+        "seventy-five"
+      ],
+      "gap": 1.0
+    },
+    {
+      "text": "Chapter five. What happens next.",
+      "gap": 0.8
+    },
+    {
+      "text": "First, at least half the state legislatures have to ratify the amendment.",
+      "hi": [
+        "half"
+      ],
+      "gap": 0.2
+    },
+    {
+      "text": "Then the President signs, and a Delimitation Commission is set up.",
+      "gap": 0.3
+    },
+    {
+      "text": "It will be chaired by a serving or retired Supreme Court judge,",
+      "hi": [
+        "judge"
+      ],
+      "gap": 0.1
+    },
+    {
+      "text": "with the Chief Election Commissioner, or an Election Commissioner he nominates, and each state's own State Election Commissioner.",
+      "gap": 0.4
+    },
+    {
+      "text": "Every state also sends five MPs and five MLAs as associate members, who can take part, but cannot vote.",
+      "hi": [
+        "cannot",
+        "vote"
+      ],
+      "gap": 0.4
+    },
+    {
+      "text": "Politicians in the room, without a vote. In Indian politics, that's practically a new species.",
+      "hi": [
+        "species"
+      ],
+      "gap": 0.7
+    },
+    {
+      "text": "The Commission then publishes draft maps for every state, takes objections, holds public sittings, and finally notifies the new constituencies.",
+      "gap": 0.4
+    },
+    {
+      "text": "Sitting MPs keep their seats until the current House is dissolved.",
+      "gap": 0.4
+    },
+    {
+      "text": "And if all of that runs to time, the twenty twenty-nine election is fought on new maps, with more seats, and a third of them reserved for women.",
+      "hi": [
+        "third"
+      ],
+      "gap": 1.0
+    },
+    {
+      "text": "So, to sum up. Parliament voted to make itself fifty percent bigger,",
+      "gap": 0.1
+    },
+    {
+      "text": "froze the fairness question for another twenty-five years,",
+      "gap": 0.1
+    },
+    {
+      "text": "and finally put something like a date on a promise it made three years ago.",
+      "hi": [
+        "date"
+      ],
+      "gap": 0.8
+    },
+    {
+      "text": "Now it just has to work out where eight hundred and twenty-four people are going to sit.",
+      "gap": 0.4
+    },
+    {
+      "text": "Luckily, the new Lok Sabha chamber, opened in twenty twenty-three, has eight hundred and eighty-eight seats.",
+      "hi": [
+        "eighty-eight"
+      ],
+      "gap": 0.5
+    },
+    {
+      "text": "Almost as if someone saw this coming.",
+      "gap": 1.0
+    },
+    {
+      "text": "This was Next Week.",
+      "gap": 0.4
+    }
+  ]
+}
