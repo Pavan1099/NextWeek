@@ -96,14 +96,28 @@ Save `longform/<cycle-id>/plan.md` (topic, title, chapter list, sources, the jok
 3. `bash tools/media_push.sh final.mp4 longform/<cycle-id>/final.mp4` (this also drops the parts of the previous cycle per the rule); it must print 200 + matching size.
 4. Drive: google_drive_upload_file with that raw URL, folder 1yW0TwDvt0Iw0g8PM_g1DFiT8bdzD0MLK, new_name = sanitized title (letters,
    digits, spaces, . _ - only), new_extension mp4. Its result's `file` value is the Zapier hydrate URL.
-5. YouTube: youtube_upload_video with video = that `file` value (NOT the Drive link); title; description = 2-3 sentence summary,
+5. Thumbnail (every video gets a custom one; a bad thumbnail costs more views than a bad minute):
+   - Hook: BIG = the number or 1-2 words that sell the video (2-12 chars, e.g. "+281 MPs", "₹2 LAKH CR", "DEFEATED"); SMALL =
+     1-4 words, the question/twist (e.g. "WHO ASKED?"). It must match the title's promise, make no claim the video doesn't make,
+     name no party, no faces, no party colours. Write it as two different options in plan.md and pick the stronger.
+   - Frame: pick the strongest single visual from final.mp4 (a chart/hemicycle/stamp at its FINAL value, not mid-animation):
+     grab 3-4 candidates `ffmpeg -ss <t> -i final.mp4 -frames:v 1 -q:v 2 th/f<t>.jpg`, look at them (zoom on any counter to
+     check it shows the final number), choose one.
+   - `python3 brand/thumbnail.py th/<frame>.jpg thumbnail.jpg "BIG" "SMALL"` (1280x720, < 2 MB, crops the subtitle strip,
+     brand layout). LOOK at it: text readable at phone size, nothing cut off, numbers correct, logo crisp. Fix and redo if not.
+   - Save it: copy to `longform/<cycle-id>/thumbnail.jpg` on shorts-videos, commit + push, and check the raw URL
+     `https://raw.githubusercontent.com/Pavan1099/NextWeek/shorts-videos/longform/<cycle-id>/thumbnail.jpg` returns 200.
+6. YouTube: youtube_upload_video with video = that `file` value (NOT the Drive link); title; description = 2-3 sentence summary,
    a CHAPTERS list with timestamps (0:00 Intro, then each chapter's start in the joined video: part offsets + line start
    times from each part's data/lines.json), a "Sources" list (outlet + date, one per line), and the line "Satire based on reported facts.
    Every claim is sourced above."; tags = 6-8; category_id 25; privacy_status public; other fixed values above.
-6. Log: Zapier google_drive_create_file_from_text in folder 1yW0TwDvt0Iw0g8PM_g1DFiT8bdzD0MLK, title 'published-<YYYY-MM-DD>-longform',
-   extension txt: `date | longform | topic | title | YouTube link`. Set `published_url` in state.json, commit, push.
+7. Thumbnail on YouTube: Zapier youtube_update_video_thumbnail (selected_api YouTubeV4CLIAPI, action upload_video_thumbnail)
+   with video_id = the new video's id and thumbnail = the raw URL above (tested 2026-12-06: the raw GitHub URL works directly).
+   If it fails, the video stays published: report the error and that Pavan can upload thumbnail.jpg by hand in YouTube Studio.
+8. Log: Zapier google_drive_create_file_from_text in folder 1yW0TwDvt0Iw0g8PM_g1DFiT8bdzD0MLK, title 'published-<YYYY-MM-DD>-longform',
+   extension txt: `date | longform | topic | title | YouTube link | thumbnail: set/failed`. Set `published_url` in state.json, commit, push.
 
 ## Step 6. Report
 Message Pavan (SendUserMessage): which cycle and part this run did, the draft/final link, the topic and where it came from
-(his long-topic.txt or trending), what QA caught and fixed, and any degraded step (approximate word timing, a re-encode).
+(his long-topic.txt or trending), the thumbnail hook used and whether it was set, what QA caught and fixed, and any degraded step (approximate word timing, a re-encode).
 On failure: the step, the error, and that the next run will retry it.
