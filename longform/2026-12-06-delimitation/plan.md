@@ -12,30 +12,23 @@ voice vote; needs 14 of 28 states + President) · Ch 2 The April flop (131st Ame
 failure in ~12 years; Shah vs Congress quotes; 74 of 543 MPs are women; UP assembly cap fix 500 → 650; equal +50% and share frozen
 till 2051 to calm southern states). **Last line:** "And the maths behind those eight hundred and twenty-four seats tells a rather different story."
 
-## Part 2 (~620-680 words): Chapter 3 "The maths" + Chapter 4 "Room for everyone?"
-Open straight into Ch 3 (no title card; `"lead": 0.6`, `"part": 2`, first line is "Chapter three. The maths.").
+## Part 2 (FINAL part, 7:00-7:30 of video, ~980-1,050 words): Chapter 3 "The maths" + Chapter 4 "The quota, finally?" + Chapter 5 "What happens next" + close
+The video is now TWO parts (Pavan's rule: 10-15 min total, one part per night). Part 1 is 4:52, so Part 2 MUST be at least 5:10 and
+at most 7:30; aim for ~7:15 so the whole video is ~12 min. Open straight into Ch 3 (no title card; `"lead": 0.6`, `"part": 2`,
+first line "Chapter three. The maths."). After this part: join + publish (Step 5).
+**Ch 3 The maths (~2:45)**
 - Every state +50%: UP 80 → 120, Maharashtra 48 → 72, West Bengal 42 → 63, Bihar 40 → 60, Tamil Nadu 39 → 59 (PRS bill page). Joke: everyone got the same pay rise, so nobody's position changed — which was the point.
-- Frozen shares = still based on the 1971 census, used for seats until 2051 → 80 years on one headcount. Boundaries inside states redrawn on the 2011 census, which will be 15 years old in 2026. (PRS)
-- PRS: freezing 1971-based shares keeps Tamil Nadu ~32% over-represented vs average and Bihar ~22% under-represented. Both sides of that: southern states see it as protection for controlling population; the trade-off is one vote counts more in some states than others. Fair, no verdict.
-- Council of Ministers cap rises from 81 to 123 (15% of Lok Sabha) (PRS). Satire: the reform's most reliable beneficiary may be the number of ministers. Note PRS flags it as unclear whether the council should grow in proportion.
-- Rajya Sabha unchanged (245 members, max 250) → its weight in joint sittings and presidential elections shrinks (PRS). 
-- Each MP gets less floor time, lower odds in question ballots (PRS). Joke: 824 people, same number of hours in the day.
-Ch 4 "Room for everyone?" — where 824 MPs sit: the new Parliament building's Lok Sabha chamber has 888 seats (VERIFY with a source before using: PIB/Lok Sabha Secretariat, 2023). Seat maths for assemblies: PRS notes assembly seats must be an integer multiple of a state's Lok Sabha seats, which doesn't work for some states (Rajasthan example: 300 assembly vs 38 Lok Sabha). Joke on arithmetic, not on anyone. 
-**Last line** should tease Part 3: the women's quota — when does it actually start?
-
-## Part 3 (~620-680 words): Chapter 5 "The quota, finally?" + Chapter 6 "What happens next" + close
-- 2023 Act (Nari Shakti Vandan Adhiniyam, 106th Amendment) tied the quota to the first census after it + delimitation; the new bill
-  removes the census link: reservation starts after the first delimitation following the amendment, runs 15 years; rotation decided by the Commission (PRS).
-- Government aims for 2029 general election (Daily Scrum / Swarajya reporting). PRS flags timing risk (census timing; the government
-  can choose when the amendment comes into force). Present both: government says historic and on track; critics question the timing.
-- Positions, each in their own best terms and attributed: Amit Shah urged unanimous support and said December 2 and 3 deserved to be
-  "inscribed" (ANI via Asianet); Rahul Gandhi alleged MPs were bought, threatened and blackmailed (ANI) — label as an allegation, unproven;
-  opposition wanted a select committee; southern parties' concern. Pokes evenly.
-- Next steps: ratification by at least 14 of 28 state legislatures (touches Articles 54 and 55, Siasat), President's assent, then a
-  Delimitation Commission (chair: a serving or retired Supreme Court judge, the CEC or nominee, the state Election Commissioner;
-  5 MPs + 5 MLAs per state as non-voting associates) publishes drafts, takes objections, holds hearings (PRS; Outlook).
-- Close: dry last line that loops to the cold open (Parliament voted to make itself bigger — now it has to fit in the room), then
-  "This was Next Week." (spoken). No call to vote for anyone.
+- Frozen shares = still based on the 1971 census, used for seats until 2051 → 80 years on one headcount. Boundaries inside states redrawn on the 2011 census, already 15 years old. (PRS)
+- PRS: freezing 1971-based shares keeps Tamil Nadu ~32% over-represented vs average and Bihar ~22% under-represented. Southern states see it as protection for controlling population; the trade-off is one vote counts more in some states. Fair, no verdict.
+- Council of Ministers cap rises from 81 to 123 (15% of Lok Sabha) (PRS). Satire: the reform's most reliable beneficiary may be the number of ministers. PRS flags it as unclear whether the council should grow in proportion.
+- Rajya Sabha unchanged (max 250) → its weight in joint sittings and presidential elections shrinks; each MP gets less floor time and lower odds in question ballots (PRS). Joke: 824 people, same number of hours in the day.
+**Ch 4 The quota, finally? (~2:30)**
+- 2023 Act (Nari Shakti Vandan Adhiniyam, 106th Amendment) tied the quota to the first census after it + delimitation; the new bill removes the census link: reservation starts after the first delimitation following the amendment, runs 15 years; rotation decided by the Commission (PRS).
+- Government aims for the 2029 general election (Daily Scrum / Swarajya reporting). PRS flags timing risk (census timing; the government can choose when the amendment comes into force). Present both: government says historic and on track; critics question the timing.
+- Positions, each in their own best terms and attributed: Amit Shah urged unanimous support and called it historic (ANI via Asianet); Rahul Gandhi alleged MPs were bought, threatened and blackmailed (ANI) — label as an allegation, unproven; opposition wanted a select committee; southern parties' concern. Pokes evenly.
+**Ch 5 What happens next (~1:45) + close**
+- Ratification by at least 14 of 28 state legislatures (Siasat), President's assent, then a Delimitation Commission (chair: a serving or retired Supreme Court judge, the CEC or nominee, the state Election Commissioner; 5 MPs + 5 MLAs per state as non-voting associates) publishes drafts, takes objections, holds hearings (PRS; Outlook).
+- Close: dry last line that loops to the cold open (Parliament voted to make itself bigger — now it has to fit in the room), then "This was Next Week." (spoken). No call to vote for anyone.
 
 ## Sources (add to each part's script.json "sources")
 - PRS Legislative Research, The Delimitation (Second) Bill, 2026 (bill page + issues): prsindia.org/billtrack/the-delimitation-second-bill-2026

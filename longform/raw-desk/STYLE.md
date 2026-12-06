@@ -23,7 +23,7 @@ Example: `example/` = Part 1 of "India's Parliament Is Getting 281 New MPs. Who 
 - Mood: wry, calm, unimpressed by everyone equally. Never sneering, never partisan, no insults, no mocking of groups.
 
 ## 2. Format
-- **1920x1080, 30 fps.** One video = 12-14 min, made in **3 parts of ~4-4.7 min** (about 600-680 spoken words each), joined at the end.
+- **1920x1080, 30 fps.** One video = 10-15 min, made in **2 parts of 5:00-7:30** (about 720-1,050 spoken words each), joined at the end; one part per night.
 - **Shape:** cold open (the hook + a joke + "today: 1, 2, 3, 4") → chapters (`K.chapter(n, title, lt)` card, 2-3 s) →
   last line of each part teases the next chapter → final part ends with "what happens next" + a dry closing line.
 - **One line = one shot (cut)**, 3-8 s; a shot may span 2-3 short lines if one visual builds across them (the agenda card,

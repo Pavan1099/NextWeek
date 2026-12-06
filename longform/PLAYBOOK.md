@@ -1,6 +1,6 @@
-# Long-form YouTube video playbook (for Pavan): one 12-14 min news & politics satire every 3 days
+# Long-form YouTube video playbook (for Pavan): one 10-15 min news & politics satire every 2 days
 
-You are running unattended. Each run makes ONE PART of a three-part video, and the run that finishes Part 3 joins the parts
+You are running unattended. Each run makes ONE PART (up to 7.5 min of video) of a two-part video, and the run that finishes Part 2 joins the parts
 and publishes. Never ask questions; decide everything yourself. Never publish anything you have not QA'd. If a step fails,
 stop, publish nothing, save your progress (state.json) so the next run can continue, and report which step failed and why.
 
@@ -12,7 +12,7 @@ YouTube uploads/lookups). Never ask for permission. Never change main, delete Dr
 
 ## Fixed values
 - Repo: Pavan1099/NextWeek. Branch `shorts-videos` = automation files (NEVER commit videos here): `longform/raw-desk/` (style),
-  `longform/state.json` (progress), `longform/<cycle-id>/` (plan.md, script-part1..3.json), `brand/`, `tools/media_push.sh`.
+  `longform/state.json` (progress), `longform/<cycle-id>/` (plan.md, script-part1.json, script-part2.json), `brand/`, `tools/media_push.sh`.
   Branch `media` = the videos only, one commit, force-pushed by `tools/media_push.sh`, which keeps ONLY the current and previous
   video (Pavan's rule): the current cycle's parts + the previous cycle's final.mp4; older videos are removed from GitHub.
   Raw URL of a video: `https://raw.githubusercontent.com/Pavan1099/NextWeek/media/longform/<cycle-id>/<file>.mp4`.
@@ -32,9 +32,9 @@ YouTube uploads/lookups). Never ask for permission. Never change main, delete Dr
 ## Step 1. Decide what this run does (state machine)
 Read `longform/state.json` (create `{"cycles": []}` if missing). The last cycle is `{id, topic, title, started, parts_done: [1,2,…], published_url}`.
 - If there is no cycle, or the last cycle has `published_url` → **start a new cycle: do Step 2 (plan) and then make Part 1.**
-- Else make the lowest part number not in `parts_done` (1, 2 or 3). If it is Part 3, after it also do Step 5 (join + publish).
-- If all three parts are done but it is not published (a failed publish) → do Step 5 only.
-Do only ONE part per run (rendering takes ~10 min per part; the rest is writing and QA). Commit state.json after every part.
+- Else make the lowest part number not in `parts_done` (1 or 2). If it is Part 2, after it also do Step 5 (join + publish).
+- If both parts are done but it is not published (a failed publish) → do Step 5 only.
+Do only ONE part per run (rendering a 7.5-min part takes ~13 min; the rest is writing and QA). Commit state.json after every part.
 
 ## Step 2. Plan a new video (new cycle only)
 **Topic.** First check for Pavan's pick: with the Google Drive connector, search folder 1yW0TwDvt0Iw0g8PM_g1DFiT8bdzD0MLK for a
@@ -48,20 +48,22 @@ every past cycle, that is the topic: use it (record it as `topic_request`). Othe
   (Shekhar Gupta) and *Political Pulse* (DK Singh), and Think School.
 **Research.** Gather the facts from at least two reputable outlets each (or one official source: PRS, Sansad, PIB, Gazette,
 court order, ECI). Note dates. Get BOTH sides' stated positions in their own words.
-**Write the whole script now** (all three parts, so the story holds together), per STYLE.md section 3 (fair satire rules):
-- 12-14 min total = 3 parts × 600-680 words. Part 1: cold open (hook, a joke, "today: 1-4") + chapters 1-2. Part 2: chapters 3-4.
-  Part 3: chapters 5-6 + "what happens next" + a dry last line. Each part ends on a line that leads into the next chapter.
+**Write the whole script now** (both parts, so the story holds together), per STYLE.md section 3 (fair satire rules):
+- 10-15 min total (Pavan's rule: never under 10:00, never over 15:00) = 2 parts of 5:00-7:30 each, about 140 spoken words per
+  minute → 720-1,050 words per part (aim ~900 each, ~12.5 min total). Part 1: cold open (hook, a joke, "today: 1-4") + chapters 1-3.
+  Part 2: chapters 4-6 + "what happens next" + a dry last line. Part 1 ends on a line that leads into Part 2's first chapter.
+  After voice.py, check the real length (data/lines.json); if a part is outside 5:00-7:30 or the running total can't land in 10-15 min, edit the script and re-voice.
 - Conversational, dry, British-documentary voice; jokes are observations of sourced facts; both sides poked evenly; no invented
   quotes; allegations labelled; numbers written as spoken.
 - Title: curious and fair, under 70 characters, no clickbait lies, no party named as villain. 
 Save `longform/<cycle-id>/plan.md` (topic, title, chapter list, sources, the joke list with which side each targets) and
-`script-part1.json`, `script-part2.json`, `script-part3.json` (raw-desk script.json format: voice bm_george, music desk, sources, lines).
+`script-part1.json`, `script-part2.json` (raw-desk script.json format: voice bm_george, music desk, sources, lines).
 `<cycle-id>` = `<YYYY-MM-DD>-<slug>`. Add the cycle to state.json.
 
 ## Step 3. Make the part
 1. `cp -R longform/raw-desk/example ~/lf/<cycle-id>-partN` (then delete its data/*.wav, data/*.json, renders/, review/). Copy in
    `script-partN.json` as `script.json`.
-   Part 1 only: keep `"lead": 4.4` and `"part": 1` so the Next Week title card plays first; Parts 2-3: `"lead": 0.6`, `"part": N`.
+   Part 1 only: keep `"lead": 4.4` and `"part": 1` so the Next Week title card plays first; Part 2: `"lead": 0.6`, `"part": 2`.
    If `script-partN.json` does not exist yet (a cycle planned with only plan.md), write it now from plan.md, same rules as Step 2.
 2. Voice + timing: `SKILL/scripts/py SKILL/scripts/voice.py .` then `SKILL/scripts/py SKILL/scripts/words.py .` (~4 min).
 3. Write `src/shots.js` from scratch for this part (keep the example's helpers: `shot()`, `w()`, `cue()`, the `SRC` source-chip map).
@@ -84,13 +86,13 @@ Save `longform/<cycle-id>/plan.md` (topic, title, chapter list, sources, the jok
    `https://raw.githubusercontent.com/Pavan1099/NextWeek/media/longform/<cycle-id>/partN.mp4` (verify 200 + size first with curl),
    folder 1yW0TwDvt0Iw0g8PM_g1DFiT8bdzD0MLK, new_name `draft-<cycle-id>-part<N>`, new_extension mp4.
 
-## Step 5. Join and publish (after Part 3)
-1. Download part1/part2 from the media branch raw URLs (curl -L, check sizes). Join: make a concat list and
+## Step 5. Join and publish (after Part 2)
+1. Part 1 comes from the media branch raw URL (curl -L, check size); Part 2 is the one you just rendered. Join: make a concat list and
    `ffmpeg -f concat -safe 0 -i list.txt -c copy joined.mp4` (all parts share codec settings; if it fails, re-encode).
 2. Grade + fit under 95 MB (the Next Week colour grade from brand/grade.txt is applied here, once, to the whole video): `kbps = floor(88*8192/duration_s) - 160`; `ffmpeg -i joined.mp4 -vf "$(cat brand/grade.txt)" -c:v libx264 -preset medium -b:v ${kbps}k
    -maxrate $((kbps*13/10))k -bufsize $((kbps*2))k -c:a aac -b:a 160k -movflags +faststart final.mp4`. Check size, ffprobe
-   (1920x1080, 11-15 min, audio). Watch-check: render a contact sheet of final.mp4 frames at the two joins (ffmpeg -ss) and look.
-   Must be under 15:00 (YouTube's limit for unverified channels).
+   (1920x1080, 10:00-15:00, audio). Watch-check: render a contact sheet of final.mp4 frames at the two joins (ffmpeg -ss) and look.
+   Must be 10:00-15:00 (and under 15:00: YouTube's limit for unverified channels).
 3. `bash tools/media_push.sh final.mp4 longform/<cycle-id>/final.mp4` (this also drops the parts of the previous cycle per the rule); it must print 200 + matching size.
 4. Drive: google_drive_upload_file with that raw URL, folder 1yW0TwDvt0Iw0g8PM_g1DFiT8bdzD0MLK, new_name = sanitized title (letters,
    digits, spaces, . _ - only), new_extension mp4. Its result's `file` value is the Zapier hydrate URL.
