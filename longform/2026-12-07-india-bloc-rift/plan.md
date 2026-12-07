@@ -43,3 +43,5 @@ Owaisi "position matches the label" · "Both stories can be partly true. That is
 - A (preferred): `363|YES` hi `363` + tag `FROM WHOSE MPs?` on the 363-166 vote bars at final value.
 - B: `9 MPs|AYE?` hi `AYE?` + tag `THEY SAY NO` on the records card.
 - C: `WHO|LEADS?` hi `LEADS?` + tag `1 VOTE, 5 RIFTS` on the split alliance banner.
+
+**Thumbnail used (2026-12-08):** option A, `363|YES` hi `363` + tag `WHOSE MPs?` (shortened from FROM WHOSE MPs?) on the 363-166 vote bars at final value (final.mp4 t=20 s). brand/thumbnail.py now puts the logo bottom-right on the subject side so a low tag never collides with it.
