@@ -20,10 +20,11 @@
       "title": "One Vote Split India's Opposition. Who Leads It Now?",
       "started": "2026-12-07",
       "parts_done": [
-        1
+        1,
+        2
       ],
       "published_url": null,
-      "note": "Part 1 done 2026-12-07: 7:09 (429.4 s), rendered CRF18 then re-encoded slow/animation CRF22 (84.2 MB; CRF20 was 110.6 MB). Part 2 (script-part2.json, ~790 words, ch4 Rahul Gandhi factor + ch5 what happens next) must be 5:00-7:30; total target ~13 min. New kit components are in raw-desk/example kit.js."
+      "note": "Part 1 done 2026-12-07: 7:09 (429.4 s), rendered CRF18 then re-encoded slow/animation CRF22 (84.2 MB; CRF20 was 110.6 MB). Part 2 (script-part2.json, ~790 words, ch4 Rahul Gandhi factor + ch5 what happens next) must be 5:00-7:30; total target ~13 min. New kit components are in raw-desk/example kit.js. Part 2 done 2026-12-08: 5:28 (328.4 s), CRF18 render re-encoded slow/animation CRF20 (89.9 MB). Line 36 reattributed to Congress (K C Venugopal / bloc leaders, Quint+DH 4 Dec)."
     }
   ]
 }

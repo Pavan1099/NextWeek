@@ -149,7 +149,8 @@ def make(a):
         start = (tx_ + dx * 230, min(H - 50, ty_ + 120)) if ty_ < H - 220 else (tx_ + dx * 190, ty_ - 170)
         fat_arrow(im, start, target, bend=-0.35 * dx, w=30)
     lg = Image.open(HERE / 'logo.png').convert('RGBA').resize((92, 92), Image.LANCZOS)
-    im.alpha_composite(lg, (24, H - 116) if right else (W - 116, H - 116))
+    # logo in the bottom corner on the subject side, so it never collides with a low twist badge under big text
+    im.alpha_composite(lg, (W - 116, H - 116) if right else (24, H - 116))
     out = im.convert('RGB'); q = 92
     while True:
         out.save(a.out, 'JPEG', quality=q, optimize=True, progressive=True)
