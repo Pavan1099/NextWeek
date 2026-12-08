@@ -68,6 +68,8 @@ seats past `base` in red) · `voteBars(x, y, yes, no, need, p, {scale, w})` (wit
 · `voteConsole(x, y, s, {lit: 'AYE'|'NO'|'ABSTAIN', litP, title})` · `post(x, y, w, handle, body, {p, size, date})` (social post card, no logos) · `bingo(x, y, cells, {mark, markP, title})`
 · `stopSign(x, y, r, label, {crack, sub})` · `dotGrid(x, y, n, {cols, r, gap, on, onColor})` (seats) · `bandage(x, y, rot, p)` · `bigChair(x, y, s, label)` · `banner(x, y, w, h, label, {tear})`.
 `card()` row spacing now scales with `size` (big quote text no longer overlaps).
+**Added 9 Dec 2026** `monthGrid(x, y, month, ndays, firstWeekday, {cell, days: {n: {fill, fp, color, x, ring, label}}, title})` (wall calendar; cross/ring/shade days)
+· `book(x, y, s, 'THE\nCONSTITUTION', {page, open})` (hardback that opens to a page) · `gauge(x, y, r, pct, {label, color, size, labelColor})` (half-dial meter).
 **Chrome** `source(text, alpha)` (draw after resetting the transform; shots.js has a `SRC` map that does it for you).
 New topic → new doodles in the same hand: ink/red `hand()` lines, typed labels, paper. Add them to kit.js and document them here.
 

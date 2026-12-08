@@ -32,8 +32,11 @@
       "topic_request": null,
       "title": "India's Parliament Just Got Bigger. Its Winter Session Didn't.",
       "started": "2026-12-09",
-      "parts_done": [],
-      "published_url": null
+      "parts_done": [
+        1
+      ],
+      "published_url": null,
+      "note": "Part 1 done 2026-12-09: 6:05 (364.6 s), CRF18 render re-encoded slow/animation CRF20 (96.3 MB = 91.8 MiB). Part 2 (script-part2.json, ~780 words: ch4 how the time was used, ch5 FCRA bill + what next + recap) must be 5:00-7:30; total target ~11.5 min. New kit components (monthGrid, book, gauge) are in raw-desk/example kit.js. Thumbnail options in plan.md."
     }
   ]
 }

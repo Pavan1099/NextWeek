@@ -406,3 +406,47 @@ export function banner(x, y, w, h, label, { tear = 0, color = C.yellow } = {}) {
   half(-1); half(1);
   if (tear > 0) hand([[x, y - h / 2 - 10], [x + 14, y - h / 4], [x - 12, y], [x + 10, y + h / 4], [x - 4, y + h / 2 + 10]], C.ink, 5, clamp(tear * 3), 4901, 2);
 }
+
+// ───────────── added for 2026-12-09 "India's Parliament Just Got Bigger. Its Winter Session Didn't." ─────────────
+/** a month wall-calendar grid (Mon-first). days: {n: {fill, x: crossP, label}}; first = weekday index (0=Mon) of day 1; cell = px */
+export function monthGrid(x, y, month, ndays, first, { cell = 110, days = {}, p = 1, rot = 0, title = '' } = {}) {
+  const cols = 7, rows = Math.ceil((first + ndays) / 7), w = cols * cell, h = rows * cell + 150;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  sheet(0, 0, w + 60, h + 40, { seed: 41, color: C.white, torn: 'b' });
+  ctx.fillStyle = C.red; ctx.fillRect(-w / 2 - 30, -h / 2 - 20, w + 60, 96);
+  text((title || month).toUpperCase(), 0, -h / 2 + 28, { font: F.head, weight: '700', size: 58, color: C.white, align: 'center', spacing: 6 });
+  const x0 = -w / 2, y0 = -h / 2 + 120;
+  ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'].forEach((d, i) => text(d, x0 + (i + 0.5) * cell, y0, { font: F.type, size: 26, color: i > 4 ? C.pink : C.inkSoft, align: 'center' }));
+  for (let n = 1; n <= ndays; n++) {
+    const k = first + n - 1, cx = x0 + (k % 7 + 0.5) * cell, cy = y0 + 30 + (Math.floor(k / 7) + 0.5) * cell, o = days[n] || {};
+    const q = clamp(p * ndays - (n - 1) * 0.35);
+    if (o.fill && (o.fp ?? 1) > 0) { ctx.save(); ctx.globalAlpha = clamp(o.fp ?? 1); ctx.fillStyle = o.fill; ctx.fillRect(cx - cell / 2 + 5, cy - cell / 2 + 5, cell - 10, cell - 10); ctx.restore(); }
+    hand([[cx - cell / 2, cy - cell / 2], [cx + cell / 2, cy - cell / 2]], C.faint, 2, 1, n * 3, 0.5);
+    text(String(n), cx, cy, { font: F.head, weight: '700', size: cell * 0.42, color: o.color || C.ink, align: 'center', p: q > 0 ? 1 : 0 });
+    if (o.label) text(o.label, cx, cy + cell * 0.34, { font: F.type, size: Math.max(16, cell * 0.16), color: C.ink, align: 'center', p: o.lp ?? 1 });
+    if ((o.x || 0) > 0) cross(cx, cy, cell / 95, o.x, C.pink, 9);
+    if ((o.ring || 0) > 0) circleMark(cx, cy, cell * 0.48, cell * 0.44, o.ring, C.yellow, 7, n * 7);
+  }
+  ctx.restore();
+}
+/** a red hardback book standing up (e.g. THE CONSTITUTION), open p 0..1 reveals a page with `page` text */
+export function book(x, y, s, title, { page = '', open = 0, color = C.red } = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fillRect(-250 + 14, -330 + 18, 500, 660);
+  const o = eio(clamp(open));
+  if (o > 0) { sheet(lerp(0, 260, o) , 0, 480, 620, { seed: 88, color: '#FFF6D6', torn: '', shadow: false }); if (page) page.split('\n').forEach((l, i, a) => text(l, lerp(0, 260, o), (i - (a.length - 1) / 2) * 70, { font: F.head, weight: '700', size: 58, color: C.ink, align: 'center', p: seg(o, 0.6, 1) })); }
+  ctx.save(); ctx.transform(lerp(1, 0.12, o), 0, 0, 1, lerp(0, -240, o), 0);
+  ctx.fillStyle = color; ctx.fillRect(-250, -330, 500, 660); ctx.fillStyle = 'rgba(255,255,255,0.12)'; ctx.fillRect(-250, -330, 40, 660);
+  hand([[-190, -240], [210, -240]], C.yellow, 6, 1, 71, 0.6); hand([[-190, 240], [210, 240]], C.yellow, 6, 1, 72, 0.6);
+  title.split('\n').forEach((l, i, a) => text(l, 10, (i - (a.length - 1) / 2) * 76, { font: F.head, weight: '700', size: 66, color: C.yellow, align: 'center', spacing: 3 }));
+  ctx.restore(); ctx.restore();
+}
+/** a half-dial gauge 0..100 with needle at v (percent), label under it */
+export function gauge(x, y, r, v, { label = '', color = C.pink, size = 120, labelColor = C.ink } = {}) {
+  const seg3 = [[0, 0.33, C.coral], [0.33, 0.66, C.yellow], [0.66, 1, C.cyan]];
+  seg3.forEach(([a, b, c]) => { ctx.beginPath(); ctx.arc(x, y, r, Math.PI + a * Math.PI, Math.PI + b * Math.PI); ctx.arc(x, y, r * 0.7, Math.PI + b * Math.PI, Math.PI + a * Math.PI, true); ctx.closePath(); ctx.fillStyle = c; ctx.fill(); ctx.strokeStyle = C.ink; ctx.lineWidth = 4; ctx.stroke(); });
+  const a = Math.PI + clamp(v / 100) * Math.PI;
+  hand([[x, y], [x + Math.cos(a) * r * 0.92, y + Math.sin(a) * r * 0.92]], C.ink, 12, 1, 1201, 0.6); circle(x, y, 22, C.ink);
+  text(Math.round(v) + '%', x, y + size * 0.62, { font: F.head, weight: '700', size, color, align: 'center' });
+  if (label) text(label, x, y + size * 1.3, { font: F.type, size: 38, color: labelColor, align: 'center' });
+}
