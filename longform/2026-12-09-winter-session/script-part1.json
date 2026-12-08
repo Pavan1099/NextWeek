@@ -1,0 +1,360 @@
+{
+ "title": "India's Parliament Just Got Bigger. Its Winter Session Didn't.",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "channel": "Next Week",
+ "gap": 0.42,
+ "music": "desk",
+ "part": 1,
+ "lead": 4.4,
+ "outro": 1.2,
+ "sources": [
+  "Scroll, 6 Dec 2026 / Dainik Jagran English, 5 Dec 2026 / Asianet Newsable (ANI), 5 Dec 2026: Winter Session 21-30 Dec 2026 announced by Parliamentary Affairs Minister Kiren Rijiju on 5 Dec (President approved summoning); excluding 25 Dec and the 26-27 Dec weekend, seven working days; Rijiju's post: 'constructive debate, discussion and decisions on issues of National Importance', 'Christmas holiday would be taken into consideration'",
+  "Asianet Newsable (ANI), 5 Dec 2026 / Scroll, 6 Dec 2026: K C Venugopal (Congress) on X: 'blatant subversion of our parliamentary system', 'reducing the temple of our democracy to a mere rubber stamp'; 'virtually the shortest regular Winter Session in independent India's history'; objected to 24 Dec being a sitting day",
+  "The Open Press, 6 Dec 2026 / Particle, Dec 2026: Venugopal letter to Speaker Om Birla (5 Dec) asking that 24 Dec be a non-sitting day and that the FCRA Amendment Bill not be listed in the Winter Session",
+  "Dainik Jagran English, 5 Dec 2026 / Asianet Newsable, 5 Dec 2026: special sitting 30 Nov-3 Dec passed Constitution (132nd Amendment) Bill, Delimitation (Second) Bill, UT Laws (Amendment) Second Bill; Lok Sabha 543 to 824 (PRS)",
+  "Scroll, 6 Dec 2026 / Dainik Jagran English, 5 Dec 2026 / Business Standard, 22 Nov 2026: Monsoon Session 20 Jul-13 Aug 2026; not prorogued until 4 Dec (a record 113 days after adjournment)",
+  "PRS Legislative Research (Chakshu Roy, 'How Parliament meets', Dec 2020) / Business Standard (Archis Mohan, 22 Nov 2026): no fixed parliamentary calendar; Article 85: no more than six months between sittings of two sessions; three sessions by convention; 2008 = 46 sitting days, last year under 50 before 2020; no Winter Session in 1975, 1979, 1984, 2020",
+  "Scroll, 12 Feb 2024 (citing PRS) : 1st Lok Sabha averaged 135 sitting days a year, 17th Lok Sabha 55; fewest in 2020 (33 days)",
+  "PRS Legislative Research / Business Standard, 22 Nov 2026: 2017 Winter Session delayed to 15 Dec because of the Gujarat Assembly election; Business Standard (IANS), 20 Nov 2017: Arun Jaitley: 'They (Congress) did so in 2011, and even before that'",
+  "Millennium Post (IANS), 15 Dec 2017: MoS Vijay Goel's written reply in Rajya Sabha: winter sessions shorter than 2017's held in 1976, 1990-91, 1994 and 2013 (2013: 10 sittings, 5-18 Dec)",
+  "PRS Legislative Research, Dec 2020 / Business Standard, 22 Nov 2026: in 2008 the Monsoon Session was extended into December; no separate Winter Session"
+ ],
+ "lines": [
+  {
+   "text": "On the first of December, India's Parliament voted to make the Lok Sabha half as big again, from five hundred and forty-three seats to eight hundred and twenty-four.",
+   "hi": [
+    "twenty-four"
+   ],
+   "gap": 0.5
+  },
+  {
+   "text": "Four days later, the government announced when that Parliament would next meet."
+  },
+  {
+   "text": "The Winter Session runs from the twenty-first of December to the thirtieth.",
+   "hi": [
+    "thirtieth"
+   ]
+  },
+  {
+   "text": "Take out Christmas Day and a weekend, and that leaves seven working days.",
+   "hi": [
+    "seven"
+   ],
+   "gap": 0.7
+  },
+  {
+   "text": "A bigger House, then. Just not for very long.",
+   "gap": 0.9
+  },
+  {
+   "text": "The opposition calls it the shortest regular Winter Session in the country's history.",
+   "hi": [
+    "shortest"
+   ]
+  },
+  {
+   "text": "The government says it will be a session of constructive debate, discussion and decisions.",
+   "hi": [
+    "debate"
+   ]
+  },
+  {
+   "text": "All three are possible. In seven days, they may have to take turns.",
+   "hi": [
+    "turns"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "So, today on the file. One, what was actually announced.",
+   "hi": [
+    "one"
+   ]
+  },
+  {
+   "text": "Two, who decides when Parliament meets, and how often.",
+   "hi": [
+    "two"
+   ]
+  },
+  {
+   "text": "Three, why every government seems to find the calendar a little flexible.",
+   "hi": [
+    "three"
+   ]
+  },
+  {
+   "text": "Four, how the last session used its time. And five, the big bill waiting for this one.",
+   "hi": [
+    "four",
+    "five"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Chapter one. Seven days.",
+   "gap": 0.8
+  },
+  {
+   "text": "On Saturday the fifth of December, Parliamentary Affairs Minister Kiren Rijiju posted that the President had approved summoning both Houses.",
+   "hi": [
+    "Rijiju"
+   ]
+  },
+  {
+   "text": "The session opens on Monday the twenty-first, and closes on Wednesday the thirtieth."
+  },
+  {
+   "text": "That's ten days on the calendar. But the twenty-fifth is Christmas, and the twenty-sixth and twenty-seventh are a Saturday and a Sunday.",
+   "hi": [
+    "Christmas"
+   ]
+  },
+  {
+   "text": "Which brings it down to seven sitting days, if every single one is used.",
+   "hi": [
+    "seven"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "The minister's post said the Christmas holiday would be taken into consideration.",
+   "hi": [
+    "consideration"
+   ]
+  },
+  {
+   "text": "It certainly was. It's the one date nobody is arguing about.",
+   "gap": 0.8
+  },
+  {
+   "text": "Congress general secretary K C Venugopal was less impressed."
+  },
+  {
+   "text": "He called it a blatant subversion of our parliamentary system, and said Parliament was being reduced to a mere rubber stamp.",
+   "hi": [
+    "rubber",
+    "stamp"
+   ]
+  },
+  {
+   "text": "He also objected to the twenty-fourth, Christmas Eve, being a sitting day."
+  },
+  {
+   "text": "Which is a fair point about the calendar. It would also make the shortest session in memory six days long.",
+   "hi": [
+    "six"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Beyond that one line about Christmas, the government hasn't publicly explained the dates."
+  },
+  {
+   "text": "To be fair, Parliament had only just finished sitting."
+  },
+  {
+   "text": "A special sitting ran from the thirtieth of November to the third of December, and passed the three delimitation bills.",
+   "hi": [
+    "three"
+   ]
+  },
+  {
+   "text": "And the Monsoon Session before that was only formally closed on the fourth of December, a hundred and thirteen days after its last sitting.",
+   "hi": [
+    "thirteen"
+   ]
+  },
+  {
+   "text": "So, technically, the Monsoon Session lasted almost five months. It just met for less than one.",
+   "hi": [
+    "one"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Which raises a basic question. Who decides when Parliament meets at all?",
+   "hi": [
+    "decides"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Chapter two. Who sets the calendar.",
+   "gap": 0.8
+  },
+  {
+   "text": "The short answer is, the government does.",
+   "hi": [
+    "government"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "India has no fixed parliamentary calendar. The Constitution, in Article eighty-five, sets one real rule.",
+   "hi": [
+    "eighty-five"
+   ]
+  },
+  {
+   "text": "No more than six months can pass between the last sitting of one session and the first sitting of the next.",
+   "hi": [
+    "six"
+   ]
+  },
+  {
+   "text": "The government picks the dates, the President summons the Houses, and by convention there are three sessions a year. Budget, Monsoon, and Winter.",
+   "hi": [
+    "three"
+   ]
+  },
+  {
+   "text": "Everything else, the dates, the length, the number of sittings, is up to the government of the day.",
+   "gap": 0.6
+  },
+  {
+   "text": "And over the decades, the days have shrunk.",
+   "hi": [
+    "shrunk"
+   ]
+  },
+  {
+   "text": "In the first Lok Sabha, the House sat for an average of a hundred and thirty-five days a year, according to PRS Legislative Research.",
+   "hi": [
+    "thirty-five"
+   ]
+  },
+  {
+   "text": "By the seventeenth Lok Sabha, which ended in twenty twenty-four, the average was fifty-five.",
+   "hi": [
+    "fifty-five"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "The lowest year was twenty twenty, with thirty-three days, in the middle of the pandemic.",
+   "hi": [
+    "thirty-three"
+   ]
+  },
+  {
+   "text": "Before that, the last time Parliament met for fewer than fifty days in a year was two thousand and eight, with forty-six.",
+   "hi": [
+    "forty-six"
+   ]
+  },
+  {
+   "text": "And four times, in nineteen seventy-five, seventy-nine, eighty-four, and twenty twenty, there was no Winter Session at all.",
+   "hi": [
+    "no"
+   ]
+  },
+  {
+   "text": "So, by that standard, seven days is not the floor. The floor is zero.",
+   "hi": [
+    "zero"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Still, the direction is hard to miss. The country has grown, the laws have grown, and now the House has grown."
+  },
+  {
+   "text": "The number of days it sits has gone the other way.",
+   "hi": [
+    "other"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "And here's the thing. Whichever party is in government, the calendar tends to bend the same way.",
+   "hi": [
+    "same"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Chapter three. Everybody's done it.",
+   "gap": 0.8
+  },
+  {
+   "text": "Take twenty seventeen."
+  },
+  {
+   "text": "That year, the Winter Session was pushed back to the fifteenth of December, because of the Gujarat Assembly election.",
+   "hi": [
+    "Gujarat"
+   ]
+  },
+  {
+   "text": "Congress, then in opposition, criticised the delay loudly."
+  },
+  {
+   "text": "The government's reply came from then Finance Minister Arun Jaitley. Congress had done the same, he said, in twenty eleven, and even before that.",
+   "hi": [
+    "same"
+   ]
+  },
+  {
+   "text": "A minister later told the Rajya Sabha that four Winter Sessions had been even shorter than twenty seventeen's.",
+   "hi": [
+    "shorter"
+   ]
+  },
+  {
+   "text": "One of them was twenty thirteen, under a Congress-led government, with just ten sittings.",
+   "hi": [
+    "ten"
+   ]
+  },
+  {
+   "text": "And in two thousand and eight, there was no separate Winter Session at all. The Monsoon Session was simply stretched into December.",
+   "hi": [
+    "stretched"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "So the pattern isn't one party's. In opposition, every party wants more sittings.",
+   "hi": [
+    "more"
+   ]
+  },
+  {
+   "text": "In government, the calendar gets busy.",
+   "hi": [
+    "busy"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "The defence is reusable too. 'You did it first' has been in service since at least twenty seventeen.",
+   "hi": [
+    "first"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "But the length of a session is only half of it. The other half is what happens in the days you do get.",
+   "hi": [
+    "half"
+   ]
+  },
+  {
+   "text": "And the last session is not a great advert for anyone.",
+   "hi": [
+    "anyone"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "Which brings us to chapter four. How Parliament actually used its time.",
+   "hi": [
+    "used"
+   ],
+   "gap": 1.0
+  }
+ ]
+}

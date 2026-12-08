@@ -1,0 +1,301 @@
+{
+ "title": "India's Parliament Just Got Bigger. Its Winter Session Didn't.",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "channel": "Next Week",
+ "gap": 0.42,
+ "music": "desk",
+ "part": 2,
+ "lead": 0.6,
+ "outro": 2.0,
+ "sources": [
+  "Newsgram, 17 Aug 2026 / IAAN Express, 13 Aug 2026 / The Statesman (headline), Aug 2026: Monsoon Session ended 13 Aug; productivity per the government (Rijiju) Lok Sabha 19%, Rajya Sabha 39%; about a dozen bills passed, few with substantive debate; government blamed opposition disruptions; opposition demanded debate on student protests and police action, alleged exam irregularities, alleged irregularities in Ram temple donations",
+  "Dainik Jagran English, 19 Aug 2026 (citing PRS) / Newsgram, 17 Aug 2026: PRS put Lok Sabha at about 15% (lowest since 2016) and Rajya Sabha 33%; 11 bills, nine with no MP speaking",
+  "LawBeat, 12 Aug 2026 / India Today NE, 11 Aug 2026 / Dainik Jagran English, 5 Dec 2026: FCRA Amendment Bill 2026 introduced in Lok Sabha 25 Mar 2026; Section 14B cessation; Chapter IIIA Designated Authority; provisional then permanent vesting of foreign-contribution assets (incl. mixed foreign/domestic) if registration not restored in the prescribed period; places of worship keep religious character; max jail cut from five years to one; central approval before investigations; referred to a 31-member JPC on 12 Aug; report due in the Winter Session",
+  "LawBeat, 12 Aug 2026 / The Open Press, 6 Dec 2026: government says the aim is transparency and accountability and denies targeting any religion or community; Venugopal demanded withdrawal; Akhilesh Yadav alleged it targets minorities",
+  "India Today NE, 11 Aug 2026 / Eu SEE (Hivos), Aug 2026: Mizoram CM Lalduhoma, Meghalaya CM Conrad Sangma, church bodies and a DMK delegation (P Wilson) raised concerns with Home Minister Amit Shah; DMK memo: portal delays or technical lapses could lead to cessation and vesting",
+  "The Open Press, 6 Dec 2026 / Particle, Dec 2026: Venugopal asked the Speaker not to list the bill in the Winter Session; unclear whether the government will take it up",
+  "PRS Legislative Research / Business Standard, 22 Nov 2026: Article 85 six-month rule"
+ ],
+ "lines": [
+  {
+   "text": "Chapter four. How the time was used.",
+   "gap": 0.8
+  },
+  {
+   "text": "The Monsoon Session ran from the twentieth of July to the thirteenth of August."
+  },
+  {
+   "text": "By the government's own count, the Lok Sabha worked for nineteen percent of its scheduled time. The Rajya Sabha, thirty-nine.",
+   "hi": [
+    "nineteen"
+   ]
+  },
+  {
+   "text": "PRS Legislative Research, which counts more strictly, put them at fifteen and thirty-three.",
+   "hi": [
+    "fifteen"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "So the argument isn't about whether it went badly. It's about exactly how badly.",
+   "hi": [
+    "how"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "By PRS's count, it was the Lok Sabha's lowest in about a decade.",
+   "hi": [
+    "lowest"
+   ]
+  },
+  {
+   "text": "Most days, the Lok Sabha was adjourned soon after it met, amid protests.",
+   "hi": [
+    "adjourned"
+   ]
+  },
+  {
+   "text": "The opposition wanted debates on student protests and the police action against them, on alleged exam irregularities, and on allegations about donations to the Ram temple.",
+   "hi": [
+    "debates"
+   ]
+  },
+  {
+   "text": "The government said the opposition was deliberately obstructing the House, and blamed the disruptions for the low numbers.",
+   "hi": [
+    "obstructing"
+   ]
+  },
+  {
+   "text": "Meanwhile, the bills kept passing. About a dozen of them, most with little or no debate.",
+   "hi": [
+    "passing"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "By PRS's count, on nine of them, not a single MP spoke.",
+   "hi": [
+    "nine"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "Which is the strange arithmetic of a disrupted Parliament. The protests stop the debate. They don't stop the votes.",
+   "hi": [
+    "votes"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Both sides, in a way, got what they came for. The opposition got its protest on the record. The government got its bills."
+  },
+  {
+   "text": "The one thing nobody got was the discussion, which is the part a Parliament is actually for.",
+   "hi": [
+    "discussion"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "And that's the real worry about seven days. Not the number. The habit.",
+   "hi": [
+    "habit"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Because at least one of those seven days may go to a bill that a lot of people want discussed very carefully.",
+   "hi": [
+    "carefully"
+   ],
+   "gap": 1.0
+  },
+  {
+   "text": "Chapter five. The bill on the table.",
+   "gap": 0.8
+  },
+  {
+   "text": "It's the Foreign Contribution Regulation Amendment Bill, twenty twenty-six. FCRA, for short.",
+   "hi": [
+    "FCRA"
+   ]
+  },
+  {
+   "text": "The FCRA is the law that controls how Indian organisations, charities, schools, hospitals and religious bodies, receive money from abroad.",
+   "hi": [
+    "abroad"
+   ]
+  },
+  {
+   "text": "The amendment was introduced in the Lok Sabha on the twenty-fifth of March."
+  },
+  {
+   "text": "Its main question is simple. When an organisation loses its FCRA registration, what happens to the money and the buildings it already has?",
+   "hi": [
+    "buildings"
+   ]
+  },
+  {
+   "text": "Under the bill, they could be handed, provisionally, to a government-designated authority.",
+   "hi": [
+    "provisionally"
+   ]
+  },
+  {
+   "text": "If the organisation gets its registration back in time, it gets them back. If not, they can pass to the authority permanently, to be used for public purposes.",
+   "hi": [
+    "permanently"
+   ]
+  },
+  {
+   "text": "Where an asset is a place of worship, the bill says its religious character must be kept."
+  },
+  {
+   "text": "It also cuts the maximum jail term under the Act from five years to one, and needs the Centre's approval before an investigation starts.",
+   "hi": [
+    "one"
+   ]
+  },
+  {
+   "text": "The government says this is about transparency and accountability, and about filling gaps in how such assets are managed.",
+   "hi": [
+    "transparency"
+   ]
+  },
+  {
+   "text": "It denies that the bill targets any religion or community.",
+   "hi": [
+    "denies"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "Critics see it differently. Church bodies, the chief ministers of Mizoram and Meghalaya, and a DMK delegation took their concerns to the Home Minister.",
+   "hi": [
+    "differently"
+   ]
+  },
+  {
+   "text": "Their worry is that a delayed renewal or a technical slip could mean a school or hospital, built partly with Indian money, ends up with the state.",
+   "hi": [
+    "state"
+   ]
+  },
+  {
+   "text": "Congress has demanded the bill be withdrawn, and the Samajwadi Party alleges it targets minorities.",
+   "hi": [
+    "withdrawn"
+   ]
+  },
+  {
+   "text": "In August, after protests, the bill went to a Joint Parliamentary Committee of thirty-one MPs.",
+   "hi": [
+    "thirty-one"
+   ]
+  },
+  {
+   "text": "That committee is due to report during the Winter Session. Which, as we've established, is seven days long.",
+   "hi": [
+    "seven"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "K C Venugopal has asked the Speaker not to list the bill in this session at all, while the committee is still consulting."
+  },
+  {
+   "text": "So the opposition's position this month is: Parliament should sit for longer, but not on Christmas Eve, and not on this bill.",
+   "hi": [
+    "longer"
+   ]
+  },
+  {
+   "text": "Each point can be argued. Together, they make for a very short week.",
+   "hi": [
+    "short"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Whether the government brings the bill to a vote this month is, for now, not clear.",
+   "hi": [
+    "clear"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "So, what happens next?",
+   "gap": 0.6
+  },
+  {
+   "text": "Parliament meets on Monday the twenty-first. The committee's report is due. The opposition wants more time. The government hasn't said.",
+   "hi": [
+    "twenty-first"
+   ]
+  },
+  {
+   "text": "Then Christmas, a weekend, and by the thirtieth, the session is over.",
+   "hi": [
+    "over"
+   ]
+  },
+  {
+   "text": "Under Article eighty-five, the next one must begin within six months. In practice, the Budget Session usually opens around the start of February.",
+   "hi": [
+    "February"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "So, to recap.",
+   "gap": 0.4
+  },
+  {
+   "text": "A House that has just voted to grow by half will sit for seven working days.",
+   "hi": [
+    "seven"
+   ]
+  },
+  {
+   "text": "No law sets the length. The government does, and governments of every party have stretched or squeezed the calendar when it suited them.",
+   "hi": [
+    "every"
+   ]
+  },
+  {
+   "text": "The last session lost most of its time to disruption, with each side blaming the other, and passed its bills anyway.",
+   "hi": [
+    "anyway"
+   ]
+  },
+  {
+   "text": "And the biggest bill on this session's table may get days, not weeks.",
+   "hi": [
+    "days"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "India now has more seats in its Parliament than ever.",
+   "hi": [
+    "seats"
+   ],
+   "gap": 0.4
+  },
+  {
+   "text": "What it could use is more days to sit in them.",
+   "hi": [
+    "days"
+   ],
+   "gap": 1.0
+  },
+  {
+   "text": "This was Next Week.",
+   "gap": 0.4
+  }
+ ]
+}

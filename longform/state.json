@@ -25,6 +25,15 @@
       ],
       "published_url": "https://www.youtube.com/watch?v=0qN64oNhsro",
       "note": "Part 1 done 2026-12-07: 7:09 (429.4 s), rendered CRF18 then re-encoded slow/animation CRF22 (84.2 MB; CRF20 was 110.6 MB). Part 2 (script-part2.json, ~790 words, ch4 Rahul Gandhi factor + ch5 what happens next) must be 5:00-7:30; total target ~13 min. New kit components are in raw-desk/example kit.js. Part 2 done 2026-12-08: 5:28 (328.4 s), CRF18 render re-encoded slow/animation CRF20 (89.9 MB). Line 36 reattributed to Congress (K C Venugopal / bloc leaders, Quint+DH 4 Dec). Published 2026-12-08: 12:37.8 (part1 7:09 + part2 5:28), final.mp4 90.8 MB graded, two-pass slow/animation at 791 kbps. Thumbnail set (363|YES + WHOSE MPs?)."
+    },
+    {
+      "id": "2026-12-09-winter-session",
+      "topic": "Winter Session 2026 cut to seven working days days after the House grew to 824; Parliament's calendar, shrinking sittings, short sessions under every government, Monsoon Session productivity, FCRA Amendment Bill",
+      "topic_request": null,
+      "title": "India's Parliament Just Got Bigger. Its Winter Session Didn't.",
+      "started": "2026-12-09",
+      "parts_done": [],
+      "published_url": null
     }
   ]
 }
