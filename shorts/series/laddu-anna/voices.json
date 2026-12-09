@@ -1,0 +1,7 @@
+{
+  "laddu":  {"voice":"hm_omega","speed":1.12,"pitch":1.28},
+  "kaalu":  {"voice":"hm_psi","speed":0.88,"pitch":0.80},
+  "chintu": {"voice":"hm_psi","speed":1.18,"pitch":1.0,"nasal":true},
+  "rani":   {"voice":"hf_alpha","speed":0.85,"pitch":0.90},
+  "amma":   {"voice":"hf_beta","speed":0.95,"pitch":0.95}
+}

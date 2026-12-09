@@ -1,0 +1,13 @@
+# ₹500 Mein Bharat – series kit (Laddu Anna)
+
+Reusable code for the daily Hindi story Short. Base engine = faceless-shorts "Tall Tale 3D" example (copy it with
+`new_video.sh tall-tale epNN`, then overlay these files).
+
+- `src/core/toon.js` – patched Toon engine: turban hat, thin moustache, jeans legs, backpack, diary, sleeves, eye whites, sunglasses, bindi, props (selfie, dabba, notes, phone).
+- `src/core/critters.js` – Kaalu (dog) and Rani (cycle) cut-outs.
+- `src/core/laddu_world.js` – Lal Darwaza square + chai stall (`lalDarwazaSquare`), reusable pieces.
+- `src/core/captions.js` – Hindi (Devanagari) word-synced captions + speaker pills. Needs fonts NotoSansDevanagari-700/900.woff2 (npm `@fontsource/noto-sans-devanagari`, `devanagari` subset) in `fonts/` and the @font-face lines in `index.html`.
+- `tools/cast_voice.py` + `voices.json` – multi-voice Hindi Kokoro generator (LOCKED voice settings).
+- `episodes/epNN-script.json`, `episodes/epNN-shots.js` – per-episode script and shot list. `LOOK` in ep01-shots.js defines the cast looks (keep identical).
+
+Locked voices: Laddu hm_omega x1.12 pitch 1.28 · Kaalu hm_psi x0.88 pitch 0.80 · Chintu hm_psi x1.18 pitch 1.0 + nasal EQ · Rani hf_alpha x0.85 pitch 0.90 · Amma hf_beta x0.95 pitch 0.95 (phone filter on call lines).

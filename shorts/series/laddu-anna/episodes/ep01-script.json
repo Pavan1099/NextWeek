@@ -1,0 +1,68 @@
+{
+ "title": "Ep 1 | लाल दरवाज़ा | ₹500 Mein Bharat",
+ "voice": "hm_omega",
+ "lead": 0.3,
+ "outro": 1.4,
+ "gap": 0.22,
+ "music": "bounce",
+ "sources": [
+  "The Hans India, 'Lal Darwaza Temple reflects communal harmony' (2018-07-25): Simhavahini Mahankali Temple, Lal Darwaza, Bonalu festivities",
+  "Wikipedia, 'Lal Darwaza': old neighbourhood of Hyderabad, named for a large red door; home of the Bonalu (Bonala Jathara) festival, described as the biggest cultural festival in Telangana"
+ ],
+ "lines": [
+  {
+   "who": "laddu",
+   "text": "सुनो सुनो! मैं, लड्डू अन्ना, सिर्फ़ पाँच सौ रुपये में पूरा हिंदुस्तान घूमूँगा!"
+  },
+  {
+   "who": "rani",
+   "text": "हाय राम! फिर से मुझे ही घसीटेगा? मेरे बूढ़े टायर!"
+  },
+  {
+   "who": "chintu",
+   "text": "हे गाइज़! चिंटू चिकना रेड्डी हियर! ये चायवाला पाँच सौ में इंडिया घूमेगा? बेट लगा लो, एक हफ़्ते में वापस!"
+  },
+  {
+   "who": "laddu",
+   "text": "क्या रे मामू! पैसा कम है, पर हौसला फुल टैंक, मामू!"
+  },
+  {
+   "who": "chintu",
+   "text": "बेट? डन! डे वन पे ही रोएगा!"
+  },
+  {
+   "who": "amma",
+   "text": "अरे पगले! ये ले पाँच सौ रुपये, और बिरयानी का डब्बा।"
+  },
+  {
+   "who": "rani",
+   "text": "पाँच सौ में? मेरा तेल भी नहीं आएगा!"
+  },
+  {
+   "who": "laddu",
+   "text": "अम्मा, मैं अब्बा की डायरी में हर राज्य टिक करूँगा!"
+  },
+  {
+   "who": "laddu",
+   "text": "पीछे लाल दरवाज़ा, सिंहवाहिनी महांकाली मंदिर, जहाँ का बोनालु पूरे तेलंगाना में मशहूर है, और यहीं से मेरा सफ़र शुरू!"
+  },
+  {
+   "who": "amma",
+   "text": "बेटा, खाना खाया?",
+   "phone": true
+  },
+  {
+   "who": "laddu",
+   "text": "हौ अम्मा, अभी डब्बा खोलता हूँ!"
+  },
+  {
+   "who": "kaalu",
+   "text": "बिरयानी? अब मेरी!"
+  },
+  {
+   "who": "laddu",
+   "text": "अरे! मेरा डब्बा!",
+   "gap": 0.3
+  }
+ ]
+}
