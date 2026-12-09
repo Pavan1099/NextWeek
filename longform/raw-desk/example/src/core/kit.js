@@ -450,3 +450,18 @@ export function gauge(x, y, r, v, { label = '', color = C.pink, size = 120, labe
   text(Math.round(v) + '%', x, y + size * 0.62, { font: F.head, weight: '700', size, color, align: 'center' });
   if (label) text(label, x, y + size * 1.3, { font: F.type, size: 38, color: labelColor, align: 'center' });
 }
+/** a simple doodled building (no symbols of any faith): kind = 'school' | 'hospital' | 'charity' | 'hall' */
+export function building(x, y, s = 1, { label = '', color = C.cyan, kind = 'hall', p = 1, labelColor = C.ink } = {}) {
+  if (p <= 0) return; const k = lerp(0.6, 1, eob(clamp(p)));
+  ctx.save(); ctx.translate(x, y); ctx.scale(s * k, s * k); ctx.globalAlpha = clamp(p * 3);
+  ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fillRect(-110 + 10, -120 + 14, 220, 240);
+  ctx.fillStyle = color; ctx.fillRect(-110, -120, 220, 240);
+  ctx.fillStyle = C.ink; ctx.beginPath(); ctx.moveTo(-135, -118); ctx.lineTo(0, -200); ctx.lineTo(135, -118); ctx.closePath(); ctx.fill();
+  ctx.fillStyle = C.white; for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) ctx.fillRect(-80 + c * 60, -90 + r * 70, 40, 44);
+  ctx.fillStyle = C.ink; ctx.fillRect(-25, 50, 50, 70);
+  if (kind === 'school') { ctx.fillRect(100, -260, 6, 140); ctx.fillStyle = C.yellow; ctx.fillRect(106, -260, 60, 38); }
+  if (kind === 'hospital') { ctx.fillStyle = C.white; ctx.beginPath(); ctx.arc(0, -150, 30, 0, TAU); ctx.fill(); ctx.fillStyle = C.cyan; ctx.fillRect(-7, -170, 14, 40); ctx.fillRect(-20, -157, 40, 14); }
+  if (kind === 'charity') { ctx.fillStyle = C.pink; ctx.beginPath(); ctx.moveTo(0, -128); ctx.bezierCurveTo(-40, -150, -30, -185, 0, -165); ctx.bezierCurveTo(30, -185, 40, -150, 0, -128); ctx.fill(); }
+  ctx.restore();
+  if (label) text(label, x, y + 150 * s, { font: F.head, weight: '700', size: 40 * s, color: labelColor, align: 'center', p: clamp(p * 2) });
+}
