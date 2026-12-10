@@ -1,0 +1,304 @@
+{
+ "title": "India and Bangladesh's 30-Year River Deal Runs Out. Now What?",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "channel": "Next Week",
+ "gap": 0.42,
+ "music": "desk",
+ "part": 1,
+ "lead": 4.4,
+ "outro": 1.2,
+ "sources": [
+  "Outlook India, 7 Dec 2026 / Daily Sun (reprint of ThePrint), 10 Dec 2026 / Dainik Jagran English, 10 Dec 2026: 1996 Ganga Water Treaty signed 12 Dec 1996 in New Delhi by PMs H D Deve Gowda and Sheikh Hasina, 30-year term, expires 12 Dec 2026; dry season 1 Jan-31 May in 10-day periods; formula: <=70,000 cusecs split equally, 70,000-75,000 Bangladesh 35,000, >75,000 India 40,000; 35,000 cusecs each in alternate 10-day periods 11 Mar-10 May; below 50,000 cusecs 'immediate consultations'",
+  "Wikipedia 'Ganges water dispute' / ThePrint (via Daily Sun), 10 Dec 2026 / The Quint, 15 Sep 2026: Farakka Barrage built by India (1975) to divert water into the Hooghly to flush silt and keep Kolkata Port navigable",
+  "Wikipedia 'Ganges water dispute' / Al Jazeera, 8 Dec 2026 / Daily Sun (ThePrint), 10 Dec 2026: Bangladesh protested at the UN General Assembly (31st session, 1976); 1977 five-year agreement (Morarji Desai, Ziaur Rahman) lapsed 1982; interim arrangements until 1996; Shafaqna, 10 Dec 2026: about eight years without a binding instrument",
+  "Outlook India, 7 Dec 2026 (bdnews24) / Dainik Jagran English, 10 Dec 2026: Water Resources Minister Shahid Uddin Chowdhury Anee: bring back the 1977 guarantee clause",
+  "Al Jazeera, 17 Feb 2026 / Dawn, Feb 2026 / AIR News, 17 Feb 2026: Tarique Rahman (BNP) sworn in as Bangladesh PM",
+  "Al Jazeera, 8 Dec 2026 / DW (via Sureno), 10 Dec 2026: Sheikh Hasina ousted in August 2024, lives in India",
+  "Dhaka Tribune / The Daily Pioneer, 2026: BNP secretary general Mirza Fakhrul: Bangladesh-India relations depend on Ganges treaty renewal",
+  "Al Jazeera, 8 Dec 2026 / Outlook India, 7 Dec 2026: Bangladesh technical committee formed June 2026, led by PM's adviser Rashed Al Mahmud Titumir; asked India for a matching committee",
+  "Outlook India, 7 Dec 2026 / Daily Sun (ThePrint), 10 Dec 2026: Bangladesh wrote to India four times since June 2026",
+  "Dainik Jagran English, 10 Dec 2026 / ThePrint (via Daily Sun), 10 Dec 2026 / Al Jazeera, 8 Dec 2026: Jal Shakti Minister C R Patil's letter: 'the necessary urgency and commitment'; no date for talks or JRC meeting",
+  "Outlook India, 7 Dec 2026 (MEA spokesperson Randhir Jaiswal, 1 Dec) / Al Jazeera, 8 Dec 2026: India wants the issue handled through the Joint Rivers Commission",
+  "Daily Sun (reprint of ThePrint), 10 Dec 2026 / Al Jazeera, 8 Dec 2026: talks before 12 Dec 'highly unlikely' (govt sources); formal negotiations not begun; renegotiation 'will take time'; treaty 'in its present form cannot continue'",
+  "Dainik Jagran English, 10 Dec 2026 / ThePrint (via Daily Sun), 10 Dec 2026: India wants a new agreement reflecting population growth, climate change and needs of Bihar and West Bengal; Shafaqna, 10 Dec 2026 / Particle, Dec 2026: Indian view that fixed guarantees shift climate risk to India",
+  "Al Jazeera, 8 Dec 2026 / DW (via Sureno), 10 Dec 2026 / Outlook, 7 Dec 2026: salinity in south-west Bangladesh and the Sundarbans; Gorai river nearly dried up",
+  "Outlook India, 7 Dec 2026 / Al Jazeera, 8 Dec 2026: Bangladesh ministers differ: Anee wants a new/revised deal with a guarantee; State Minister for Foreign Affairs Shama Obaed prefers renewing the existing treaty"
+ ],
+ "lines": [
+  {
+   "text": "Every year, from the first of January to the end of May, India and Bangladesh share one river, ten days at a time.",
+   "hi": [
+    "ten"
+   ]
+  },
+  {
+   "text": "The rules for that were signed on the twelfth of December, nineteen ninety-six, for thirty years.",
+   "hi": [
+    "thirty"
+   ]
+  },
+  {
+   "text": "Thirty years after the twelfth of December, nineteen ninety-six, is the twelfth of December, twenty twenty-six.",
+   "hi": [
+    "twenty-six"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "So everyone involved had three decades of notice.",
+   "gap": 0.8
+  },
+  {
+   "text": "And as this was being made, the two governments had not even started formal talks on what comes next.",
+   "hi": [
+    "talks"
+   ]
+  },
+  {
+   "text": "India's position is that the old terms cannot continue in their present form."
+  },
+  {
+   "text": "Bangladesh's position is that it would like a guarantee. And also a reply.",
+   "hi": [
+    "reply"
+   ],
+   "gap": 0.7
+  },
+  {
+   "text": "The river's position, as usual, is downhill.",
+   "hi": [
+    "downhill"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "So today, five things."
+  },
+  {
+   "text": "One, what actually runs out. Two, how we got here."
+  },
+  {
+   "text": "Three, the letters. Four, the politics back home, on both sides of the border."
+  },
+  {
+   "text": "And five, what happens to the water now.",
+   "hi": [
+    "water"
+   ]
+  },
+  {
+   "text": "Chapter one. What actually runs out.",
+   "gap": 0.6
+  },
+  {
+   "text": "The river is the Ganga, which becomes the Padma once it crosses into Bangladesh.",
+   "hi": [
+    "Padma"
+   ]
+  },
+  {
+   "text": "Just before the border, in West Bengal, sits the Farakka Barrage, built by India in nineteen seventy-five.",
+   "hi": [
+    "Farakka"
+   ]
+  },
+  {
+   "text": "Its job is to push part of the river into the Hooghly, to flush silt away from the port of Kolkata."
+  },
+  {
+   "text": "A cusec, for the record, is one cubic foot of water every second. Picture a big bucket, every second, forever.",
+   "hi": [
+    "cusec"
+   ]
+  },
+  {
+   "text": "And in the dry months, every cusec sent towards Kolkata is a cusec that doesn't go on to Bangladesh."
+  },
+  {
+   "text": "The nineteen ninety-six treaty splits the flow at Farakka from January to May, in ten-day periods."
+  },
+  {
+   "text": "If the river carries seventy thousand cusecs or less, the two countries split it half and half.",
+   "hi": [
+    "half"
+   ]
+  },
+  {
+   "text": "Between seventy and seventy-five thousand, Bangladesh gets thirty-five thousand, and India keeps the rest."
+  },
+  {
+   "text": "Above seventy-five thousand, India takes forty thousand, and Bangladesh gets the balance."
+  },
+  {
+   "text": "And in the driest weeks, from March to May, each side is guaranteed thirty-five thousand cusecs in turns. Ten days on, ten days off.",
+   "hi": [
+    "turns"
+   ]
+  },
+  {
+   "text": "It is, in short, a timeshare. For a river.",
+   "hi": [
+    "timeshare"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "There is one catch. If the flow drops below fifty thousand, the treaty doesn't promise anyone a number."
+  },
+  {
+   "text": "It promises a meeting. Immediate consultations.",
+   "hi": [
+    "meeting"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "That is the arrangement that reaches its end date on the twelfth of December."
+  },
+  {
+   "text": "Chapter two. How we got here.",
+   "gap": 0.6
+  },
+  {
+   "text": "When Farakka started running in nineteen seventy-five, there was no long-term deal at all."
+  },
+  {
+   "text": "Bangladesh took its complaint all the way to the United Nations General Assembly.",
+   "hi": [
+    "United"
+   ]
+  },
+  {
+   "text": "In nineteen seventy-seven, the two governments signed a five-year agreement with a guarantee clause: a minimum share for Bangladesh, even in a bad year.",
+   "hi": [
+    "guarantee"
+   ]
+  },
+  {
+   "text": "It ran out in nineteen eighty-two, and was not renewed."
+  },
+  {
+   "text": "What followed was a string of short-term arrangements, and some years with nothing binding at all.",
+   "gap": 0.6
+  },
+  {
+   "text": "Then, in December nineteen ninety-six, Prime Ministers Deve Gowda and Sheikh Hasina signed a thirty-year treaty in New Delhi.",
+   "hi": [
+    "thirty-year"
+   ]
+  },
+  {
+   "text": "It had the formula, the turn-taking for the driest weeks, and that meeting. But not the old minimum-share guarantee."
+  },
+  {
+   "text": "Thirty years is a long time. Long enough for both countries to change governments several times.",
+   "gap": 0.6
+  },
+  {
+   "text": "The Bangladeshi leader who signed it lost power in twenty twenty-four, and now lives in India."
+  },
+  {
+   "text": "Bangladesh is now run by Prime Minister Tarique Rahman, whose party was in opposition when the treaty was signed."
+  },
+  {
+   "text": "And his party now says relations with India depend on renewing it.",
+   "gap": 0.7
+  },
+  {
+   "text": "In New Delhi, the party that now has to decide was also in opposition in nineteen ninety-six."
+  },
+  {
+   "text": "So both of the treaty's current owners inherited it from their rivals. Which, in South Asian politics, is the warmest possible handover.",
+   "hi": [
+    "warmest"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "Chapter three. The letters.",
+   "gap": 0.6
+  },
+  {
+   "text": "Bangladesh got its new government in February. By June, it had a committee ready for renewal talks."
+  },
+  {
+   "text": "It asked India to set up a matching committee. Then it wrote again. And again.",
+   "hi": [
+    "again"
+   ]
+  },
+  {
+   "text": "By early December, Dhaka says it had written to India four times since June.",
+   "hi": [
+    "four"
+   ]
+  },
+  {
+   "text": "India's Jal Shakti Minister, C R Patil, did reply."
+  },
+  {
+   "text": "His letter said India would approach the process with, quote, the necessary urgency and commitment.",
+   "hi": [
+    "urgency"
+   ]
+  },
+  {
+   "text": "It did not give a date for talks.",
+   "gap": 1.0
+  },
+  {
+   "text": "Bangladesh's water minister complained that the reply simply skipped the question of when."
+  },
+  {
+   "text": "Officially, India says river issues go through the Joint Rivers Commission, a body both countries already have."
+  },
+  {
+   "text": "And government sources told ThePrint that talks before the twelfth were highly unlikely, and that renegotiation will take time.",
+   "gap": 0.6
+  },
+  {
+   "text": "India's case, on its own terms, is not unreasonable."
+  },
+  {
+   "text": "Officials say the population has grown, the climate has changed, and Bihar and West Bengal need more water than they did in nineteen ninety-six."
+  },
+  {
+   "text": "Indian analysts add that a fixed guarantee would leave India carrying the risk of every dry year on its own."
+  },
+  {
+   "text": "Bangladesh's case is not unreasonable either. It is the country downstream.",
+   "hi": [
+    "downstream"
+   ]
+  },
+  {
+   "text": "Its south-west needs that dry-season flow to keep sea salt out of its farms, and out of the Sundarbans."
+  },
+  {
+   "text": "Its ministers, though, have not been saying quite the same thing."
+  },
+  {
+   "text": "The water minister wants a new deal, with the old nineteen seventy-seven guarantee brought back."
+  },
+  {
+   "text": "The state minister for foreign affairs has said she would prefer to simply renew the existing treaty.",
+   "hi": [
+    "renew"
+   ]
+  },
+  {
+   "text": "So one country has no date for talks, and the other has two positions to bring to them.",
+   "hi": [
+    "two"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "And neither of those is the hardest part. The hardest part is back home."
+  },
+  {
+   "text": "Which brings us to chapter four. The politics on each side of the border."
+  }
+ ]
+}

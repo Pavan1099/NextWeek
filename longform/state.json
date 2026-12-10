@@ -38,6 +38,18 @@
       ],
       "published_url": "https://www.youtube.com/watch?v=Ys3XH1J42XI",
       "note": "Part 1 done 2026-12-09: 6:05 (364.6 s), CRF18 render re-encoded slow/animation CRF20 (96.3 MB = 91.8 MiB). Part 2 (script-part2.json, ~780 words: ch4 how the time was used, ch5 FCRA bill + what next + recap) must be 5:00-7:30; total target ~11.5 min. New kit components (monthGrid, book, gauge) are in raw-desk/example kit.js. Thumbnail options in plan.md. Part 2 done 2026-12-10: 5:33 (333.3 s), CRF18 render re-encoded slow/animation CRF20 (90.5 MB). Script updated for 9 Dec news: FCRA JPC chairman says the committee will seek an extension (PTI/ETV Bharat + NewzNow); new kit component building(). Published 2026-12-10: 11:38 (part1 6:05 + part2 5:33), final.mp4 90.7 MB graded, two-pass slow/animation at 872 kbps (first pass-2 attempt failed on MB-tree frame mismatch; fixed with -fps_mode cfr -r 30 in both passes). Thumbnail set (7|DAYS + 824 MPs!)."
+    },
+    {
+      "id": "2026-12-11-ganga-treaty",
+      "topic": "The 1996 India-Bangladesh Ganga Water Treaty (Farakka) reaches its 30-year end date on 12 Dec 2026 with no renewal talks: formula, history, letters vs 'urgency', both sides' cases, politics at home (Bihar, West Bengal), what happens after lapse",
+      "topic_request": null,
+      "title": "India and Bangladesh's 30-Year River Deal Runs Out. Now What?",
+      "started": "2026-12-11",
+      "parts_done": [
+        1
+      ],
+      "published_url": null,
+      "note": "Part 1 done 2026-12-11: 6:25 (384.8 s), CRF18 render (165 MB) re-encoded slow/animation CRF22 (77.3 MB; CRF20 was 101.4 MB). Part 2 (script-part2.json) is a DRAFT of ~600 words: expand to 720-1,000 words (5:00-7:30) and update for news of 11-13 Dec (did it lapse? interim deal?); verify 'more than fifty other rivers' and 'its ally governs Patna'. Total target ~12-13 min. New kit components (river, barrage, envelope, bucket, flowTube, tap, salt, tree) are in raw-desk/example kit.js; the schematic riverMap helper is in part1-src/shots.js. Thumbnail options in plan.md."
     }
   ]
 }

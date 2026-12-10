@@ -1,0 +1,192 @@
+{
+ "title": "India and Bangladesh's 30-Year River Deal Runs Out. Now What?",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "channel": "Next Week",
+ "gap": 0.42,
+ "music": "desk",
+ "part": 2,
+ "lead": 0.6,
+ "outro": 1.2,
+ "sources": [
+  "Outlook India, 7 Dec 2026 / Daily Sun (reprint of ThePrint), 10 Dec 2026 / Dainik Jagran English, 10 Dec 2026: 1996 Ganga Water Treaty signed 12 Dec 1996 in New Delhi by PMs H D Deve Gowda and Sheikh Hasina, 30-year term, expires 12 Dec 2026; dry season 1 Jan-31 May in 10-day periods; formula: <=70,000 cusecs split equally, 70,000-75,000 Bangladesh 35,000, >75,000 India 40,000; 35,000 cusecs each in alternate 10-day periods 11 Mar-10 May; below 50,000 cusecs 'immediate consultations'",
+  "Wikipedia 'Ganges water dispute' / ThePrint (via Daily Sun), 10 Dec 2026 / The Quint, 15 Sep 2026: Farakka Barrage built by India (1975) to divert water into the Hooghly to flush silt and keep Kolkata Port navigable",
+  "Wikipedia 'Ganges water dispute' / Al Jazeera, 8 Dec 2026 / Daily Sun (ThePrint), 10 Dec 2026: Bangladesh protested at the UN General Assembly (31st session, 1976); 1977 five-year agreement (Morarji Desai, Ziaur Rahman) lapsed 1982; interim arrangements until 1996; Shafaqna, 10 Dec 2026: about eight years without a binding instrument",
+  "Outlook India, 7 Dec 2026 (bdnews24) / Dainik Jagran English, 10 Dec 2026: Water Resources Minister Shahid Uddin Chowdhury Anee: bring back the 1977 guarantee clause",
+  "Al Jazeera, 17 Feb 2026 / Dawn, Feb 2026 / AIR News, 17 Feb 2026: Tarique Rahman (BNP) sworn in as Bangladesh PM",
+  "Al Jazeera, 8 Dec 2026 / DW (via Sureno), 10 Dec 2026: Sheikh Hasina ousted in August 2024, lives in India",
+  "Dhaka Tribune / The Daily Pioneer, 2026: BNP secretary general Mirza Fakhrul: Bangladesh-India relations depend on Ganges treaty renewal",
+  "Al Jazeera, 8 Dec 2026 / Outlook India, 7 Dec 2026: Bangladesh technical committee formed June 2026, led by PM's adviser Rashed Al Mahmud Titumir; asked India for a matching committee",
+  "Outlook India, 7 Dec 2026 / Daily Sun (ThePrint), 10 Dec 2026: Bangladesh wrote to India four times since June 2026",
+  "Dainik Jagran English, 10 Dec 2026 / ThePrint (via Daily Sun), 10 Dec 2026 / Al Jazeera, 8 Dec 2026: Jal Shakti Minister C R Patil's letter: 'the necessary urgency and commitment'; no date for talks or JRC meeting",
+  "Outlook India, 7 Dec 2026 (MEA spokesperson Randhir Jaiswal, 1 Dec) / Al Jazeera, 8 Dec 2026: India wants the issue handled through the Joint Rivers Commission",
+  "Daily Sun (reprint of ThePrint), 10 Dec 2026 / Al Jazeera, 8 Dec 2026: talks before 12 Dec 'highly unlikely' (govt sources); formal negotiations not begun; renegotiation 'will take time'; treaty 'in its present form cannot continue'",
+  "Dainik Jagran English, 10 Dec 2026 / ThePrint (via Daily Sun), 10 Dec 2026: India wants a new agreement reflecting population growth, climate change and needs of Bihar and West Bengal; Shafaqna, 10 Dec 2026 / Particle, Dec 2026: Indian view that fixed guarantees shift climate risk to India",
+  "Al Jazeera, 8 Dec 2026 / DW (via Sureno), 10 Dec 2026 / Outlook, 7 Dec 2026: salinity in south-west Bangladesh and the Sundarbans; Gorai river nearly dried up",
+  "Outlook India, 7 Dec 2026 / Al Jazeera, 8 Dec 2026: Bangladesh ministers differ: Anee wants a new/revised deal with a guarantee; State Minister for Foreign Affairs Shama Obaed prefers renewing the existing treaty",
+  "ThePrint (PTI), 10 Sep 2026 / Deccan Chronicle, Aug-Sep 2026 / TBS News, 2026: JD(U)'s Sanjay Kumar Jha: 'Bihar's water has been stolen for 30 years and transferred to Bangladesh' (his claim); treaty should not be renewed in its present form; silt on the Bihar side of Farakka worsens floods (his claim)",
+  "ThePrint, 24 Jun 2024 / Scroll, Jun 2024 / Deccan Herald, Jun 2024: Mamata Banerjee's letter to PM Modi: talks without West Bengal 'neither acceptable nor desirable'; Centre denied the claim, said the state was consulted",
+  "ETV Bharat, 5 May 2026 / bdnews24, 19 May 2026 / Al Jazeera, 8 Dec 2026: BJP won the 2026 West Bengal election; Suvendu Adhikari chief minister; BJP governs both New Delhi and West Bengal; 2011 Teesta draft blocked by Mamata Banerjee",
+  "Wikipedia 'Ganges water dispute' / Particle, Dec 2026: India says the allocation leaves too little water for Kolkata Port and the NTPC Farakka power station",
+  "Outlook India, 7 Dec 2026 / Al Jazeera, 8 Dec 2026: on lapse, the formula, 10-day schedule, monitoring and dispute mechanism no longer bind; Joint Rivers Commission continues; next sharing season starts 1 Jan",
+  "Daily Sun (ThePrint), 10 Dec 2026 / Outlook India, 7 Dec 2026: Indian official: expiry 'does not in any way mean that India will stop or curtail the flow'; flows continued after the 1982 lapse",
+  "bdnews24, 19 May 2026 (NDTV) / Dainik Jagran English, 10 Dec 2026 / Particle, Dec 2026: options: short-term arrangement considered by New Delhi; Dhaka may seek international mediation",
+  "Al Jazeera, 8 Dec 2026 / ETV Bharat, 5 May 2026: Teesta seen as the next test"
+ ],
+ "lines": [
+  {
+   "text": "Chapter four. The politics back home.",
+   "gap": 0.6
+  },
+  {
+   "text": "Start in Bihar, where most of the river's flow at Farakka actually comes from."
+  },
+  {
+   "text": "In September, J D U national working president Sanjay Kumar Jha said Bihar's water has been stolen for thirty years and transferred to Bangladesh.",
+   "hi": [
+    "stolen"
+   ]
+  },
+  {
+   "text": "That's his claim, and he wants the treaty not renewed in its present form."
+  },
+  {
+   "text": "He also blames silt piling up behind Farakka for making Bihar's floods worse, a complaint you will also hear from farmers along the river."
+  },
+  {
+   "text": "And he pointed out who was in charge in nineteen ninety-six: a foreign minister, and a Bihar chief minister, Lalu Prasad, from rival parties.",
+   "gap": 0.6
+  },
+  {
+   "text": "Blaming whoever signed it is the one part of this treaty that has never needed renewing.",
+   "hi": [
+    "renewing"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "Then there is West Bengal, the state that actually hosts the barrage."
+  },
+  {
+   "text": "In June twenty twenty-four, then Chief Minister Mamata Banerjee wrote to the Prime Minister that talks without her state were neither acceptable nor desirable.",
+   "hi": [
+    "desirable"
+   ]
+  },
+  {
+   "text": "The Centre denied it, and said the state had been consulted."
+  },
+  {
+   "text": "She had also pulled out of a near-final Teesta river deal back in twenty eleven."
+  },
+  {
+   "text": "For years, that gave New Delhi a convenient explanation for slow water diplomacy: Kolkata."
+  },
+  {
+   "text": "Then, in May twenty twenty-six, the B J P won West Bengal. Suvendu Adhikari became chief minister.",
+   "hi": [
+    "West"
+   ]
+  },
+  {
+   "text": "So today, the same party governs New Delhi and Kolkata, and its ally governs Patna.",
+   "hi": [
+    "same"
+   ]
+  },
+  {
+   "text": "Which is the first time in decades that nobody at home can be blamed for the hold-up. Somehow, there is still a hold-up.",
+   "gap": 0.9
+  },
+  {
+   "text": "India also points to Kolkata Port, which still needs water to keep its channel open, and to the Farakka power station, which needs it for cooling."
+  },
+  {
+   "text": "Across the border, the politics run the other way."
+  },
+  {
+   "text": "For any government in Dhaka, the Ganga is about farms, salt and pride, and nobody wants to be the one who settled for less.",
+   "gap": 0.6
+  },
+  {
+   "text": "Add a former prime minister living in India, and a long list of other complaints, and the river is carrying a lot more than water."
+  },
+  {
+   "text": "Which brings us to chapter five. What happens now."
+  },
+  {
+   "text": "Chapter five. What happens now.",
+   "gap": 0.6
+  },
+  {
+   "text": "First, the good news. The river does not stop.",
+   "hi": [
+    "stop"
+   ]
+  },
+  {
+   "text": "An Indian official told ThePrint the expiry does not in any way mean India will stop or curtail the flow.",
+   "hi": [
+    "curtail"
+   ]
+  },
+  {
+   "text": "And when the old deal lapsed in nineteen eighty-two, water did keep flowing."
+  },
+  {
+   "text": "What goes is the paperwork: the formula, the ten-day schedule, the joint monitoring and the dispute process.",
+   "hi": [
+    "paperwork"
+   ]
+  },
+  {
+   "text": "And the next dry season starts on the first of January, nineteen days later."
+  },
+  {
+   "text": "So there are roughly three roads from here."
+  },
+  {
+   "text": "One, a short-term extension or interim arrangement, which New Delhi has been reported to be considering."
+  },
+  {
+   "text": "Two, a brand new treaty, which both sides say they want, and which nobody expects quickly."
+  },
+  {
+   "text": "Three, nothing formal at all, with Dhaka reported to be weighing international mediation."
+  },
+  {
+   "text": "Experts on both sides warn the real fight isn't the water. It's the precedent.",
+   "hi": [
+    "precedent"
+   ]
+  },
+  {
+   "text": "Because after the Ganga comes the Teesta, and more than fifty other rivers the two countries share."
+  },
+  {
+   "text": "So, a quick recap."
+  },
+  {
+   "text": "A thirty-year deal to share the Ganga's dry-season water ran to its end date on the twelfth of December."
+  },
+  {
+   "text": "Bangladesh wrote four letters. India replied with urgency, and no date."
+  },
+  {
+   "text": "Bihar says it was short-changed. West Bengal used to say it was left out. Dhaka says it needs a guarantee."
+  },
+  {
+   "text": "Everyone agrees the old deal can't simply carry on. Nobody has yet agreed what replaces it."
+  },
+  {
+   "text": "The river, meanwhile, will keep flowing towards the sea, exactly as it did before the treaty."
+  },
+  {
+   "text": "It just won't have any paperwork.",
+   "hi": [
+    "paperwork"
+   ],
+   "gap": 0.6
+  }
+ ]
+}

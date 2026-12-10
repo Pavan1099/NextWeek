@@ -50,6 +50,7 @@ export function arrow(x0, y0, x1, y1, p = 1, color = C.red, w = 7, bend = 0.25, 
 }
 /** yellow highlighter swipe behind a word (draw BEFORE the text) */
 export function highlight(x, y, w, h = 56, p = 1, seed = 71) {
+  if (p <= 0) return;
   ctx.save(); ctx.globalAlpha = 0.85; ctx.fillStyle = C.hi; ctx.beginPath();
   const ww = w * clamp(p); ctx.moveTo(x - 8, y - h / 2 + jit(seed, 2)); ctx.lineTo(x + ww, y - h / 2 + 4 + jit(seed + 1, 2)); ctx.lineTo(x + ww + 6, y + h / 2 + jit(seed + 2, 2)); ctx.lineTo(x - 4, y + h / 2 - 3); ctx.closePath(); ctx.fill(); ctx.restore();
 }
@@ -464,4 +465,91 @@ export function building(x, y, s = 1, { label = '', color = C.cyan, kind = 'hall
   if (kind === 'charity') { ctx.fillStyle = C.pink; ctx.beginPath(); ctx.moveTo(0, -128); ctx.bezierCurveTo(-40, -150, -30, -185, 0, -165); ctx.bezierCurveTo(30, -185, 40, -150, 0, -128); ctx.fill(); }
   ctx.restore();
   if (label) text(label, x, y + 150 * s, { font: F.head, weight: '700', size: 40 * s, color: labelColor, align: 'center', p: clamp(p * 2) });
+}
+
+// ───────────── added 11 Dec 2026 "India and Bangladesh's 30-Year River Deal Runs Out" ─────────────
+/** a flowing water ribbon along a polyline: bright cyan body + moving white flow dashes. w = width px, p = draw progress */
+export function river(pts, w = 60, { p = 1, color = C.cyan, flow = 1, seed = 7001, t = NOW.t } = {}) {
+  if (p <= 0 || w <= 0.5) return;
+  const out = []; for (let i = 0; i < pts.length - 1; i++) { const [x0, y0] = pts[i], [x1, y1] = pts[i + 1], n = Math.max(1, Math.round(Math.hypot(x1 - x0, y1 - y0) / 30)); for (let k = 0; k < n; k++) out.push([lerp(x0, x1, k / n), lerp(y0, y1, k / n)]); }
+  out.push(pts[pts.length - 1]);
+  const Ls = [0]; for (let i = 1; i < out.length; i++) Ls.push(Ls[i - 1] + Math.hypot(out[i][0] - out[i - 1][0], out[i][1] - out[i - 1][1]));
+  const tot = Ls[Ls.length - 1], stop = tot * clamp(p);
+  const path = () => { ctx.beginPath(); let first = true; for (let i = 0; i < out.length; i++) { if (Ls[i] > stop) break; const [x, y] = out[i]; first ? ctx.moveTo(x, y) : ctx.lineTo(x, y); first = false; } };
+  ctx.save(); ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  path(); ctx.strokeStyle = 'rgba(0,0,0,0.3)'; ctx.lineWidth = w + 14; ctx.translate(6, 8); ctx.stroke(); ctx.translate(-6, -8);
+  path(); ctx.strokeStyle = '#0E7490'; ctx.lineWidth = w + 10; ctx.stroke();
+  path(); ctx.strokeStyle = color; ctx.lineWidth = w; ctx.stroke();
+  if (flow > 0 && w > 10) { path(); ctx.setLineDash([w * 0.9, w * 1.6]); ctx.lineDashOffset = -t * 160 * flow; ctx.strokeStyle = 'rgba(255,255,255,0.75)'; ctx.lineWidth = Math.max(3, w * 0.16); ctx.stroke(); ctx.setLineDash([]); }
+  ctx.restore();
+}
+/** a barrage across a river: concrete deck with gates; gate opening 0..1 shown by gate lift */
+export function barrage(x, y, s = 1, { rot = 0, label = '', gates = 7, open = 0.5, p = 1 } = {}) {
+  if (p <= 0) return; const k = lerp(0.6, 1, eob(clamp(p)));
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s * k, s * k); ctx.globalAlpha = clamp(p * 3);
+  const w = 120, h = 40 * gates + 30;
+  ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fillRect(-w / 2 + 8, -h / 2 + 10, w, h);
+  ctx.fillStyle = '#E9E2F2'; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.strokeStyle = C.ink; ctx.lineWidth = 5; ctx.strokeRect(-w / 2, -h / 2, w, h);
+  for (let i = 0; i < gates; i++) { const gy = -h / 2 + 15 + i * 40; ctx.fillStyle = C.ink; ctx.fillRect(-w / 2 + 14, gy + 4, w - 28, 30 * (1 - clamp(open) * 0.75)); ctx.fillStyle = C.yellow; ctx.fillRect(-w / 2 + 14, gy + 4, 10, 30); }
+  ctx.restore();
+  if (label) text(label, x, y + (h / 2 + 40) * s, { font: F.head, weight: '700', size: 40 * s, color: C.ink, align: 'center', p: clamp(p * 2) });
+}
+/** a letter envelope; open 0..1 lifts the flap; label typed on the front */
+export function envelope(x, y, s = 1, { rot = 0, label = '', open = 0, color = C.white, p = 1, stampTxt = '' } = {}) {
+  if (p <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.globalAlpha = clamp(p * 3);
+  const w = 420, h = 260;
+  ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fillRect(-w / 2 + 10, -h / 2 + 14, w, h);
+  ctx.fillStyle = color; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.strokeStyle = C.ink; ctx.lineWidth = 4; ctx.strokeRect(-w / 2, -h / 2, w, h);
+  const fy = lerp(20, -h * 0.95, eo(clamp(open)));
+  ctx.beginPath(); ctx.moveTo(-w / 2, -h / 2); ctx.lineTo(0, fy); ctx.lineTo(w / 2, -h / 2); ctx.fillStyle = C.paperShade; ctx.fill(); ctx.stroke();
+  ctx.fillStyle = C.pink; ctx.fillRect(w / 2 - 90, -h / 2 + 20, 64, 76);
+  if (stampTxt) text(stampTxt, w / 2 - 58, -h / 2 + 58, { font: F.head, weight: '700', size: 34, color: C.white, align: 'center' });
+  if (label) text(label, 0, 60, { font: F.type, size: 36, color: C.ink, align: 'center', maxW: w - 60 });
+  ctx.restore();
+}
+/** a bucket, fill 0..1 of water, tilt pours */
+export function bucket(x, y, s = 1, { fill = 0.7, tilt = 0, label = '' } = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(tilt); ctx.scale(s, s);
+  ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.beginPath(); ctx.moveTo(-110 + 10, -120 + 12); ctx.lineTo(110 + 10, -120 + 12); ctx.lineTo(80 + 10, 120 + 12); ctx.lineTo(-80 + 10, 120 + 12); ctx.fill();
+  ctx.save(); ctx.beginPath(); ctx.moveTo(-110, -120); ctx.lineTo(110, -120); ctx.lineTo(80, 120); ctx.lineTo(-80, 120); ctx.closePath(); ctx.fillStyle = C.yellow; ctx.fill(); ctx.clip();
+  const wy = 120 - 240 * clamp(fill); ctx.fillStyle = C.cyan; ctx.fillRect(-120, wy, 240, 260); ctx.restore();
+  ctx.strokeStyle = C.ink; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(-110, -120); ctx.lineTo(110, -120); ctx.lineTo(80, 120); ctx.lineTo(-80, 120); ctx.closePath(); ctx.stroke();
+  ctx.beginPath(); ctx.arc(0, -120, 120, Math.PI, TAU); ctx.lineWidth = 5; ctx.stroke();
+  if (label) text(label, 0, 30, { font: F.head, weight: '700', size: 46, color: C.ink, align: 'center' });
+  ctx.restore();
+}
+/** a vertical glass tube of flow split in two: a (bottom, colA) and b (top, colB) in flow units; scale px/unit */
+export function flowTube(x, y, a, b, { scale = 0.008, w = 220, max = 90000, colA = C.red, colB = C.cyan, labA = '', labB = '' } = {}) {
+  const H0 = max * scale;
+  ctx.fillStyle = 'rgba(0,0,0,0.3)'; ctx.fillRect(x - w / 2 + 10, y - H0 + 12, w, H0);
+  ctx.fillStyle = 'rgba(255,255,255,0.75)'; ctx.fillRect(x - w / 2, y - H0, w, H0);
+  const ha = a * scale, hb = b * scale;
+  ctx.fillStyle = colA; ctx.fillRect(x - w / 2, y - ha, w, ha);
+  ctx.fillStyle = colB; ctx.fillRect(x - w / 2, y - ha - hb, w, hb);
+  ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.fillRect(x - w / 2 + 14, y - H0, 16, H0);
+  hand([[x - w / 2, y - H0], [x - w / 2, y], [x + w / 2, y], [x + w / 2, y - H0]], C.ink, 6, 1, 7101, 0.8);
+  if (ha > 60 && labA) text(labA, x, y - ha / 2, { font: F.head, weight: '700', size: 40, color: C.white, align: 'center', maxW: w - 20 });
+  if (hb > 60 && labB) text(labB, x, y - ha - hb / 2, { font: F.head, weight: '700', size: 40, color: C.ink, align: 'center', maxW: w - 20 });
+}
+/** a tap/valve icon with water stream (on 0..1) */
+export function tap(x, y, s = 1, { on = 1, label = '', color = C.red } = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  if (on > 0) { ctx.fillStyle = C.cyan; ctx.globalAlpha = clamp(on); const sw = 70 * on; ctx.fillRect(58 - sw / 2, 40, sw, 230); ctx.beginPath(); ctx.ellipse(58, 275, 60 + 90 * on, 26, 0, 0, TAU); ctx.fill(); ctx.globalAlpha = 1; }
+  ctx.fillStyle = color; ctx.fillRect(-120, -30, 200, 60); ctx.fillRect(30, -30, 56, 80);
+  ctx.fillStyle = C.ink; ctx.fillRect(-20, -90, 30, 60); ctx.save(); ctx.translate(-5, -95); ctx.rotate(on * 1.2); ctx.fillRect(-70, -12, 140, 24); ctx.restore();
+  ctx.strokeStyle = C.ink; ctx.lineWidth = 4; ctx.strokeRect(-120, -30, 200, 60);
+  ctx.restore();
+  if (label) text(label, x - 20 * s, y + 340 * s, { font: F.head, weight: '700', size: 48 * s, color: C.ink, align: 'center' });
+}
+/** salt crystals (little white cubes) drifting; n crystals in a box, spread by p */
+export function salt(x, y, w, h, n, p = 1, seed = 7301) {
+  for (let i = 0; i < Math.floor(n * clamp(p)); i++) { const cx = x + rnd(seed + i) * w, cy = y + rnd(seed + i * 3) * h; ctx.save(); ctx.translate(cx + jit(seed + i, 1.5), cy); ctx.rotate(rnd(i) * 1.5); ctx.fillStyle = C.white; ctx.fillRect(-9, -9, 18, 18); ctx.strokeStyle = C.inkSoft; ctx.lineWidth = 2; ctx.strokeRect(-9, -9, 18, 18); ctx.restore(); }
+}
+/** a doodled tree (mangrove-ish) */
+export function tree(x, y, s = 1, color = '#C9A2F2') {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.strokeStyle = C.ink; ctx.lineWidth = 6; [[-30, 60], [0, 70], [30, 60]].forEach(([dx, dy]) => { ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(dx, dy * 0.4, dx * 1.4, dy); ctx.stroke(); });
+  ctx.fillStyle = C.kraftDark; ctx.fillRect(-8, -80, 16, 80);
+  ctx.fillStyle = color; [[-40, -100, 50], [30, -110, 55], [0, -140, 60]].forEach(([dx, dy, r]) => { ctx.beginPath(); ctx.arc(dx, dy, r, 0, TAU); ctx.fill(); });
+  ctx.restore();
 }
