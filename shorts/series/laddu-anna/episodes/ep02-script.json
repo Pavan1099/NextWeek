@@ -1,0 +1,28 @@
+{
+ "title": "Ep 2 | पुराने शहर की गलियाँ | ₹470 | ₹500 Mein Bharat",
+ "voice": "hm_omega",
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.18,
+ "music": "bounce",
+ "sources": [
+  "Telangana Tourism, 'Laad Bazaar': on one of the four major thoroughfares from the Charminar; 350+ shops selling lac bangles",
+  "Wikipedia, 'Laad Bazaar': market on one of the four main roads branching out from the Charminar; laad means lacquer, used to stud bangles"
+ ],
+ "lines": [
+  {"who": "laddu", "text": "रुक चोर! मेरी बिरयानी वापस दे!"},
+  {"who": "rani", "text": "हाय राम! धीरे चला, मेरे बूढ़े पहिए!"},
+  {"who": "kaalu", "text": "ये पागल पूरे पुराने शहर में मेरे पीछे दौड़ रहा है।"},
+  {"who": "laddu", "text": "क्या रे मामू! ये लाड बाज़ार है, चारमीनार के पास, जहाँ लाख की चूड़ियाँ मशहूर हैं!"},
+  {"who": "rani", "text": "आगे चूड़ियों की दुकान है! ब्रेक लगा, ब्रेक!"},
+  {"who": "laddu", "text": "ब्रेक नहीं है मामू!"},
+  {"who": "rani", "text": "हाय हाय! मेरा पहिया टेढ़ा हो गया!"},
+  {"who": "laddu", "text": "तीस रुपये मरम्मत। अब जेब में चार सौ सत्तर रुपये बचे।"},
+  {"who": "laddu", "text": "ले कालू, खा ले। भूखा चोर भी मेरा मेहमान है!"},
+  {"who": "kaalu", "text": "बिरयानी अच्छी है। ठीक है पागल, मैं तेरे साथ चलूँगा।"},
+  {"who": "amma", "text": "बेटा, खाना खाया?", "phone": true},
+  {"who": "laddu", "text": "हौ अम्मा, आज तो दावत हुई!"},
+  {"who": "chintu", "text": "हे गाइज़! चायवाला और कुत्ता? कल टैंक बंड पे चैलेंज, देखते हैं कौन जीतेगा!"},
+  {"who": "kaalu", "text": "ये पागल मुझे कहाँ ले जा रहा है?", "gap": 0.2}
+ ]
+}
