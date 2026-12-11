@@ -1,0 +1,84 @@
+{
+ "title": "Ep 4 | हैदराबाद–वारंगल हाईवे | ₹460 | ₹500 Mein Bharat",
+ "voice": "sarvam bulbul:v4-flash",
+ "lead": 0.25,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bounce",
+ "sources": [
+  "Wikipedia, 'National Highway 163 (India)': NH 163 runs from Hyderabad through Warangal (Hyderabad-Bhopalpatnam)",
+  "Housing.com, 'NH163 route: Connecting Bhopalpatnam to Kodangal': the highway passes Hyderabad and Warangal in Telangana"
+ ],
+ "voices": {
+  "laddu": "shubh_hi_stories_mixed",
+  "kaalu": "ratan_hi_latenight",
+  "chintu": "rehan_hi_social",
+  "rani": "roopa_hi_narration",
+  "amma": "roopa_hi_companion",
+  "dhaba": "kabir_hi_conversational"
+ },
+ "lines": [
+  {
+   "who": "laddu",
+   "text": "अरे रानी! हाईवे के बीच में बंद? क्या रे मामू!"
+  },
+  {
+   "who": "laddu",
+   "text": "पचास रुपये का पेट्रोल पिलाया, बचे चार सौ साठ... और अब ये!"
+  },
+  {
+   "who": "rani",
+   "text": "हाय! पहिया ढीला था, ऊपर से ये कालू मेरी सीट पे कूदा!"
+  },
+  {
+   "who": "kaalu",
+   "text": "मैं? ये बुढ़िया पेट्रोल से नहीं, ड्रामे से चलती है।"
+  },
+  {
+   "who": "rani",
+   "text": "बुढ़िया किसको बोला? फट... फट... फट!"
+  },
+  {
+   "who": "laddu",
+   "text": "नक्को झगड़ा! लड्डू अन्ना धक्का मारेगा!"
+  },
+  {
+   "who": "kaalu",
+   "text": "देखो, दस तोले की चेन वाला, रात में बाइक धकेल रहा है।"
+  },
+  {
+   "who": "laddu",
+   "text": "वो देख, ढाबा! अब लड्डू स्पेशल चाय!"
+  },
+  {
+   "who": "dhaba",
+   "text": "चाय? यहाँ चाय तो मैं बनाता हूँ, बाबू... चलो, पिला के दिखाओ।"
+  },
+  {
+   "who": "dhaba",
+   "text": "अरे वाह! इलायची, अदरक... खाना फ़्री! सुबह मिस्त्री भी बुला दूँगा।"
+  },
+  {
+   "who": "laddu",
+   "text": "ये एन एच एक सौ तिरसठ है, हैदराबाद से सीधा वारंगल!"
+  },
+  {
+   "who": "amma",
+   "text": "बेटा, खाना खाया?",
+   "phone": true
+  },
+  {
+   "who": "laddu",
+   "text": "हौ अम्मा, ढाबे का खाना, फ़्री में!"
+  },
+  {
+   "who": "chintu",
+   "text": "हे गाइज़! लुक, चायवाला गैंग! बाय बाय!"
+  },
+  {
+   "who": "kaalu",
+   "text": "बधाई हो... अब हम तीनों कीचड़ स्पेशल हैं।",
+   "gap": 0.2
+  }
+ ]
+}

@@ -4,7 +4,7 @@ import { ctx, clamp, lerp, seg, eob } from './lib.js';
 import { T, lineWords } from './timing.js';
 
 export const CAP = { y: 1370, size: 108, maxW: 1000 };
-export const NAMES = { laddu: ['लड्डू अन्ना', '#FFD60A'], rani: ['रानी', '#FF3EA5'], chintu: ['चिंटू', '#22D3EE'], amma: ['अम्मा', '#FF8A8A'], kaalu: ['कालू', '#C9A2F2'] };
+export const NAMES = { laddu: ['लड्डू अन्ना', '#FFD60A'], rani: ['रानी', '#FF3EA5'], chintu: ['चिंटू', '#22D3EE'], amma: ['अम्मा', '#FF8A8A'], kaalu: ['कालू', '#C9A2F2'], dhaba: ['ढाबे वाले भैया', '#3DDC84'] };
 const FONT = (s) => `900 ${s}px 'Noto Sans Devanagari', 'Inter', sans-serif`;
 let caps = [], pills = [];
 

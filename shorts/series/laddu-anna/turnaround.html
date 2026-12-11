@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#FFF4D6}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script></head>
+<body><canvas id="c" width="2400" height="1500"></canvas>
+<script type="module">
+import { drawToon } from './src/core/toon.js';
+import { drawKaalu2, drawRani2 } from './src/core/critters2.js';
+import { LOOK } from './src/look.js';
+const c = document.getElementById('c'), g = c.getContext('2d'); g.fillStyle = '#FFF4D6'; g.fillRect(0,0,2400,1500);
+const L = LOOK.laddu;
+[[{mood:'happy'},0],[{mood:'neutral',talk:0.8,armR:[90,60],jig:1},1],[{mood:'worried',legs:'walk',phase:1,armL:[70,10],armR:[70,10],lean:8,jig:-1,sweat:1},2],[{mood:'shock',armL:[150,10],armR:[150,10]},3]].forEach(([st,i])=>{ g.save(); g.translate(20+i*330, 0); g.scale(0.62,0.62); drawToon(g, L, st); g.restore(); });
+g.save(); g.translate(1350, 0); g.scale(0.6,0.6); drawKaalu2(g,{mood:'sarcastic',talk:0.6,tail:1}); g.restore();
+g.save(); g.translate(1350, 470); g.scale(0.6,0.6); drawKaalu2(g,{sit:1,mood:'neutral',tongue:1}); g.restore();
+g.save(); g.translate(1880, 240); g.scale(0.5,0.5); drawKaalu2(g,{run:1.2,mood:'angry',tail:2}); g.restore();
+g.save(); g.translate(0, 700); g.scale(0.75,0.75); drawRani2(g,{mood:'drama',talk:0.7,puff:0.3,ribbon:0.2,roll:0.4}); g.restore();
+g.save(); g.translate(800, 700); g.scale(0.75,0.75); drawRani2(g,{mood:'sulk',sweat:1,bob:10}); g.restore();
+g.save(); g.translate(1600, 700); g.scale(0.75,0.75); drawRani2(g,{mood:'happy',mud:1}); g.restore();
+document.title='done';
+</script></body></html>
