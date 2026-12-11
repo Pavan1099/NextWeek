@@ -11,3 +11,5 @@ Reusable code for the daily Hindi story Short. Base engine = faceless-shorts "Ta
 - `episodes/epNN-script.json`, `episodes/epNN-shots.js` – per-episode script and shot list. `LOOK` in ep01-shots.js defines the cast looks (keep identical).
 
 Locked voices: Laddu hm_omega x1.12 pitch 1.28 · Kaalu hm_psi x0.88 pitch 0.80 · Chintu hm_psi x1.18 pitch 1.0 + nasal EQ · Rani hf_alpha x0.85 pitch 0.90 · Amma hf_beta x0.95 pitch 0.95 (phone filter on call lines).
+
+Ep 3 additions: `src/core/tank_world.js` (Tank Bund promenade, lake, Buddha statue on its rock, `tankBund(E)`); `episodes/ep03-*` (crowd extras, 3D juggling cups and coins, Kaalu flip). Render tip: two cores only, so render two halves in parallel (`capture.mjs video a.mp4 0 27` and `b.mp4 27 60`), concat with ffmpeg and mux data/mix.wav.

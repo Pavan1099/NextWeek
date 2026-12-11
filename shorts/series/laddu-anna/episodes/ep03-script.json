@@ -1,0 +1,28 @@
+{
+ "title": "Ep 3 | टैंक बंड, हुसैन सागर | ₹510 | ₹500 Mein Bharat",
+ "voice": "hm_omega",
+ "lead": 0.3,
+ "outro": 1.2,
+ "gap": 0.16,
+ "music": "bounce",
+ "sources": [
+  "Wikipedia, 'Buddha Statue of Hyderabad': a monolith of white granite, on Gibraltar Rock in the middle of Hussain Sagar, installed 1992",
+  "Zee News, 'Stunning facts about Hussain Sagar's Buddha Statue': sculpted out of one single piece of granite rock, in Hussain Sagar lake"
+ ],
+ "lines": [
+  {"who": "laddu", "text": "चिंटू के दस लाख व्यूज़, और मेरे सिर्फ़ दस! आज शो करना ही पड़ेगा!"},
+  {"who": "rani", "text": "हाय राम! ये टैंक बंड की भीड़! मैं इस सड़क पे नहीं चलूँगी!"},
+  {"who": "chintu", "text": "हे गाइज़! चायवाले, तेरा शो कहाँ है? कैमरा रेडी है, ओके?"},
+  {"who": "laddu", "text": "देखता जा चिंटू! तीन कप हवा में, लड्डू का जादू!"},
+  {"who": "laddu", "text": "एक, दो, तीन... अरे अरे अरे!"},
+  {"who": "rani", "text": "हाय हाय! मेरे ऊपर चाय गिर गई!"},
+  {"who": "chintu", "text": "ओ माय गॉड, सो क्रिंज! ज़ीरो व्यूज़ यार!"},
+  {"who": "laddu", "text": "मेरा तो सारा हौसला ही बैठ गया, कालू।"},
+  {"who": "kaalu", "text": "हटो, मैं दिखाता हूँ कैसे होता है।"},
+  {"who": "laddu", "text": "वाह! कालू ने चालीस रुपये कमाए! अब जेब में पाँच सौ दस रुपये हैं!"},
+  {"who": "laddu", "text": "वो देख, झील के बीच बुद्ध की मूर्ति, एक ही पत्थर से बनी है। सब्र रखो तो पत्थर भी मूर्ति बन जाता है।"},
+  {"who": "amma", "text": "बेटा, खाना खाया?", "phone": true},
+  {"who": "laddu", "text": "हौ अम्मा, आज कालू की कमाई का खाना खाया!"},
+  {"who": "rani", "text": "सुन लड्डू, कल हाईवे है, और मेरा पहिया ढीला है! ठक ठक ठक!", "gap": 0.2}
+ ]
+}
