@@ -21,7 +21,7 @@ const GUEST = { body: '#F4EFE4', pattern: 'plain', head: '#A86E4A', eyeWhite: tr
 export function buildShots(E) {
   const S = [], CUES = [], add = (o) => (S.push(o), o), cue = (t, type, o = {}) => CUES.push({ t: +t.toFixed(3), type, ...o });
   const cam = camera(36);
-  const LK = { bloom: 0.35, aperture: 0.0011, maxblur: 0.008 };
+  const LK = { bloom: 0.12, aperture: 0.0011, maxblur: 0.008 };
   const W = highway(E);
   const shoot = (people, from, to, at, at2, k, fov = 36, opt = {}) => {
     if (cam.fov !== fov) { cam.fov = fov; cam.updateProjectionMatrix(); }
