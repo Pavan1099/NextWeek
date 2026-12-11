@@ -13,3 +13,6 @@ Reusable code for the daily Hindi story Short. Base engine = faceless-shorts "Ta
 Locked voices: Laddu hm_omega x1.12 pitch 1.28 · Kaalu hm_psi x0.88 pitch 0.80 · Chintu hm_psi x1.18 pitch 1.0 + nasal EQ · Rani hf_alpha x0.85 pitch 0.90 · Amma hf_beta x0.95 pitch 0.95 (phone filter on call lines).
 
 Ep 3 additions: `src/core/tank_world.js` (Tank Bund promenade, lake, Buddha statue on its rock, `tankBund(E)`); `episodes/ep03-*` (crowd extras, 3D juggling cups and coins, Kaalu flip). Render tip: two cores only, so render two halves in parallel (`capture.mjs video a.mp4 0 27` and `b.mp4 27 60`), concat with ffmpeg and mux data/mix.wav.
+
+
+v2 (from Ep 4): cast looks in `src/look.js` + `src/core/critters2.js` (Rani bullet, Kaalu pit bull) + `toon.js` big/whiteshirt/chains/oiled options; see `VERSION` and `review/v2-turnaround.jpg`. Overlay `src/core/timing.js` too: its word lookup is Devanagari-safe (the engine's stock one isn't). Voices: `tools/sarvam_voice.py <project>` (Sarvam Bulbul v4-flash, key in /tmp/sk; speakers in script.json `voices`). Highway set: `src/core/highway_world.js`.
