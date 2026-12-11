@@ -46,10 +46,11 @@
       "title": "India and Bangladesh's 30-Year River Deal Runs Out. Now What?",
       "started": "2026-12-11",
       "parts_done": [
-        1
+        1,
+        2
       ],
       "published_url": null,
-      "note": "Part 1 done 2026-12-11: 6:25 (384.8 s), CRF18 render (165 MB) re-encoded slow/animation CRF22 (77.3 MB; CRF20 was 101.4 MB). Part 2 (script-part2.json) is a DRAFT of ~600 words: expand to 720-1,000 words (5:00-7:30) and update for news of 11-13 Dec (did it lapse? interim deal?); verify 'more than fifty other rivers' and 'its ally governs Patna'. Total target ~12-13 min. New kit components (river, barrage, envelope, bucket, flowTube, tap, salt, tree) are in raw-desk/example kit.js; the schematic riverMap helper is in part1-src/shots.js. Thumbnail options in plan.md."
+      "note": "Part 1 done 2026-12-11: 6:25 (384.8 s), CRF18 render (165 MB) re-encoded slow/animation CRF22 (77.3 MB; CRF20 was 101.4 MB). Part 2 (script-part2.json) is a DRAFT of ~600 words: expand to 720-1,000 words (5:00-7:30) and update for news of 11-13 Dec (did it lapse? interim deal?); verify 'more than fifty other rivers' and 'its ally governs Patna'. Total target ~12-13 min. New kit components (river, barrage, envelope, bucket, flowTube, tap, salt, tree) are in raw-desk/example kit.js; the schematic riverMap helper is in part1-src/shots.js. Thumbnail options in plan.md. Part 2 done 2026-12-12: 5:28 (328.0 s), CRF18 render (150.6 MB) re-encoded slow/animation CRF20 (93.3 MB). Script expanded to ~800 words and updated for 11-12 Dec news (end date reached with no successor, extension or talks date; Jha 11 Dec post; 54 shared rivers verified; 'its ally governs Patna' corrected to 'same alliance governs New Delhi, Kolkata and Patna')."
     }
   ]
 }

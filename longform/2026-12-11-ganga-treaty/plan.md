@@ -33,3 +33,10 @@ Both / everyone: "three decades of notice" · "timeshare. For a river." · "it p
 
 ## Sources
 See "sources" in script-part1.json and script-part2.json (Outlook India, Dainik Jagran English, ThePrint (incl. via Daily Sun), Al Jazeera, DW (via Sureno), Wikipedia "Ganges water dispute", The Quint, Dawn, AIR News, Dhaka Tribune, The Daily Pioneer, ETV Bharat, bdnews24, Scroll, Deccan Herald, Deccan Chronicle, TBS News, Shafaqna, Particle).
+
+## Part 2 run (12 Dec 2026)
+- Script expanded to 52 lines / ~800 words, voiced 5:28 (328.0 s). Total with Part 1: 11:53.
+- News check 11-12 Dec: no successor, no extension, no talks date as the end date arrived (National Herald 11 Dec, Smart Water Magazine 11 Dec, Daily Times of Bangladesh 12 Dec). Jha's 11 Dec post added (ThePrint 11 Dec). MEA "joint bilateral mechanism" (8 Dec) and Bangladesh "negotiating table is open" (BSS via Smart Water) added.
+- Verified: 54 shared rivers (Jal Shakti via Smart Water; Daily Times of Bangladesh; Tribune 2025) — used as "fifty-four", Ganga the only full sharing treaty.
+- Corrected: "its ally governs Patna" → "the same alliance governs New Delhi, Kolkata and Patna" (Bihar CM is BJP's Samrat Choudhary since Apr 2026, JD(U) an ally; Business Standard, Scroll). Dropped unverified "he pointed out who was in charge in 1996" → stated the 1996 facts directly. "Bihar says it was short-changed" → "Bihar's J D U says".
+- Extra jokes: India: "the usual explanation... is hard to use this time. The hold-up has survived." Both: "both sides agree there should be a table. They just haven't agreed which one." Both: "that number is a nice round zero". Bangladesh: "nobody wants to be the one that settled for less".
