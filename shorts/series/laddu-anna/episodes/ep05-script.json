@@ -1,0 +1,89 @@
+{
+ "title": "Ep 5 | वारंगल किला | ₹430 | ₹500 Mein Bharat",
+ "voice": "sarvam bulbul:v4-flash",
+ "lead": 0.25,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bounce",
+ "sources": [
+  "Wikipedia, 'Kakatiya Kala Thoranam': the ornamental stone gateways of Warangal Fort, built by the Kakatiya dynasty in the 12th-13th century",
+  "Wikipedia, 'Warangal Fort' and Telangana Today, 'Historical significance of the Kakatiya Thoranam': four stone gateways (Kirti Toranas), Kakatiya era"
+ ],
+ "voices": {
+  "laddu": "shubh_hi_stories_mixed",
+  "kaalu": "ratan_hi_latenight",
+  "chintu": "rehan_hi_social",
+  "rani": "roopa_hi_narration",
+  "amma": "roopa_hi_companion",
+  "dhaba": "kabir_hi_conversational",
+  "laxmi": "kavya_hi_conversational"
+ },
+ "lines": [
+  {
+   "who": "laddu",
+   "text": "तीस रुपये?! भैया, ये पहिया है या सोना?"
+  },
+  {
+   "who": "dhaba",
+   "text": "पहिया एकदम टाइट, बाबू! अब सीधा वारंगल।"
+  },
+  {
+   "who": "rani",
+   "text": "आह... मैं तो बीस साल जवान हो गई!"
+  },
+  {
+   "who": "kaalu",
+   "text": "जवान? आवाज़ अभी भी ट्रैक्टर जैसी है।"
+  },
+  {
+   "who": "laddu",
+   "text": "देखो मामू, वारंगल किला! अब्बा की लिस्ट में था... अम्मा के लिए चूड़ियाँ!"
+  },
+  {
+   "who": "laxmi",
+   "text": "हरी चूड़ियाँ, पूरे पचास रुपये।"
+  },
+  {
+   "who": "laddu",
+   "text": "पचास? नक्को! बीस देता।"
+  },
+  {
+   "who": "laxmi",
+   "text": "चलो, पैंतालीस।"
+  },
+  {
+   "who": "laddu",
+   "text": "पच्चीस! लास्ट!"
+  },
+  {
+   "who": "laxmi",
+   "text": "ठीक है... साठ।"
+  },
+  {
+   "who": "laddu",
+   "text": "डन! ...रुको, साठ?!"
+  },
+  {
+   "who": "kaalu",
+   "text": "बधाई हो, मोलभाव करके दाम बढ़ा दिया।"
+  },
+  {
+   "who": "laddu",
+   "text": "ये पत्थर के चार तोरण काकतीय राजाओं ने बनवाए थे... करीब आठ सौ साल पहले!"
+  },
+  {
+   "who": "amma",
+   "text": "बेटा, खाना खाया?",
+   "phone": true
+  },
+  {
+   "who": "laddu",
+   "text": "हौ अम्मा! और तुम्हारे लिए चूड़ियाँ भी!"
+  },
+  {
+   "who": "laxmi",
+   "text": "कल आना... असली सबक दूँगी।",
+   "gap": 0.2
+  }
+ ]
+}

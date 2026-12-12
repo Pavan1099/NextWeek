@@ -16,3 +16,5 @@ Ep 3 additions: `src/core/tank_world.js` (Tank Bund promenade, lake, Buddha stat
 
 
 v2 (from Ep 4): cast looks in `src/look.js` + `src/core/critters2.js` (Rani bullet, Kaalu pit bull) + `toon.js` big/whiteshirt/chains/oiled options; see `VERSION` and `review/v2-turnaround.jpg`. Overlay `src/core/timing.js` too: its word lookup is Devanagari-safe (the engine's stock one isn't). Voices: `tools/sarvam_voice.py <project>` (Sarvam Bulbul v4-flash, key in /tmp/sk; speakers in script.json `voices`). Highway set: `src/core/highway_world.js`.
+
+Ep 5 additions: `src/core/fort_world.js` (Warangal Fort grounds: Kakatiya-style stone gateway, walls, Laxmi's bangle stall; added to the highway scene at x≈62). Laxmi look = LAXMI in ep05-shots.js; voice kavya_hi_conversational. Render with CHROME=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome (google-chrome hangs in the cloud).
