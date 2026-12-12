@@ -239,7 +239,7 @@ export function buildShots(E) {
   shot('S28', L(14) - 0.05, 'Kaalu muddy deadpan + end card', (lt, d, t, blit, k, ke) => {
     base(t); front(); hide(laddu); rn(t, { mood: 'sulk', mud: 1, talk: 0 }); kl(t, { mood: 'sarcastic', mud: 1 });
     shoot(ALL, V3(20.9, 0.7, -1.0), V3(20.7, 0.72, -1.7), V3(20.4, 0.62, -4.1), null, ke, 34, { lift: 0.0 }); blit();
-    bigText('अगला एपिसोड कल सुबह 7 बजे', 540, 1660, 56, '#FFD60A', '#2A1745', eob(seg(t, L(14) + 1.6, L(14) + 1.9))); finish(t);
+    bigText('अगला एपिसोड आज शाम 7 बजे', 540, 1660, 56, '#FFD60A', '#2A1745', eob(seg(t, L(14) + 1.6, L(14) + 1.9))); finish(t);
   }); cue(L(14), 'pop', { gain: 0.4 });
 
   S.forEach((s, i) => { if (i && !CUES.some((c) => Math.abs(c.t - s.at) < 0.05)) cue(s.at, 'whoosh', { gain: 0.25 }); });
