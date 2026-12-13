@@ -1,0 +1,34 @@
+{
+ "title": "Ep 7 | लक्नावरम झील | ₹380 | ₹500 Mein Bharat",
+ "voice": "sarvam bulbul:v4-flash",
+ "lead": 0.25,
+ "outro": 1.0,
+ "gap": 0.16,
+ "music": "bed",
+ "sources": [
+  "Wikipedia, Laknavaram Lake: built by the Kakatiya dynasty in the 13th century; hanging bridge over the lake; Mulugu district",
+  "Telangana Tourism (telanganatourism.gov.in), Lakhnavaram Lake: built by the rulers of the Kakatiya dynasty in the 13th century A.D.; suspension bridge to an island"
+ ],
+ "voices": {
+  "laddu": "shubh_hi_stories_mixed",
+  "kaalu": "ratan_hi_latenight",
+  "chintu": "rehan_hi_social",
+  "rani": "roopa_hi_narration",
+  "amma": "roopa_hi_companion"
+ },
+ "lines": [
+  {"who": "laddu", "text": "बस... मैं घर वापस जा रहा हूँ।"},
+  {"who": "chintu", "text": "ब्रो, कमेंट्स पढ़ो! जोकर, नौटंकी, फ़ेक गाइड भाई... लोल!"},
+  {"who": "rani", "text": "बीस रुपये का पेट्रोल पीके, मैं तुम्हें झील दिखाने लाई... और तुम रो रहे हो?"},
+  {"who": "laddu", "text": "अब्बा की लिस्ट में लिखा है... लक्नावरम, शाम को देखना।"},
+  {"who": "laddu", "text": "ये झील काकतीय राजाओं ने, आठ सौ साल पहले बनवाई थी... और मैं आठ दिन भी नहीं टिका।"},
+  {"who": "kaalu", "text": "आज मैं इसे रोस्ट नहीं करूँगा... आज नहीं।"},
+  {"who": "amma", "text": "बेटा, खाना खाया?", "phone": true},
+  {"who": "laddu", "text": "हौ अम्मा... अम्मा, मैं वापस आ जाऊँ?"},
+  {"who": "amma", "text": "तेरे अब्बा भी ऐसे ही थे... ज़िद्दी। ज़िद्दी लोग बीच में नहीं लौटते, बेटा।", "phone": true},
+  {"who": "laddu", "text": "पैसा कम है, पर हौसला फ़ुल टैंक, मामू!"},
+  {"who": "kaalu", "text": "ठीक है... कल से रोस्ट फिर चालू।"},
+  {"who": "laddu", "text": "अब्बा की अगली लाइन... बोगता झरना!"},
+  {"who": "rani", "text": "झरना? नक्को! मैं गीली नहीं होऊँगी!", "gap": 0.2}
+ ]
+}
