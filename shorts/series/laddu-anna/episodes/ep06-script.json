@@ -1,0 +1,37 @@
+{
+ "title": "Ep 6 | रामप्पा मंदिर | ₹400 | ₹500 Mein Bharat",
+ "voice": "sarvam bulbul:v4-flash",
+ "lead": 0.25,
+ "outro": 1.0,
+ "gap": 0.12,
+ "music": "bounce",
+ "sources": [
+  "Press Information Bureau (Ministry of Culture), July 2021: Kakatiya Rudreshwara (Ramappa) Temple, Telangana, inscribed as a UNESCO World Heritage Site; the temple is known by the name of its sculptor Ramappa",
+  "Deccan Herald / The News Minute, July 2021: Telangana's 13th-century Ramappa temple conferred UNESCO World Heritage tag"
+ ],
+ "voices": {
+  "laddu": "shubh_hi_stories_mixed",
+  "kaalu": "ratan_hi_latenight",
+  "chintu": "rehan_hi_social",
+  "rani": "roopa_hi_narration",
+  "amma": "roopa_hi_companion",
+  "laxmi": "kavya_hi_conversational",
+  "guide": "kabir_hi_conversational"
+ },
+ "lines": [
+  {"who": "laddu", "text": "रीमैच, लक्ष्मी जी! आज मेरा हथियार है... लड्डू स्पेशल चाय!"},
+  {"who": "laxmi", "text": "चाय से चूड़ियाँ सस्ती नहीं होतीं, भैया।"},
+  {"who": "laxmi", "text": "अरे वाह... इलायची वाली? चलो, बीस रुपये।"},
+  {"who": "kaalu", "text": "चाय ने वो कर दिया, जो इसकी ज़ुबान नहीं कर पाई।"},
+  {"who": "rani", "text": "चूड़ियाँ हो गईं? अब मुझे पेट्रोल पिलाओ... प्यासी हूँ मैं!"},
+  {"who": "laddu", "text": "आइए, आइए! ये रामप्पा मंदिर... शाहजहाँ ने बनवाया था, मामू!"},
+  {"who": "chintu", "text": "शाहजहाँ? ब्रो, सीरियसली? आई एम गोइंग लाइव!"},
+  {"who": "laddu", "text": "और ये नंदी... रात को घूमने जाता है!"},
+  {"who": "kaalu", "text": "ग़लत जानकारी पे भी टिप? वाह इंडिया।"},
+  {"who": "guide", "text": "भैया, ये काकतीय मंदिर है। इसका नाम इसके शिल्पी, रामप्पा के नाम पर है... और ये यूनेस्को विश्व धरोहर है।"},
+  {"who": "amma", "text": "बेटा, खाना खाया?", "phone": true},
+  {"who": "laddu", "text": "हौ अम्मा! और चूड़ियाँ भी ले लीं!"},
+  {"who": "chintu", "text": "ब्रो... तुम ट्रेंड कर रहे हो! फेक गाइड भाई!"},
+  {"who": "laddu", "text": "फेक... गाइड... भाई?!", "gap": 0.2}
+ ]
+}
