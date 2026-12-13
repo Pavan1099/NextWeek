@@ -1,0 +1,393 @@
+{
+ "title": "Netanyahu Is Out. What Changes for Israel, Gaza and India?",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "channel": "Next Week",
+ "gap": 0.42,
+ "music": "desk",
+ "part": 1,
+ "lead": 4.4,
+ "outro": 1.2,
+ "sources": [
+  "Euronews, 10 Dec 2026 / Israel Today, 10 Dec 2026 / Wikipedia '2026 Israeli legislative election': Israeli election held 27 Oct 2026; Knesset has 120 seats, 61 for a majority",
+  "Ynetnews, 28 Oct 2026 (interim count) / Euronews, 10 Dec 2026 / JFeed, 10 Dec 2026: Netanyahu bloc 53 seats; Eisenkot bloc about 48",
+  "Ynetnews, 9 Dec 2026 / Times of Israel liveblog, 9 Dec 2026 / Israel Today, 10 Dec 2026: Yashar and United Torah Judaism signed a coalition agreement on 9 Dec, breaking Netanyahu's long-standing bloc",
+  "ABC News, 10 Dec 2026 / Euronews, 10 Dec 2026 / Israel Today, 10 Dec 2026 / Free Press Journal, 11 Dec 2026 / Jerusalem Post, 10 Dec 2026: Knesset confidence vote 10 Dec 2026, 58 for, 50 against; 11 abstained, 1 absent; minority government short of 61; Eisenkot sworn in as Israel's 15th prime minister, 38th government",
+  "Israel Today, 10 Dec 2026 / Jerusalem Post, 10 Dec 2026 / Free Press Journal, 11 Dec 2026: Ra'am voted for without joining; Joint List abstained; Yashar MK Elyasaf Peretz voted against",
+  "Euronews, 10 Dec 2026 / IBTimes UK, 10 Dec 2026 / NewsBytes, 10 Dec 2026: Netanyahu spoke past his allotted time and kept going after Speaker Matan Kahana told him to stop; Speaker called for his removal from the podium",
+  "Israel Today, 10 Dec 2026 / Truthout, 10 Dec 2026 / Euronews, 10 Dec 2026: Netanyahu attacked the coalition's reliance on Ra'am and said he was certain he would form the next government",
+  "AP (via PBS/OPB), 13 Jun 2021 / Al Jazeera, 13 Jun 2021 / CNBC, 13 Jun 2021: Bennett-Lapid coalition incl. Ra'am approved 60-59, ending Netanyahu's 12-year rule; Netanyahu returned Dec 2022 (Euronews, 10 Dec 2026)",
+  "Ynetnews, 12 Dec 2026 / Times of Israel, 13 Dec 2026: Eisenkot IDF chief of staff 2015-2019; observer in Netanyahu's war cabinet until June 2024",
+  "Euronews, 10 Dec 2026 / Times of Israel (Dec 2023 reporting): Eisenkot's son Gal killed in Gaza two months into the war",
+  "Wikipedia 'Yashar (political party)' / Jerusalem Post, 2026: Yashar founded Sept 2025; platform includes equality in the burden of service",
+  "Euronews, 10 Dec 2026 / Israel Today, 10 Dec 2026: Eisenkot pledged to repeal the judicial overhaul laws and set up an Oct 7 state commission",
+  "Jerusalem Post, 10 Dec 2026 / Israel Today, 10 Dec 2026: coalition = Yashar, Yesh Atid, The Democrats, Yisrael Beytenu, United Torah Judaism (+ six ex-B'Yachad MKs); Liberman defence minister and designated acting PM; Lapid foreign minister",
+  "JTA via Jerusalem Post, 13 Dec 2026 / Ynetnews, 9 Dec 2026 / Jerusalem Post, 10 Dec 2026: UTJ deal gives draft exemption to full-time yeshiva students; equal service was a key campaign promise of Eisenkot's bloc; voters 'in shock'; Eisenkot says framework will still enforce conscription; Basic Law on service within 90 days",
+  "Euronews, 7 Oct 2025 / AP via TimesLive, 7 Oct 2026 / ADL timeline: 7 Oct 2023 Hamas-led attack killed about 1,200 people, 251 taken hostage, deadliest day in Israel's history",
+  "Times of Israel, 13 Dec 2026 / Ynetnews, 12 Dec 2026: Netanyahu's government did not set up a state commission, arguing the Supreme Court president would pick a biased panel; Eisenkot's cabinet to approve a state commission on Monday 14 Dec; 5 members appointed by Supreme Court President Isaac Amit; interim report within a year; remit covers political, security and civilian authorities in the decade before 7 Oct and the war, including Eisenkot's tenure as chief of staff",
+  "Jerusalem Post, 10 Dec 2026 / Israel Today, 10 Dec 2026: coalition agreements set the commission within 14 days / two weeks of taking office"
+ ],
+ "lines": [
+  {
+   "text": "On Thursday night, Israel's parliament voted fifty-eight to fifty, and Benjamin Netanyahu stopped being prime minister.",
+   "hi": [
+    "fifty-eight"
+   ]
+  },
+  {
+   "text": "Not for the first time.",
+   "gap": 0.7
+  },
+  {
+   "text": "The new man is Gadi Eisenkot, a former army chief, sworn in as Israel's fifteenth prime minister.",
+   "hi": [
+    "Eisenkot"
+   ]
+  },
+  {
+   "text": "He did it with a government that doesn't have a majority,",
+   "hi": [
+    "majority"
+   ]
+  },
+  {
+   "text": "propped up by a party that isn't in it,"
+  },
+  {
+   "text": "while one member of his own party voted against him.",
+   "hi": [
+    "against"
+   ],
+   "gap": 0.7
+  },
+  {
+   "text": "Israeli coalition politics can make Indian coalition politics look tidy.",
+   "hi": [
+    "tidy"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "So today, six things, in order."
+  },
+  {
+   "text": "One, how Netanyahu lost. Two, who is in charge now, and what they promised to get there."
+  },
+  {
+   "text": "Three, the inquiry into October the seventh. Four, Gaza, Iran and Washington."
+  },
+  {
+   "text": "Five, Netanyahu's next move. And six, why any of this matters to India.",
+   "hi": [
+    "India"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "Chapter one. How he lost.",
+   "gap": 0.6
+  },
+  {
+   "text": "Israel voted on the twenty-seventh of October.",
+   "hi": [
+    "October"
+   ]
+  },
+  {
+   "text": "Its parliament, the Knesset, has a hundred and twenty seats, and you need sixty-one to govern comfortably.",
+   "hi": [
+    "sixty-one"
+   ]
+  },
+  {
+   "text": "Netanyahu's camp won fifty-three seats. Eisenkot's camp won about forty-eight.",
+   "hi": [
+    "fifty-three"
+   ]
+  },
+  {
+   "text": "Neither had sixty-one. So for six weeks, Israel did what coalition democracies do."
+  },
+  {
+   "text": "It negotiated.",
+   "gap": 0.7
+  },
+  {
+   "text": "The breakthrough came on the ninth of December,"
+  },
+  {
+   "text": "when Eisenkot signed a deal with United Torah Judaism, an ultra-Orthodox party that had stood with Netanyahu for years.",
+   "hi": [
+    "years"
+   ],
+   "gap": 0.5
+  },
+  {
+   "text": "The next evening came the vote. Fifty-eight for. Fifty against.",
+   "hi": [
+    "against"
+   ]
+  },
+  {
+   "text": "Eleven abstained, and one member was absent."
+  },
+  {
+   "text": "Fifty-eight is not sixty-one. This is a minority government.",
+   "hi": [
+    "minority"
+   ],
+   "gap": 0.5
+  },
+  {
+   "text": "It stands because an Arab party, Ra'am, voted for it from outside, without joining it,",
+   "hi": [
+    "outside"
+   ]
+  },
+  {
+   "text": "and the Joint List, another Arab-led alliance, abstained instead of voting against.",
+   "hi": [
+    "abstained"
+   ]
+  },
+  {
+   "text": "Indian viewers may recognise the arrangement. We call it outside support.",
+   "hi": [
+    "outside",
+    "support"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "Netanyahu, for his part, spoke well past his allotted time,"
+  },
+  {
+   "text": "and kept going after the Speaker told him to stop, until the Speaker called for him to be removed from the podium.",
+   "hi": [
+    "removed"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "He attacked the new government for leaning on Ra'am, and said he was certain he would form the next one.",
+   "hi": [
+    "next"
+   ],
+   "gap": 0.5
+  },
+  {
+   "text": "Which is roughly where we were the last time.",
+   "gap": 0.6
+  },
+  {
+   "text": "In June twenty twenty-one, a coalition from right to left, with Ra'am inside it,"
+  },
+  {
+   "text": "ended his twelve years in office, by sixty votes to fifty-nine.",
+   "hi": [
+    "sixty"
+   ]
+  },
+  {
+   "text": "That government lasted about a year. By the end of twenty twenty-two, he was back.",
+   "hi": [
+    "back"
+   ],
+   "gap": 0.7
+  },
+  {
+   "text": "So nobody in Israel is writing his political obituary just yet. But for now, someone else has the job.",
+   "gap": 0.6
+  },
+  {
+   "text": "Chapter two. Who is in charge now.",
+   "gap": 0.6
+  },
+  {
+   "text": "Gadi Eisenkot ran Israel's army from twenty fifteen to twenty nineteen.",
+   "hi": [
+    "army"
+   ]
+  },
+  {
+   "text": "After October the seventh, he sat in Netanyahu's war cabinet as an observer, and left in June twenty twenty-four.",
+   "hi": [
+    "observer"
+   ]
+  },
+  {
+   "text": "His son Gal was killed fighting in Gaza, two months into the war.",
+   "gap": 0.8
+  },
+  {
+   "text": "In September twenty twenty-five, he started his own party, Yashar.",
+   "hi": [
+    "Yashar"
+   ]
+  },
+  {
+   "text": "The pitch was simple: undo the court overhaul, hold an independent inquiry, and share military service equally.",
+   "hi": [
+    "equally"
+   ]
+  },
+  {
+   "text": "Now look at who he governs with."
+  },
+  {
+   "text": "His own party. The centrist Yesh Atid. The left-wing Democrats. The secular, right-wing Yisrael Beytenu."
+  },
+  {
+   "text": "And the ultra-Orthodox United Torah Judaism.",
+   "hi": [
+    "ultra-Orthodox"
+   ]
+  },
+  {
+   "text": "Yair Lapid is foreign minister. Avigdor Liberman is defence minister, and designated acting prime minister.",
+   "hi": [
+    "Lapid",
+    "Liberman"
+   ]
+  },
+  {
+   "text": "That is right, left, secular and religious, in one cabinet room.",
+   "gap": 0.6
+  },
+  {
+   "text": "And every one of them needed something."
+  },
+  {
+   "text": "The ultra-Orthodox party's price was a draft exemption for men studying full-time in yeshivas.",
+   "hi": [
+    "exemption"
+   ]
+  },
+  {
+   "text": "Eisenkot's camp had campaigned on making service an equal burden for everyone.",
+   "hi": [
+    "equal"
+   ]
+  },
+  {
+   "text": "Some of his own voters told reporters they were in shock.",
+   "hi": [
+    "shock"
+   ]
+  },
+  {
+   "text": "Eisenkot says the framework will still enforce conscription. A new law is due within ninety days.",
+   "hi": [
+    "ninety"
+   ]
+  },
+  {
+   "text": "So the equal-burden government begins with an exemption.",
+   "hi": [
+    "exemption"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "But its first big promise is not about the army. It's about October the seventh.",
+   "gap": 0.6
+  },
+  {
+   "text": "Chapter three. The inquiry.",
+   "gap": 0.6
+  },
+  {
+   "text": "On the seventh of October, twenty twenty-three, Hamas-led gunmen attacked southern Israel."
+  },
+  {
+   "text": "About twelve hundred people were killed, and two hundred and fifty-one were taken hostage."
+  },
+  {
+   "text": "It was the deadliest day in Israel's history.",
+   "gap": 0.8
+  },
+  {
+   "text": "Countries usually answer a day like that with a state commission of inquiry.",
+   "hi": [
+    "state",
+    "commission"
+   ]
+  },
+  {
+   "text": "That's the independent kind, whose members are chosen by the president of the Supreme Court.",
+   "hi": [
+    "independent"
+   ]
+  },
+  {
+   "text": "For more than two years, Netanyahu's government did not set one up."
+  },
+  {
+   "text": "He argued the Supreme Court president would pick a panel biased against him.",
+   "hi": [
+    "biased"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "Eisenkot's coalition agreement promises one within fourteen days.",
+   "hi": [
+    "fourteen"
+   ]
+  },
+  {
+   "text": "His cabinet was due to approve it on Monday, the fourteenth of December.",
+   "hi": [
+    "Monday"
+   ]
+  },
+  {
+   "text": "Five members, chosen by the Supreme Court president, with an interim report due within a year.",
+   "hi": [
+    "Five"
+   ]
+  },
+  {
+   "text": "It will examine the political, security and civilian leadership, across the decade before the attack, and the war since.",
+   "hi": [
+    "decade"
+   ]
+  },
+  {
+   "text": "That decade includes four years when the army was run by one Gadi Eisenkot.",
+   "hi": [
+    "Eisenkot"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "So the new prime minister has ordered an inquiry that can summon the new prime minister.",
+   "hi": [
+    "summon"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "For Netanyahu, it's a panel he called unfair. For Eisenkot, it's a promise kept, and a risk taken.",
+   "hi": [
+    "risk"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "So that's the maths, the man, and the inquiry."
+  },
+  {
+   "text": "But an inquiry looks backwards. The harder question is what actually changes now:",
+   "hi": [
+    "changes"
+   ]
+  },
+  {
+   "text": "in Gaza, with Iran, and with Washington. That's next.",
+   "hi": [
+    "next"
+   ]
+  }
+ ]
+}

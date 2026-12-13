@@ -1,0 +1,275 @@
+{
+ "title": "Netanyahu Is Out. What Changes for Israel, Gaza and India?",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "channel": "Next Week",
+ "gap": 0.42,
+ "music": "desk",
+ "part": 2,
+ "lead": 0.6,
+ "outro": 1.2,
+ "sources": [
+  "Euronews, 10 Dec 2026 / Truthout, 10 Dec 2026: Eisenkot pledged to implement Trump's 20-point Gaza plan and dismantle Hamas rule; said the war fronts are still open",
+  "Truthout, 10 Dec 2026 (VERIFY 2nd source): 'We will prevent the Iranian regime from having nuclear capabilities'",
+  "Israel Today, 10 Dec 2026 / Truthout, 10 Dec 2026: coalition agreement commits to strengthening Jewish communities in the West Bank; Eisenkot promised to remove unauthorised outposts",
+  "ABC News, 10 Dec 2026 / Truthout, 10 Dec 2026: Eisenkot spoke with Trump after taking office; Trump: 'I think he'll do a great job'; Israel Today: Rubio congratulated Lapid",
+  "Euronews, 10 Dec 2026 / Israel Today, 10 Dec 2026: Netanyahu leads the largest opposition faction; said he does not see this as the end of his career; Netanyahu pledged to back toppling the Iranian regime 'no matter where I am sitting'",
+  "Euronews, 10 Dec 2026: Eisenkot: if the government stops fulfilling its missions he will 'return the decision to the voters'",
+  "Israel Today, 10 Dec 2026 (VERIFY 2nd source): government plans to limit prime ministers to two terms",
+  "Free Press Journal, 11 Dec 2026 / UNI, 11 Dec 2026: Modi's X post congratulating Eisenkot; 'Special Strategic Partnership'",
+  "Business Today, 26 Feb 2026 (VERIFY with MEA/PIB): Modi visited Israel 25-26 Feb 2026, addressed the Knesset, ties elevated to a Special Strategic Partnership, 17 agreements, up to 50,000 Indian workers over five years",
+  "Outlook Business, 27 Feb 2026 / MEA brief Feb 2026 / DD News, 23 Feb 2026: India-Israel trade peaked ~$10.8bn FY2023, ~$3.75bn FY2025",
+  "MEA brief Feb 2026 / ThePrint, 28 Nov 2024: over 42,000 Indian citizens in Israel (MEA); ~32,000 Indian workers as of Oct 2024",
+  "MEA brief Feb 2026 / Outlook Business, 27 Feb 2026: Bilateral Investment Agreement signed Sept 2025 during Finance Minister Smotrich's visit; Truthout / Jerusalem Post 10 Dec 2026: Smotrich no longer in cabinet; new finance minister Liran Avisar Ben-Horin",
+  "MEA brief Feb 2026 / Business Today: FTA terms of reference Nov 2025; talks resumed Feb 2026"
+ ],
+ "lines": [
+  {
+   "text": "So, what actually changes? Start with Gaza.",
+   "hi": [
+    "Gaza"
+   ]
+  },
+  {
+   "text": "Chapter four. Gaza, Iran and Washington.",
+   "gap": 0.6
+  },
+  {
+   "text": "Eisenkot says he will implement President Trump's twenty-point plan for Gaza in full, and end Hamas's rule there.",
+   "hi": [
+    "twenty-point"
+   ]
+  },
+  {
+   "text": "That is, broadly, what the last government said it was doing too.",
+   "gap": 0.7
+  },
+  {
+   "text": "He also told the Knesset the war's fronts are still open. A new prime minister does not close them by being new.",
+   "hi": [
+    "new"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "On the West Bank, his coalition deal promises to strengthen Jewish communities there,"
+  },
+  {
+   "text": "while he has promised to remove unauthorised outposts. Both sentences are in the same government.",
+   "hi": [
+    "same"
+   ],
+   "gap": 0.7
+  },
+  {
+   "text": "On Iran, the line is: no nuclear capability for the regime. Netanyahu said much the same, louder, for thirty years.",
+   "hi": [
+    "thirty"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "And Washington? Eisenkot spoke to President Trump on his first night."
+  },
+  {
+   "text": "Trump said he thinks Eisenkot will do a great job.",
+   "hi": [
+    "great"
+   ]
+  },
+  {
+   "text": "He had also endorsed Netanyahu before the election. Washington, it seems, backs whoever is holding the phone.",
+   "hi": [
+    "phone"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "So the honest answer is: the tone may change faster than the policy.",
+   "hi": [
+    "tone"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "Which brings us to the man who is no longer holding the phone.",
+   "gap": 0.6
+  },
+  {
+   "text": "Chapter five. Netanyahu's next move.",
+   "gap": 0.6
+  },
+  {
+   "text": "Netanyahu now leads the largest party in opposition.",
+   "hi": [
+    "largest"
+   ]
+  },
+  {
+   "text": "He says this is not the end of his career, and on Iran he promised to back action no matter where he is sitting.",
+   "hi": [
+    "sitting"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "His best weapon is arithmetic. The government has fifty-eight votes in a House of a hundred and twenty.",
+   "hi": [
+    "fifty-eight"
+   ]
+  },
+  {
+   "text": "If Ra'am walks, or a few coalition members rebel, it falls.",
+   "hi": [
+    "falls"
+   ]
+  },
+  {
+   "text": "Eisenkot has already said that if his government stops working, he will hand the decision back to voters.",
+   "hi": [
+    "voters"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "Meanwhile, his coalition wants to limit prime ministers to two terms.",
+   "hi": [
+    "two"
+   ]
+  },
+  {
+   "text": "The man it replaced has served six.",
+   "gap": 0.9
+  },
+  {
+   "text": "So we'll be watching three things: the draft law, the inquiry, and whether Ra'am stays.",
+   "hi": [
+    "Ra'am"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "And now, the bit that lands in India.",
+   "hi": [
+    "India"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "Chapter six. Why India should care.",
+   "gap": 0.6
+  },
+  {
+   "text": "Prime Minister Modi congratulated Eisenkot on X the morning after, promising to take the Special Strategic Partnership to new heights.",
+   "hi": [
+    "heights"
+   ]
+  },
+  {
+   "text": "That partnership was upgraded in February, when Modi addressed the Knesset, standing alongside Netanyahu.",
+   "hi": [
+    "February"
+   ]
+  },
+  {
+   "text": "Diplomacy is the art of being friends with the office, not the person in it.",
+   "hi": [
+    "office"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "The relationship is real. Trade peaked at about ten point eight billion dollars in twenty twenty-two to twenty-three,",
+   "hi": [
+    "ten"
+   ]
+  },
+  {
+   "text": "and fell to under four billion two years later, mostly as diamonds and petroleum products slowed.",
+   "hi": [
+    "four"
+   ]
+  },
+  {
+   "text": "More than forty-two thousand Indians live in Israel, many of them caregivers and construction workers.",
+   "hi": [
+    "forty-two"
+   ]
+  },
+  {
+   "text": "Israel has agreed to take up to fifty thousand more Indian workers over five years.",
+   "hi": [
+    "fifty"
+   ]
+  },
+  {
+   "text": "So when the war fronts stay open, it is also an Indian story.",
+   "gap": 0.6
+  },
+  {
+   "text": "And one footnote. India signed its investment agreement with Israel in September twenty twenty-five,"
+  },
+  {
+   "text": "during a visit by the then finance minister, Bezalel Smotrich."
+  },
+  {
+   "text": "He is no longer in the cabinet. The agreement, fortunately, does not care.",
+   "hi": [
+    "care"
+   ],
+   "gap": 0.8
+  },
+  {
+   "text": "Free-trade talks restarted this year, and India will now be continuing them with a new team.",
+   "hi": [
+    "new"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "So, what happens next?",
+   "hi": [
+    "next"
+   ]
+  },
+  {
+   "text": "Within days, the cabinet's inquiry. Within ninety days, a draft law that could split the coalition.",
+   "hi": [
+    "ninety"
+   ]
+  },
+  {
+   "text": "And at any moment, a vote that could end it. Fifty-eight does not leave much room.",
+   "hi": [
+    "room"
+   ],
+   "gap": 0.6
+  },
+  {
+   "text": "To recap. Netanyahu lost a confidence vote, fifty-eight to fifty."
+  },
+  {
+   "text": "Eisenkot leads a minority government held up from outside, with an exemption at its heart and an inquiry that may question him."
+  },
+  {
+   "text": "The wars, Washington and India's interests mostly carry on.",
+   "gap": 0.6
+  },
+  {
+   "text": "Netanyahu has been ousted before, and came back eighteen months later.",
+   "hi": [
+    "before"
+   ]
+  },
+  {
+   "text": "So if you're planning his farewell, maybe book a refundable ticket.",
+   "hi": [
+    "refundable"
+   ],
+   "gap": 0.9
+  },
+  {
+   "text": "We'll see you next week."
+  }
+ ]
+}
