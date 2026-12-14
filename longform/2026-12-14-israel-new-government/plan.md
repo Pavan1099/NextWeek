@@ -37,3 +37,6 @@ Balance: Netanyahu ~6, Eisenkot coalition ~6, others ~4. No jokes on Oct 7, casu
 
 ## Sources
 See script-part1.json / script-part2.json "sources".
+
+## Part 2 (2026-12-15)
+Made in the Lemo-Opuscar Constructivist Montage style (Pavan's 14 Dec override). Chapters 4-6 + what next + recap; opens with an update (cabinet approved the Oct 7 inquiry unanimously on 14 Dec). Thumbnail used: `58|vs 50` hi `58` + tag `NO MAJORITY?!` on the 120-seat hemicycle frame (options also rendered: `NO|MAJORITY` + `58 OF 120`; `61 NEEDED|58 GOT` + `NEW ISRAEL PM`). Brand grade applied to Part 1 only (it turned Part 2's print red neon).
