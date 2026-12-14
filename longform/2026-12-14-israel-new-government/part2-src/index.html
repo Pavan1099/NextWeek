@@ -1,0 +1,764 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Next Week · Netanyahu Is Out · Part 2</title>
+<style>
+@font-face{font-family:Osw;src:url('fonts/Oswald[wght].ttf') format('truetype');font-weight:200 700}
+@font-face{font-family:Mono;src:url(fonts/SpaceMono-Bold.ttf) format('truetype');font-weight:700}
+html,body{margin:0;background:#141210;overflow:hidden}
+canvas{display:block}
+</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+import { clamp, lerp, seg, eo, ei, eio, back, hash, mulberry } from '/core/lib.js';
+
+// ============================================================ grid, palette
+const BPM = 120, BEAT = 60 / BPM;
+const RED = '#D52B1E', INK = '#141210', PAPER = '#EDE4D0', PAPER2 = '#E2D6BC';
+const TH = -18 * Math.PI / 180;
+const W = 1920, H = 1080, FPS = 24;
+const cv = document.getElementById('c'), cx = cv.getContext('2d');
+
+// ============================================================ data
+const SCRIPT = await (await fetch('script.json')).json();
+const VODUR = await (await fetch('data/dur.json')).json();
+const MAPR = await (await fetch('data/map.json')).json();
+const LOGO = await new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = 'data/logo.png'; });
+for (const w of ['700', '600', '500']) await document.fonts.load(`${w} 100px Osw`);
+await document.fonts.load('700 20px Mono');
+
+// ============================================================ timeline (every voice line starts on the 0.25 s grid)
+const snap = x => Math.ceil(x / .25 - 1e-6) * .25;
+const ST = {}, CH = {}, LN = {};
+let SIL = 0, tc = .5;
+for (const L of SCRIPT.lines) {
+  LN[L.id] = L;
+  if (L.chapter) { tc = snap(tc); CH[L.id] = tc; tc += .75; }
+  if (L.id === 'p49') { SIL = snap(tc); tc = SIL + 1.0; }
+  tc = snap(tc); ST[L.id] = tc; tc += VODUR[L.id] + (L.gap ?? .35);
+  if (L.chapter) tc += .75;
+}
+const OUTRO = ST.p54 - .5;
+const DUR = snap(ST.p54 + VODUR.p54 + 3.5);
+const S = id => ST[id], E = id => ST[id] + VODUR[id];     // line start / end
+
+// paper fibre
+const fibre = document.createElement('canvas'); fibre.width = W; fibre.height = H;
+{ const f = fibre.getContext('2d'), d = f.createImageData(W, H), r = mulberry(2026);
+  for (let i = 0; i < W * H; i++) { const v = 235 + r() * 20 - (r() < .002 ? 60 : 0); d.data[i * 4] = v; d.data[i * 4 + 1] = v * .985; d.data[i * 4 + 2] = v * .96; d.data[i * 4 + 3] = 255; }
+  f.putImageData(d, 0, 0); }
+
+// ============================================================ helpers
+let TX = [];
+const frameNo = t => Math.floor(t * FPS + 1e-6);
+function poly(pts) { cx.beginPath(); pts.forEach(([x, y], i) => i ? cx.lineTo(x, y) : cx.moveTo(x, y)); cx.closePath(); }
+function withClip(pts, fn) { cx.save(); poly(pts); cx.clip(); fn(); cx.restore(); }
+function band(x, y, L, T_, a, fill) { cx.save(); cx.translate(x, y); cx.rotate(a); cx.fillStyle = fill; cx.fillRect(-L / 2, -T_ / 2, L, T_); cx.restore(); }
+const slam = (t, t0, d = .12) => 1 - eo(seg(t, t0, t0 + d));
+function measure(s, size, wt = 700, ls = 0, font = 'Osw') { cx.save(); cx.font = `${wt} ${size}px ${font}`; cx.letterSpacing = ls + 'px'; const w = cx.measureText(s).width; cx.restore(); return w; }
+function txt(id, s, x, y, o = {}) {
+  const size = o.size || 60, font = o.font || 'Osw', wt = o.wt || 700;
+  cx.save(); cx.translate(x, y); cx.rotate(o.ang || 0); if (o.alpha != null) cx.globalAlpha = o.alpha;
+  cx.font = `${wt} ${size}px ${font}`; cx.textBaseline = 'alphabetic'; cx.letterSpacing = (o.ls || 0) + 'px';
+  const tw = cx.measureText(s).width;
+  const asc = size * .8, desc = size * .12;
+  const ax = o.align === 'right' ? -tw : o.align === 'center' ? -tw / 2 : 0, pad = o.pad ?? 0;
+  if (o.bg) { cx.fillStyle = o.bg; cx.fillRect(ax - pad, -asc - pad, tw + pad * 2, asc + desc + pad * 2); }
+  cx.fillStyle = o.fill || INK; cx.fillText(s, ax, 0);
+  const tr = cx.getTransform(), pts = [[ax, -asc], [ax + tw, -asc], [ax, desc], [ax + tw, desc]].map(([u, v]) => [tr.a * u + tr.c * v + tr.e, tr.b * u + tr.d * v + tr.f]);
+  cx.restore();
+  const box = { x0: Math.min(...pts.map(p => p[0])), y0: Math.min(...pts.map(p => p[1])), x1: Math.max(...pts.map(p => p[0])), y1: Math.max(...pts.map(p => p[1])) };
+  if (id && (o.alpha ?? 1) > .5) TX.push({ id, text: s, ...box, ...(o.pass ? { pass: true } : {}) });
+  return Object.assign(box, { w: tw });
+}
+function reg(id, text, boxes) { TX.push({ id, text, x0: Math.min(...boxes.map(b => b.x0)), y0: Math.min(...boxes.map(b => b.y0)), x1: Math.max(...boxes.map(b => b.x1)), y1: Math.max(...boxes.map(b => b.y1)) }); }
+function tag(s, x, y, o = {}) { txt(null, s, x, y, { font: 'Mono', wt: 700, size: o.size || 18, fill: o.fill || PAPER, bg: o.bg || INK, pad: 6, ang: o.ang || 0, ls: 1, align: o.align }); }
+function flicker(t, x, y, w, h, k = .04) { const f = hash(frameNo(t) * 3.1) - .5; cx.fillStyle = f > 0 ? `rgba(237,228,208,${f * k})` : `rgba(20,18,16,${-f * k})`; cx.fillRect(x, y, w, h); }
+function flash(t, t0, x = 0, y = 0, w = W, h = H, a = .6) { if (t >= t0 && t < t0 + 1.5 / FPS) { cx.fillStyle = `rgba(237,228,208,${a})`; cx.fillRect(x, y, w, h); } }
+function ground(c) { cx.fillStyle = c; cx.fillRect(-80, -80, W + 160, H + 160); }
+// wrap words into lines of max width
+function wrap(s, size, maxW, wt = 700, ls = 0) {
+  const words = s.split(' '), out = []; let cur = '';
+  for (const w of words) { const n = cur ? cur + ' ' + w : w; if (measure(n, size, wt, ls) > maxW && cur) { out.push(cur); cur = w; } else cur = n; }
+  if (cur) out.push(cur); return out;
+}
+// a block of type, slammed in along the axis
+function block(id, lines, x, y, o = {}) {
+  const size = o.size || 64, lh = o.lh || size * 1.08, fill = o.fill || INK, bg = o.bg, pad = o.pad ?? 18;
+  const ws = lines.map(l => measure(l, size, o.wt || 700, o.ls || 0)), w = Math.max(...ws);
+  const off = o.t0 != null ? slam(o.t, o.t0, o.d || .12) * (o.dist || 1400) : 0;
+  const dx = (o.from === 'right' ? 1 : -1) * off * Math.cos(TH), dy = (o.from === 'right' ? 1 : -1) * off * Math.sin(TH);
+  cx.save(); cx.translate(x + dx, y + dy); cx.rotate(o.ang || 0);
+  if (bg) { cx.fillStyle = bg; cx.fillRect(-pad, -size * .82 - pad, w + pad * 2, lh * (lines.length - 1) + size * .94 + pad * 2); }
+  cx.restore();
+  const boxes = lines.map((l, i) => {
+    const ang = o.ang || 0, px = x + dx - Math.sin(ang) * i * lh, py = y + dy + Math.cos(ang) * i * lh;
+    return txt(null, l, px, py, { size, fill, wt: o.wt || 700, ls: o.ls || 0, ang });
+  });
+  if (id && (o.t0 == null || o.t >= o.t0 + .05)) TX.push({ id, text: lines.join(' '), x0: Math.min(...boxes.map(b => b.x0)), y0: Math.min(...boxes.map(b => b.y0)), x1: Math.max(...boxes.map(b => b.x1)), y1: Math.max(...boxes.map(b => b.y1)), ...(o.pass ? { pass: true } : {}) });
+  return { w, h: lh * (lines.length - 1) + size * .94 };
+}
+// a press clipping: tilted paper slip, lines of type, a red marker bar over marked words
+function clipping(id, t, t0, x, y, rows, o = {}) {
+  const size = o.size || 54, lh = size * 1.25, wmax = o.w || 1100, ang = (o.ang ?? -3) * Math.PI / 180;
+  const off = slam(t, t0, .16) * 1600;
+  cx.save(); cx.translate(x + off, y + off * Math.tan(TH) * -1); cx.rotate(ang);
+  const h = rows.length * lh + 90 + (o.head ? 70 : 0);
+  cx.fillStyle = 'rgba(0,0,0,.35)'; cx.fillRect(18, 18, wmax + 120, h);
+  cx.fillStyle = o.paper || PAPER; cx.fillRect(0, 0, wmax + 120, h);
+  cx.fillStyle = INK; cx.fillRect(0, 0, wmax + 120, 10);
+  let yy = 60 + size;
+  if (o.head) { txt(null, o.head, 60, 74, { font: 'Mono', size: 20, fill: INK, ls: 2 }); yy += 70; }
+  rows.forEach((r, i) => {
+    let xx = 60;
+    for (const sg of r) {
+      const w = measure(sg.s, size, 600, 1);
+      if (sg.m) { const p = eo(seg(t, sg.m, sg.m + .45)); cx.save(); cx.globalCompositeOperation = 'multiply'; cx.fillStyle = RED; cx.globalAlpha = .85; cx.fillRect(xx - 8, yy - size * .78, (w + 16) * p, size * .98); cx.restore(); }
+      txt(null, sg.s, xx, yy, { size, wt: 600, fill: INK, ls: 1 }); xx += w + measure(' ', size, 600, 1);
+    }
+    yy += lh;
+  });
+  cx.restore();
+  if (id && t >= t0 + .1) { const tx = rows.map(r => r.map(s => s.s).join(' ')).join(' ');
+    const c = Math.cos(ang), s = Math.sin(ang), X0 = x + off, Y0 = y;
+    const pts = [[0, 0], [wmax + 120, 0], [0, h], [wmax + 120, h]].map(([u, v]) => [X0 + u * c - v * s, Y0 + u * s + v * c]);
+    TX.push({ id, text: tx, x0: Math.min(...pts.map(p => p[0])), y0: Math.min(...pts.map(p => p[1])), x1: Math.max(...pts.map(p => p[0])), y1: Math.max(...pts.map(p => p[1])) }); }
+}
+function quote(id, t, t0, s, x, y, o = {}) {      // a quote slammed on a red (or ink) block, attribution tab under it
+  const lines = wrap(s, o.size || 78, o.w || 1300, 700, 1);
+  const r = block(id, lines, x, y, { size: o.size || 78, fill: o.fill || PAPER, bg: o.bg || RED, pad: 26, t, t0, from: o.from, ls: 1 });
+  if (o.who && t >= t0 + .25) tag(o.who, x - 26, y + r.h - (o.size || 78) * .82 + 64, { bg: INK, size: 20 });
+  return r;
+}
+// ---- red ellipse drawn by a marker
+function ellipse(t, t0, x, y, rx, ry, lw = 10, d = .45) {
+  const p = eo(seg(t, t0, t0 + d)); if (p <= 0) return;
+  cx.save(); cx.strokeStyle = RED; cx.lineWidth = lw; cx.lineCap = 'round'; cx.beginPath();
+  cx.ellipse(x, y, rx, ry, -.08, -2.3, -2.3 + p * Math.PI * 2.08); cx.stroke(); cx.restore();
+}
+// ---- counter text
+const fmt = n => Math.round(n).toLocaleString('en-US');
+
+// shake
+const HITS = [];
+function shake(t) { let x = 0, y = 0; for (const [th, amp] of HITS) { const d = t - th; if (d < 0 || d > .35) continue; const e = Math.exp(-d * 14) * amp; x += Math.sin(d * 90) * e; y += Math.cos(d * 77) * e * .7; } return [x, y]; }
+
+// ============================================================ map (Natural Earth coastlines, no borders)
+const LAT0 = 31.5 * Math.PI / 180;
+function mapDraw(t, fLon, fLat, k, cxs = 960, cys = 520, ang = -3 * Math.PI / 180) {
+  ground(INK);
+  const P = (lon, lat) => { const u = (lon - fLon) * Math.cos(LAT0) * k, v = -(lat - fLat) * k; return [cxs + u * Math.cos(ang) - v * Math.sin(ang), cys + u * Math.sin(ang) + v * Math.cos(ang)]; };
+  cx.save(); cx.beginPath();
+  for (const r of MAPR) { r.forEach(([lo, la], i) => { const [x, y] = P(lo, la); i ? cx.lineTo(x, y) : cx.moveTo(x, y); }); cx.closePath(); }
+  cx.fillStyle = PAPER2; cx.fill('evenodd'); cx.strokeStyle = INK; cx.lineWidth = 2.2; cx.stroke(); cx.restore();
+  // latitude rules, printed
+  cx.save(); cx.strokeStyle = 'rgba(20,18,16,.18)'; cx.lineWidth = 1.5;
+  for (let la = 15; la <= 45; la += 5) { cx.beginPath(); const [a, b] = P(10, la), [c, d] = P(80, la); cx.moveTo(a, b); cx.lineTo(c, d); cx.stroke(); }
+  cx.restore();
+  return P;
+}
+const GAZA = [34.39, 31.42], TLV = [34.78, 32.08], IRAN = [53.7, 32.4], TEHRAN = [51.39, 35.69];
+
+// ============================================================ logo bug + agenda
+function logoBug() { if (LOGO) { cx.save(); cx.globalAlpha = .96; cx.drawImage(LOGO, 1786, 22, 112, 112); cx.restore(); } }
+const CHAPS = [['4', 'GAZA, IRAN & WASHINGTON'], ['5', "NETANYAHU'S NEXT MOVE"], ['6', 'WHY INDIA SHOULD CARE']];
+
+// ============================================================ scenes
+// update: the inquiry
+function sUpdate(t) {
+  ground(INK);
+  const t0 = S('p01'), z = 1 + (t - t0) * .006;
+  cx.save(); cx.translate(960, 540); cx.scale(z, z); cx.translate(-960, -540);
+  band(960, 880, 3200, 90, TH, RED);
+  clipping('c1', t, t0 + .25, 160, 170, [
+    [{ s: 'ISRAEL\'S CABINET APPROVES A STATE' }],
+    [{ s: 'COMMISSION OF INQUIRY INTO 7 OCTOBER,' }],
+    [{ s: 'BY A' }, { s: 'UNANIMOUS VOTE', m: t0 + 5.2 }]], { size: 60, w: 1260, head: 'REPORTED · MONDAY 14 DECEMBER 2026' });
+  if (t >= t0 + 1.25) { const o = slam(t, t0 + 1.25, .1) * 900; block('d14', ['14 DEC'], 1380 + o, 720, { size: 150, fill: PAPER, bg: RED, pad: 22 }); }
+  cx.restore();
+  if (t < S('p01') + .3) { ground(INK); }
+  tag('SOURCE · TIMES OF ISRAEL / TIME / HAARETZ / UPI, 14 DEC 2026', 60, 920);
+}
+// the review window 2014-2026 on a red girder
+const YR = y => lerp(150, 1770, (y - 2014) / 12);
+function sWindow(t) {
+  ground(PAPER);
+  const t0 = S('p02');
+  const yAt = x => 610 + Math.tan(TH) * (x - 960) * .0;  // the band runs flat here; the axis shows in the blocks
+  const bo = slam(t, t0, .2) * 2400;
+  cx.fillStyle = RED; cx.fillRect(60 - bo, 560, 1800, 120);
+  for (let y = 2014; y <= 2026; y++) {
+    const tt = t0 + .25 + (y - 2014) * .0625; if (t < tt) continue;
+    const x = YR(y), big = y === 2014 || y === 2026;
+    cx.fillStyle = PAPER; cx.fillRect(x - 2, 560, 4, big ? 120 : 34);
+    if (big) txt(null, String(y), x + (y === 2014 ? 14 : -14), 652, { size: 76, fill: PAPER, align: y === 2014 ? 'left' : 'right' });
+    else txt(null, String(y).slice(2), x, 628, { size: 28, fill: PAPER, align: 'center', wt: 500 });
+  }
+  if (t >= t0 + .25) reg('yrs', '2014 2026', [{ x0: 150, y0: 560, x1: 1770, y1: 680 }]);
+  if (t >= t0 + .5) block('rw', ['THE INQUIRY\'S WINDOW'], 150, 190, { size: 96, t, t0: t0 + .5, ls: 3 });
+  if (t >= t0 + 1.0) block('rw2', ['26 AUG 2014 → 26 JAN 2026'], 156, 300, { size: 44, fill: PAPER, bg: INK, pad: 12, t, t0: t0 + 1.0, ls: 3, wt: 500 });
+  const t1 = S('p03');
+  const seg1 = (a, b, yy, label, col, tt) => {
+    if (t < tt) return; const o = slam(t, tt, .14) * 1600;
+    cx.fillStyle = col; cx.fillRect(YR(a) + o, yy, YR(b) - YR(a), 40);
+    txt(null, label, YR(a) + o, yy + 86, { size: 40, fill: INK, ls: 2 });
+  };
+  seg1(2015, 2019, 690, 'EISENKOT · ARMY CHIEF 2015–19', INK, t1 + 1.6);
+  seg1(2016, 2018, 790, 'LIBERMAN · DEFENCE MINISTER 2016–18', INK, t1 + 4.5);
+  if (t >= t1 + 1.75) reg('e1', 'EISENKOT ARMY CHIEF 2015–19', [{ x0: YR(2015), y0: 690, x1: YR(2015) + 620, y1: 786 }]);
+  if (t >= t1 + 4.65) reg('e2', 'LIBERMAN DEFENCE MINISTER 2016–18', [{ x0: YR(2016), y0: 790, x1: YR(2016) + 720, y1: 886 }]);
+  const t2 = S('p04');
+  if (t >= t2) block('v1', ['VOTED FOR IT'], 1180, 205, { size: 84, fill: PAPER, bg: INK, pad: 20, t, t0: t2, from: 'right', ang: TH * .4 });
+  if (t >= t2 + 1.25) block('v2', ['INSIDE IT'], 1300, 390, { size: 84, fill: PAPER, bg: RED, pad: 20, t, t0: t2 + 1.25, from: 'right', ang: TH * .4 });
+  tag('SOURCE · TIMES OF ISRAEL, 14 DEC 2026', 60, 72);
+  logoBug();
+}
+function sQuestion(t) {
+  ground(INK);
+  const t0 = S('p05'), z = 1 + (t - t0) * .01;
+  cx.save(); cx.translate(700, 540); cx.scale(z, z); cx.translate(-700, -540);
+  block('q1', ['WHAT ACTUALLY', 'CHANGES?'], 140, 400, { size: 150, fill: PAPER, t, t0, ls: 4 });
+  ellipse(t, t0 + 1.0, 470, 545, 360, 115, 12);
+  const o = slam(t, t0 + .5, .12) * 900;
+  txt(null, '?', 1350 + o, 900, { size: 900, fill: RED });
+  cx.restore();
+  logoBug();
+}
+function chapterCard(n, title) {
+  return t => {
+    const key = { 4: 'p06', 5: 'p19', 6: 'p32', 7: 'p46' }[n], t0 = CH[key];
+    ground(PAPER);
+    const bo = slam(t, t0, .2) * 2600;
+    band(960 - bo * Math.cos(TH), 640 - bo * Math.sin(TH), 3400, 230, TH, n === 7 ? INK : RED);
+    band(1100 - bo * Math.cos(TH), 790 - bo * Math.sin(TH), 3400, 26, TH, INK);
+    const num = n === 7 ? '→' : String(n);
+    if (t >= t0 + .125) { const o = slam(t, t0 + .125, .1); txt(null, num, 90, 470 - o * 900, { size: 470, fill: INK }); }
+    if (t >= t0 + .25) {
+      const o = slam(t, t0 + .25, .12) * 1200;
+      const x0 = 640, yc = 640 + Math.tan(TH) * (x0 - 960), off = 34;
+      txt('ct' + n, title, x0 - Math.sin(TH) * off + o * Math.cos(TH), yc + Math.cos(TH) * off + o * Math.sin(TH), { size: 88, fill: PAPER, ang: TH, ls: 4 });
+      txt(null, n === 7 ? 'WHAT HAPPENS NEXT' : `CHAPTER ${n} OF 6`, 96, 600, { font: 'Mono', size: 26, fill: PAPER, bg: INK, pad: 8, ls: 3 });
+    }
+    // agenda strip: 1..6, current lit
+    for (let i = 1; i <= 6; i++) {
+      const tt = t0 + .375 + i * .0625; if (t < tt) continue;
+      const on = i === n, done = i < n || n === 7, x = 1000 + i * 120;
+      cx.fillStyle = on ? RED : done ? INK : 'rgba(20,18,16,.25)'; cx.fillRect(x, 190, 100, 100);
+      txt(null, String(i), x + 50, 268, { size: 74, fill: on || done ? PAPER : INK, align: 'center' });
+    }
+    if (t >= t0 + .8) reg('ag' + n, '1 2 3 4 5 6', [{ x0: 1120, y0: 190, x1: 1820, y1: 290 }]);
+    txt(null, 'TODAY', 1120, 170, { font: 'Mono', size: 20, fill: INK, ls: 3 });
+    logoBug();
+  };
+}
+// Gaza: map push, circle, iris onto the 20-point grid
+function sGaza(t) {
+  const t0 = S('p07'), tIris = t0 + 3.5, tGrid = tIris + .5;
+  if (t < tGrid) {
+    const p = eio(seg(t, t0, tIris)), k = lerp(70, 260, p);
+    const P = mapDraw(t, lerp(36, GAZA[0], p), lerp(31.8, GAZA[1], p), k, lerp(960, 900, p), 520);
+    const [gx, gy] = P(...GAZA), r = 30 + 60 * p;
+    if (t >= tIris) {
+      const q = eio(seg(t, tIris, tGrid)), R = lerp(r, 1400, q);
+      cx.save(); cx.beginPath(); cx.arc(gx, gy, R, 0, 7); cx.clip(); ground(RED); cx.restore();
+      cx.strokeStyle = RED; cx.lineWidth = 16; cx.beginPath(); cx.arc(gx, gy, R, 0, 7); cx.stroke();
+    } else if (t >= t0 + 1.25) ellipse(t, t0 + 1.25, gx, gy, r * 1.25, r * 1.6, 12, .5);
+    if (t >= t0 + .5 && t < tIris) { const o = slam(t, t0 + .5, .14) * 1200; cx.fillStyle = RED; cx.fillRect(0 - o, 760, 560, 92); txt('lg', 'GAZA', 60 - o, 835, { size: 70, fill: PAPER, ls: 6 }); }
+    tag('MAP · NATURAL EARTH 1:10M COASTLINES', 60, 72);
+    logoBug(); return;
+  }
+  // the 20-point grid
+  ground(RED);
+  const lit = Math.min(20, Math.floor((t - tGrid) / .125) + 1);
+  for (let i = 0; i < 20; i++) {
+    const c = i % 5, r = Math.floor(i / 5), x = 760 + c * 214, y = 150 + r * 190;
+    if (i >= lit) { cx.strokeStyle = 'rgba(237,228,208,.4)'; cx.lineWidth = 3; cx.strokeRect(x, y, 190, 166); continue; }
+    const s = back(seg(t, tGrid + i * .125, tGrid + i * .125 + .1), 1.6);
+    cx.save(); cx.translate(x + 95, y + 83); cx.scale(s, s); cx.fillStyle = i === 19 ? INK : PAPER; cx.fillRect(-95, -83, 190, 166);
+    txt(null, String(i + 1), 0, 38, { size: 100, fill: i === 19 ? PAPER : INK, align: 'center' }); cx.restore();
+  }
+  if (lit >= 20) reg('g20', '20', [{ x0: 760, y0: 150, x1: 1810, y1: 900 }]);
+  const o = slam(t, tGrid + .25, .12) * 900;
+  txt('gpl', '20', 70 - o, 420, { size: 330, fill: PAPER });
+  txt('gpl2', '-POINT PLAN', 76 - o, 520, { size: 64, fill: INK, ls: 3 });
+  if (t >= tGrid + 1.0) block('gpl3', ['IMPLEMENT IN FULL', 'END HAMAS RULE'], 80, 640, { size: 44, fill: PAPER, bg: INK, pad: 14, t, t0: tGrid + 1.0, ls: 2, wt: 600 });
+  const t2 = S('p08');
+  if (t >= t2 + .25) {
+    const o2 = slam(t, t2 + .25, .12);
+    cx.save(); cx.translate(1280, 560); cx.rotate(TH); cx.scale(1 + o2 * 1.5, 1 + o2 * 1.5);
+    cx.fillStyle = INK; cx.fillRect(-470, -95, 940, 190); cx.strokeStyle = PAPER; cx.lineWidth = 6; cx.strokeRect(-450, -75, 900, 150);
+    cx.restore();
+    { const sc = 1 + o2 * 1.5; txt('same', 'SAME PLAN', 1280 - Math.sin(TH) * 42 * sc, 560 + Math.cos(TH) * 42 * sc, { size: 120 * sc, fill: PAPER, ang: TH, ls: 8, align: 'center' }); }
+    if (t >= t2 + .75) tag('ACCEPTED BY THE PREVIOUS GOVERNMENT · OCT 2025', 80, 860, { size: 22, bg: INK });
+  }
+  tag('SOURCE · SHAFAQ NEWS 10 DEC / YENI SAFAK 11 DEC 2026', 60, 920);
+  logoBug();
+}
+function sFronts(t) {
+  const t0 = S('p09'), p = (t - t0) / (E('p09') - t0 + .6);
+  mapDraw(t, lerp(37.5, 36.5, p), 32.2, 110, 1100, 470);
+  band(960, 700, 3400, 160, TH, RED);
+  const o = slam(t, t0 + .25, .14) * 1400, x0 = 330, yc = 700 + Math.tan(TH) * (x0 - 960);
+  txt('fr', 'THE FRONTS ARE STILL OPEN', x0 - Math.sin(TH) * 32 + o * Math.cos(TH), yc + Math.cos(TH) * 32 + o * Math.sin(TH), { size: 88, fill: PAPER, ang: TH, ls: 4 });
+  if (t >= t0 + 3.5) block('fr2', ['NEW ≠ OVER'], 1240, 260, { size: 110, fill: PAPER, bg: INK, pad: 22, t, t0: t0 + 3.5, from: 'right' });
+  tag('MAP · NATURAL EARTH 1:10M · EAST MEDITERRANEAN', 60, 72);
+  tag('SOURCE · EUROMEWS 10 DEC 2026'.replace('EUROMEWS', 'EURONEWS'), 60, 920);
+  logoBug();
+}
+// West Bank: A + B
+function sWB(t) {
+  const t0 = S('p10'), t1 = S('p11'), tAcc = E('p11') - 1.75, tRes = E('p11') - .4;
+  const A = () => { ground(INK); clipping('wa', t, t0 - .2, 180, 250, [[{ s: 'GOVERNMENT GUIDELINES:' }], [{ s: 'SUPPORT FOR SETTLEMENTS', m: t0 + 1.4 }], [{ s: 'IN THE WEST BANK' }]], { size: 62, w: 1100, head: 'THE NEW GOVERNMENT · DEC 2026' }); tag('SOURCE · YNETNEWS / JFEED / AL-MONITOR, DEC 2026', 60, 920); };
+  const B = (pass) => { ground(RED); clipping(pass ? null : 'wb', t, pass ? -9 : t1 + .1, 300, 230, [[{ s: 'COALITION DEAL:' }], [{ s: 'CRACK DOWN ON VIOLENCE', m: pass ? -9 : t1 + 1.3 }], [{ s: 'BY SETTLERS' }]], { size: 62, w: 1100, head: 'THE NEW GOVERNMENT · DEC 2026', ang: 3 }); tag('SOURCE · IBTIMES UK / TIMES OF ISRAEL, DEC 2026', 60, 920, { bg: INK }); };
+  if (t < t1) A();
+  else if (t < tAcc) B(false);
+  else if (t < tRes) {
+    const cuts = [0, .25, .5, .625, .75, .875, .9375, 1.0, 1.0625, 1.125, 1.1875, 1.25, 1.3125], k = cuts.filter(c => t >= tAcc + c).length;
+    (k % 2 ? () => { ground(INK); clipping(null, t, -9, 180, 250, [[{ s: 'GOVERNMENT GUIDELINES:' }], [{ s: 'SUPPORT FOR SETTLEMENTS', m: -9 }], [{ s: 'IN THE WEST BANK' }]], { size: 62, w: 1100 }); } : () => B(true))();
+  } else {
+    ground(PAPER);
+    const o = slam(t, tRes, .12);
+    block('sg', ['SAME', 'GOVERNMENT'], 200, 460, { size: 190, fill: INK, t, t0: tRes, ls: 4 });
+    cx.fillStyle = RED; cx.fillRect(200, 760, 1100 * eo(seg(t, tRes + .25, tRes + .6)), 24);
+    tag('SOURCE · YNETNEWS / IBTIMES UK, DEC 2026', 60, 920);
+  }
+  logoBug();
+}
+// Iran: map pans east, then the "volume" chart
+function sIran(t) {
+  const t0 = S('p12'), t1 = S('p13'), t2 = S('p14');
+  if (t < t1) {
+    const p = eio(seg(t, t0, t1));
+    const P = mapDraw(t, lerp(40, IRAN[0], p), lerp(32, IRAN[1], p), lerp(70, 95, p), 960, 520);
+    const [ix, iy] = P(...IRAN);
+    ellipse(t, t0 + 1.25, ix, iy, 420, 300, 12, .6);
+    if (t >= t0 + .5) { const o = slam(t, t0 + .5, .14) * 1200; cx.fillStyle = RED; cx.fillRect(0 - o, 760, 600, 92); txt('li', 'IRAN', 60 - o, 835, { size: 70, fill: PAPER, ls: 6 }); }
+    if (t >= t0 + 2.0) block('in', ['GOAL: NO NUCLEAR', 'CAPABILITY'], 1180, 760, { size: 56, fill: PAPER, bg: INK, pad: 16, t, t0: t0 + 2.0, from: 'right' });
+    tag('MAP · NATURAL EARTH 1:10M', 60, 72);
+    tag('SOURCE · SHAFAQ NEWS / YENI SAFAK / TIMES OF ISRAEL, DEC 2026', 60, 920);
+    logoBug(); return;
+  }
+  ground(PAPER);
+  const G = 860;                                   // ground line
+  cx.fillStyle = INK; cx.fillRect(100, G, 1720, 10);
+  const grow = (x, w, hmax, tt, col) => { const h = hmax * eo(seg(t, tt, tt + .5)); cx.fillStyle = col; cx.fillRect(x, G - h, w, h); return h; };
+  const h1 = grow(240, 300, 260, t1 + .1, INK);
+  const h2 = grow(1060, 300, 640, t1 + 1.5, RED);
+  if (t >= t1 + .4) block('i1', ['EISENKOT:', '"PREVENT NUCLEAR', 'CAPABILITIES"'], 580, G - 200, { size: 44, fill: INK, ls: 1 });
+  if (t >= t1 + 1.9) block('i2', ['NETANYAHU:', '"UNTIL THE', 'REGIME FALLS"'], 1400, G - 520, { size: 44, fill: INK, ls: 1 });
+  // dimension line
+  if (t >= t2) {
+    const p = eo(seg(t, t2, t2 + .4)); cx.strokeStyle = RED; cx.lineWidth = 6;
+    cx.beginPath(); cx.moveTo(900, G - 260); cx.lineTo(900, G - 260 - 380 * p); cx.stroke();
+    cx.beginPath(); cx.moveTo(860, G - 260); cx.lineTo(1040, G - 260); cx.moveTo(860, G - 640); cx.lineTo(1040, G - 640); cx.stroke();
+    if (t >= t2 + .4) block('vol', ['VOLUME'], 620, G - 440, { size: 76, fill: PAPER, bg: RED, pad: 14, t, t0: t2 + .4 });
+  }
+  tag('SOURCE · SHAFAQ NEWS, 10 DEC 2026 · BARS ARE NOT TO SCALE OF ANYTHING', 60, 960 - 30);
+  logoBug();
+}
+// Washington: the phone
+function handset(x, y, s, ang, col = INK) {
+  cx.save(); cx.translate(x, y); cx.rotate(ang); cx.scale(s, s); cx.fillStyle = col;
+  cx.fillRect(-160, -26, 320, 52); cx.fillRect(-200, -26, 90, 100); cx.fillRect(110, -26, 90, 100);
+  cx.fillRect(-215, 60, 120, 36); cx.fillRect(95, 60, 120, 36); cx.restore();
+}
+function sPhone(t) {
+  const t0 = S('p15'), t1 = S('p16'), t2 = S('p17'), t3 = S('p18');
+  if (t < t2) {
+    ground(PAPER);
+    quote('tq', t, t0 + .25, '"I THINK HE\'LL DO A GREAT JOB."', 140, 250, { size: 104, who: 'DONALD TRUMP, U.S. PRESIDENT · 10 DEC 2026 · VIA SHAFAQ NEWS / ABC NEWS', w: 1640 });
+    if (t >= t1) {
+      const a = [380, 820], b = [1460, 820];
+      block('tn', ['NETANYAHU'], a[0] - 200, a[1] + 100, { size: 70, fill: PAPER, bg: INK, pad: 12, t, t0: t1 });
+      block('te', ['EISENKOT'], b[0] - 170, b[1] + 100, { size: 70, fill: PAPER, bg: INK, pad: 12, t, t0: t1, from: 'right' });
+      const p = eio(seg(t, t1 + 1.5, t1 + 3.0)), hop = Math.sin(p * Math.PI) * 200;
+      handset(lerp(a[0], b[0], p), a[1] - 190 - hop, 1.4, lerp(-.2, .2, p), RED);
+      if (t >= t1 + 3.25) block('ph', ['WHOEVER HOLDS THE PHONE'], 560, 560, { size: 70, fill: PAPER, bg: RED, pad: 12, t, t0: t1 + 3.25 });
+    }
+    logoBug(); return;
+  }
+  ground(INK);
+  const rows = [['TONE', 1500, RED], ['POLICY', 230, PAPER]];
+  rows.forEach(([lab, len, col], i) => {
+    const y = 340 + i * 260, tt = t2 + .25 + i * .5, p = eo(seg(t, tt, tt + (i ? 2.5 : .6)));
+    txt('tp' + i, lab, 120, y + 90, { size: 110, fill: PAPER, ls: 4 });
+    cx.fillStyle = col; cx.fillRect(560, y, len * p, 120);
+  });
+  if (t >= t3) block('tp3', ['NO LONGER HOLDING THE PHONE →'], 560, 900, { size: 52, fill: INK, bg: PAPER, pad: 12, t, t0: t3 });
+  logoBug();
+}
+// Netanyahu in opposition
+function sOpp(t) {
+  const t0 = S('p20'), t1 = S('p21');
+  ground(INK);
+  const o = slam(t, t0 + .25, .1);
+  const b = txt(null, '53', 90 - o * 900, 520, { size: 440, fill: RED });
+  reg('o53', '53', [b]);
+  if (t >= t0 + .5) block('o2', ['SEATS · NETANYAHU\'S BLOC', 'OCT 2026 ELECTION · LARGEST'], 100, 640, { size: 48, fill: PAPER, t, t0: t0 + .5, ls: 2, wt: 600 });
+  if (t >= t0 + 1.0) block('o3', ['NOW: OPPOSITION'], 980, 260, { size: 96, fill: INK, bg: PAPER, pad: 20, t, t0: t0 + 1.0, from: 'right', ang: TH * .5 });
+  if (t >= t1) quote('oq1', t, t1 + .25, '"GOVERNMENT OF DECEPTION AND DISASTER"', 980, 470, { size: 58, w: 820, from: 'right' });
+  if (t >= t1 + 3.0) quote('oq2', t, t1 + 3.0, '"COULD NOT SURVIVE A WEEK"', 980, 760, { size: 58, w: 820, bg: PAPER, fill: INK, from: 'right', who: 'NETANYAHU, 10 DEC 2026 · VIA SHAFAQ NEWS' });
+  tag('SOURCE · YNETNEWS / EURONEWS / JFEED (SEATS)', 60, 72);
+  logoBug();
+}
+// the protest: acceleration + count
+function sProtest(t) {
+  const t0 = S('p22'), t1 = S('p23');
+  if (t < t1) {
+    const cuts = [[0, 'SATURDAY NIGHT', null], [.5, 'TEL AVIV', null], [1.0, 'HIGHWAY BLOCKED', null], [1.5, 'HOURS', 5], [3.75, 'ARRESTED', 32]];
+    let k = 0; cuts.forEach((c, i) => { if (t >= t0 + c[0]) k = i; });
+    const c = cuts[k], lt = t - t0 - c[0];
+    ground(k % 2 ? RED : INK);
+    const tilt = (k % 2 ? 5 : -5) * Math.PI / 180;
+    cx.save(); cx.translate(960, 500); cx.rotate(tilt);
+    cx.fillStyle = k % 2 ? INK : PAPER; cx.fillRect(-760, -300, 1520, 600);
+    cx.restore();
+    const fill = k % 2 ? PAPER : INK;
+    if (c[2] != null) {
+      const n = c[2] * eo(seg(lt, 0, .3));
+      const b1 = txt(null, fmt(n), 340, 640, { size: 380, fill: k % 2 ? RED : RED, ang: tilt });
+      const b2 = txt(null, c[1], 340 + b1.w + 40, 600, { size: 120, fill, ang: tilt, ls: 4 });
+      if (lt > .3) reg('pc' + k, fmt(c[2]) + ' ' + c[1], [b1, b2]);
+      if (c[2] === 5) txt(null, 'ABOUT', 350, 330, { font: 'Mono', size: 30, fill, ang: tilt });
+    } else txt('pw' + k, c[1], 960, 560, { size: 170, fill, align: 'center', ang: tilt, ls: 6, pass: true });
+    tag('SOURCE · TIME, 14 DEC 2026 (CITING TIMES OF ISRAEL) · FAR-RIGHT PROTEST, 12 DEC', 60, 920);
+    logoBug(); return;
+  }
+  ground(PAPER);
+  quote('pq', t, t1 + .1, '"WE ARE JUST GETTING STARTED."', 160, 380, { size: 104, w: 1600, bg: INK, who: 'NETANYAHU, TO PROTESTERS · 12 DEC 2026 · VIA TIME / TIMES OF ISRAEL' });
+  band(1200, 900, 2000, 60, TH, RED);
+  logoBug();
+}
+// the Knesset: 120 seats
+const SEATS = (() => {
+  const rows = [14, 17, 20, 22, 23, 24], out = [];
+  rows.forEach((n, r) => { const R = 250 + r * 72; for (let i = 0; i < n; i++) { const a = Math.PI - (i + .5) / n * Math.PI; out.push({ a, R, x: Math.cos(a) * R, y: -Math.sin(a) * R }); } });
+  out.sort((p, q) => q.a - p.a);   // left to right
+  out.forEach((s, i) => s.g = i < 58 ? 'for' : i < 69 ? 'abs' : i < 70 ? 'out' : 'against');
+  return out;
+})();
+function sKnesset(t) {
+  const t0 = S('p24'), t1 = S('p25'), t2 = S('p26');
+  ground(PAPER);
+  const z = lerp(1.12, .94, eio(seg(t, t0, t0 + 4)));
+  const ox = 1300, oy = 800;
+  cx.save(); cx.translate(ox, oy); cx.scale(z, z);
+  const tBuild = t0 + .25, tRed = t0 + 2.6;
+  const shown = Math.min(120, Math.floor((t - tBuild) / .125) * 8 + 8 * (t >= tBuild));
+  const redN = t >= tRed ? Math.min(58, Math.floor((t - tRed) / .125) * 6 + 6) : 0;
+  const final = t >= tRed + 1.4;
+  SEATS.forEach((s, i) => {
+    if (i >= shown) return;
+    let col = INK, hollow = false;
+    if (s.g === 'for' && i < redN) col = RED;
+    if (final && s.g === 'abs') hollow = true;
+    if (final && s.g === 'out') col = 'rgba(20,18,16,.15)';
+    cx.beginPath(); cx.arc(s.x, s.y, 25, 0, 7);
+    if (hollow) { cx.strokeStyle = INK; cx.lineWidth = 5; cx.stroke(); } else { cx.fillStyle = col; cx.fill(); }
+  });
+  // the 61 line
+  if (final) { const p = eo(seg(t, tRed + 1.4, tRed + 1.8)); const a = Math.PI - 61 / 120 * Math.PI; cx.strokeStyle = RED; cx.lineWidth = 8; cx.setLineDash([22, 14]);
+    cx.beginPath(); cx.moveTo(0, 0); cx.lineTo(Math.cos(a) * 700 * p, -Math.sin(a) * 700 * p); cx.stroke(); cx.setLineDash([]); }
+  cx.restore();
+  // counters
+  const b1 = txt(null, String(shown), 90, 300, { size: 220, fill: INK });
+  txt(null, 'SEATS', 100 + b1.w + 20, 300, { size: 60, fill: INK, ls: 4 });
+  if (shown >= 120) reg('k120', '120 SEATS', [b1]);
+  if (t >= tRed) { const b2 = txt(null, String(redN), 90, 560, { size: 220, fill: RED }); txt(null, 'FOR', 100 + b2.w + 20, 560, { size: 60, fill: RED, ls: 4 }); if (redN >= 58) reg('k58', '58 FOR', [b2]); }
+  if (final) {
+    block('k50', ['50 AGAINST · 11 ABSTAINED · 1 ABSENT'], 96, 660, { size: 40, fill: PAPER, bg: INK, pad: 10, t, t0: tRed + 1.4, ls: 2, wt: 600 });
+    block('k61', ['MAJORITY = 61'], 96, 760, { size: 56, fill: PAPER, bg: RED, pad: 12, t, t0: tRed + 1.8, from: 'right' });
+  }
+  if (t >= t1) block('kn', ['EVERY VOTE = A NEGOTIATION'], 96, 880, { size: 62, fill: INK, bg: PAPER2, pad: 14, t, t0: t1 + .25 });
+  if (t >= t2) { ground(INK); quote('kq', t, t2 + .1, '"RETURN THE DECISION TO THE VOTERS"', 160, 420, { size: 100, w: 1500, who: 'GADI EISENKOT, PRIME MINISTER · VIA EURONEWS, 10 DEC 2026' }); }
+  tag('SOURCE · CONFIDENCE VOTE 10 DEC 2026 · ABC / EURONEWS / JERUSALEM POST', 60, 960 - 30);
+  logoBug();
+}
+// term limits
+function sTerm(t) {
+  const t0 = S('p27'), t1 = S('p28'), t2 = S('p29');
+  ground(PAPER);
+  const X0 = 160, PX = 72;            // px per year
+  cx.fillStyle = INK; cx.fillRect(X0, 300, 8, 520);
+  for (let y = 0; y <= 20; y += 4) { txt(null, String(y), X0 + y * PX, 870, { size: 34, fill: INK, align: 'center', wt: 500 }); cx.fillRect(X0 + y * PX - 2, 820, 4, 18); }
+  txt(null, 'YEARS AS PRIME MINISTER', X0 + 20 * PX, 920 - 10, { font: 'Mono', size: 20, fill: INK, align: 'right' });
+  const pA = eo(seg(t, t0 + .5, t0 + 1.5));
+  cx.fillStyle = INK; cx.fillRect(X0, 400, 8 * PX * pA, 130);
+  if (t >= t0 + 1.0) block('tA', ['PROPOSED CAP: 8 YEARS IN A ROW'], X0 + 20, 370, { size: 48, fill: INK, ls: 2 });
+  if (t >= t1) {
+    const pB = eo(seg(t, t1 + .25, t1 + 2.0));
+    cx.fillStyle = RED; cx.fillRect(X0, 620, 19 * PX * pB, 130);
+    if (pB > .98) { txt('tB0', '19+', X0 + 19 * PX + 20, 720, { size: 110, fill: RED }); }
+    if (t >= t1 + .5) block('tB', ['NETANYAHU: MORE THAN 19 YEARS IN TOTAL'], X0 + 20, 590, { size: 48, fill: INK, ls: 2 });
+    const pD = eo(seg(t, t1 + 2.0, t1 + 2.4)); cx.strokeStyle = RED; cx.lineWidth = 6; cx.setLineDash([16, 10]);
+    cx.beginPath(); cx.moveTo(X0 + 8 * PX, 340); cx.lineTo(X0 + 8 * PX, 340 + 470 * pD); cx.stroke(); cx.setLineDash([]);
+  }
+  if (t >= t2) block('tL', ['LIKUD: "TARGETS NETANYAHU"'], 1060, 230, { size: 58, fill: PAPER, bg: INK, pad: 14, t, t0: t2, from: 'right' });
+  tag('SOURCE · JERUSALEM POST / YNETNEWS, 25 NOV 2026 · BILL PASSED PRELIMINARY READING 65–48', 60, 72);
+  logoBug();
+}
+function sWatch(t) {
+  const t0 = S('p30'), t1 = S('p31');
+  ground(INK);
+  txt('w0', 'WATCH', 110, 250, { size: 150, fill: RED, ls: 8 });
+  const items = ['THE DRAFT LAW', 'THE INQUIRY', 'OUTSIDE SUPPORT'];
+  const at = [t0 + 1.6, t0 + 2.6, t0 + 3.5];
+  items.forEach((s, i) => { if (t < at[i]) return; const y = 410 + i * 170;
+    block('wi' + i, [`${i + 1}  ${s}`], 140 + i * 90, y, { size: 96, fill: i === 2 ? PAPER : INK, bg: i === 2 ? RED : PAPER, pad: 20, t, t0: at[i], ls: 3 }); });
+  if (t >= t1) block('wind', ['NEXT: INDIA →'], 1260, 950 - 70, { size: 70, fill: INK, bg: PAPER, pad: 14, t, t0: t1, from: 'right' });
+  logoBug();
+}
+// India: Modi's post
+function sModi(t) {
+  const t0 = S('p33');
+  ground(RED);
+  clipping('mx', t, t0 - .2, 120, 160, [
+    [{ s: '"I look forward to working with him to' }],
+    [{ s: 'take our Special Strategic Partnership' }],
+    [{ s: 'to' }, { s: 'new heights', m: t0 + 4.6 }, { s: 'for the benefit of our peoples..."' }]], { size: 54, w: 1180, head: 'PM NARENDRA MODI ON X · CONGRATULATING GADI EISENKOT' });
+  if (t >= t0 + 1.25) block('m10', ['10 DEC'], 1480, 840, { size: 120, fill: PAPER, bg: INK, pad: 20, t, t0: t0 + 1.25, from: 'right' });
+  tag('SOURCE · PMINDIA.GOV.IN / UNI / DD INDIA, 11 DEC 2026', 60, 920 - 0, { bg: INK });
+  logoBug();
+}
+function sFeb(t) {
+  const t0 = S('p34'), t1 = S('p35');
+  if (t < t1) {
+    ground(PAPER);
+    const bo = slam(t, t0 - .25, .18) * 2400;
+    band(960 - bo * Math.cos(TH), 560 - bo * Math.sin(TH), 3400, 170, TH, RED);
+    if (t >= t0 - .25) { const cxp = 520, cyp = 560 + Math.tan(TH) * (cxp - 960); txt('fd', '25–26 FEB 2026', cxp - bo * Math.cos(TH), cyp + 42 - bo * Math.sin(TH), { size: 120, fill: PAPER, ang: TH, ls: 6 }); }
+    if (t >= t0 + 1.5) block('fk', ['MODI ADDRESSES', 'THE KNESSET'], 110, 250, { size: 96, fill: INK, t, t0: t0 + 1.5, ls: 3 });
+    if (t >= t0 + 3.5) block('fh', ['HOST: PM NETANYAHU'], 1180, 860, { size: 60, fill: PAPER, bg: INK, pad: 14, t, t0: t0 + 3.5, from: 'right' });
+    if (t >= t0 + 2.5) block('fs', ['→ "SPECIAL STRATEGIC PARTNERSHIP"'], 1000, 200 + 120, { size: 44, fill: INK, t, t0: t0 + 2.5, from: 'right', wt: 600 });
+    tag('SOURCE · PMINDIA JOINT STATEMENT 26 FEB 2026 / AL JAZEERA / DAWN, 25 FEB 2026', 60, 1000 - 70);
+    logoBug(); return;
+  }
+  ground(INK);
+  block('fo', ['FRIENDS WITH', 'THE OFFICE'], 140, 380, { size: 160, fill: PAPER, t, t0: t1, ls: 4 });
+  if (t >= t1 + 1.75) block('fo2', ['NOT THE PERSON IN IT'], 150, 760, { size: 84, fill: PAPER, bg: RED, pad: 18, t, t0: t1 + 1.75, ls: 3 });
+  logoBug();
+}
+function sTrade(t) {
+  const t0 = S('p36'), t1 = S('p37');
+  ground(PAPER);
+  const G = 860, PX = 44;              // px per $bn
+  cx.fillStyle = INK; cx.fillRect(140, G, 1640, 10);
+  txt('tt', 'INDIA–ISRAEL TRADE', 140, 200, { size: 96, fill: INK, ls: 3 });
+  txt(null, '$ BILLION · FINANCIAL YEAR', 146, 250, { font: 'Mono', size: 22, fill: INK });
+  const bar = (x, v, tt, col, lab, yr, id) => {
+    const p = eo(seg(t, tt, tt + .8)), h = v * PX * p;
+    cx.fillStyle = col; cx.fillRect(x, G - h, 340, h);
+    if (p > .5) { txt(null, yr, x + 170, G + 56, { size: 44, fill: INK, align: 'center' }); }
+    if (p >= 1) reg(id, lab + ' ' + yr, [txt(null, lab, x + 170, G - h - 24, { size: 110, fill: col, align: 'center' })]);
+  };
+  bar(420, 10.8, t0 + .5, RED, '10.8', '2022–23', 'b1');
+  if (t >= t1) {
+    bar(1120, 3.75, t1 + .1, INK, '3.75', '2024–25', 'b2');
+    const p = eo(seg(t, t1 + 1.0, t1 + 1.6)); cx.strokeStyle = RED; cx.lineWidth = 7;
+    cx.beginPath(); cx.moveTo(800, G - 10.8 * PX); cx.lineTo(lerp(800, 1100, p), lerp(G - 10.8 * PX, G - 3.75 * PX, p)); cx.stroke();
+  }
+  tag('SOURCE · MEA BRIEF FEB 2026 / OUTLOOK BUSINESS 27 FEB 2026 / DD NEWS', 60, 72);
+  logoBug();
+}
+function person(x, y, s, col) { cx.fillStyle = col; cx.beginPath(); cx.arc(x, y - 30 * s, 11 * s, 0, 7); cx.fill(); cx.fillRect(x - 12 * s, y - 16 * s, 24 * s, 34 * s); }
+function sPeople(t) {
+  const t0 = S('p38'), t1 = S('p39'), t2 = S('p40');
+  ground(INK);
+  // 42 figures = 42,000 (1 figure : 1,000), then 50 more in red
+  const tA = t0 + .25, nA = Math.min(42, Math.max(0, Math.floor((t - tA) / .0625) + 1));
+  const nB = t >= t1 + .5 ? Math.min(50, Math.floor((t - t1 - .5) / .0625) + 1) : 0;
+  for (let i = 0; i < 92; i++) {
+    const c = i % 23, r = Math.floor(i / 23), x = 880 + c * 42, y = 260 + r * 110;
+    if (i < 42 && i < nA) person(x, y, 1.2, PAPER);
+    else if (i >= 42 && i - 42 < nB) person(x, y, 1.2, RED);
+    else { cx.fillStyle = 'rgba(237,228,208,.08)'; cx.fillRect(x - 14, y - 44, 28, 64); }
+  }
+  txt(null, 'EACH FIGURE = 1,000 PEOPLE', 880, 740, { font: 'Mono', size: 20, fill: PAPER });
+  const cA = 42000 * eo(seg(t, tA, tA + 2.4));
+  const b = txt(null, fmt(cA) + '+', 90, 330, { size: 150, fill: PAPER });
+  if (cA >= 42000) reg('pA', '42,000+', [b]);
+  if (t >= tA + 2.4) block('pA2', ['INDIANS LIVE IN ISRAEL'], 96, 420, { size: 46, fill: PAPER, t, t0: tA + 2.4, ls: 2, wt: 600 });
+  if (t >= t1) {
+    const cB = 50000 * eo(seg(t, t1 + .5, t1 + 3.4));
+    const b2 = txt(null, '+' + fmt(cB), 90, 620, { size: 150, fill: RED });
+    if (cB >= 50000) reg('pB', '+50,000', [b2]);
+    if (t >= t1 + 3.4) block('pB2', ['UP TO 50,000 MORE WORKERS · 5 YEARS'], 96, 710, { size: 40, fill: PAPER, t, t0: t1 + 3.4, ls: 2, wt: 600 });
+  }
+  if (t >= t2) block('pS', ['AN INDIAN STORY TOO'], 96, 880, { size: 80, fill: INK, bg: PAPER, pad: 16, t, t0: t2 });
+  tag('SOURCE · MEA BRIEF FEB 2026 (42,000+) · PMINDIA LIST OF OUTCOMES, 26 FEB 2026 (50,000)', 60, 72);
+  logoBug();
+}
+function sBIA(t) {
+  const t0 = S('p41'), t1 = S('p42'), t2 = S('p43');
+  ground(PAPER2);
+  clipping('ba', t, t0 + .1, 120, 140, [
+    [{ s: 'INDIA–ISRAEL BILATERAL INVESTMENT AGREEMENT' }],
+    [{ s: 'SIGNED BY THE TWO FINANCE MINISTERS' }],
+    [{ s: 'NEW DELHI,' }, { s: 'SEPTEMBER 2025', m: t0 + 3.4 }]], { size: 52, w: 1240, head: 'INDIA–ISRAEL JOINT STATEMENT · 26 FEB 2026' });
+  if (t >= t1) block('bs', ["ISRAEL'S SIGNATORY: BEZALEL SMOTRICH"], 160, 640, { size: 52, fill: PAPER, bg: INK, pad: 14, t, t0: t1 + .1, ls: 1 });
+  if (t >= t1 + 1.75) block('bs2', ['NO LONGER IN THE CABINET'], 200, 770, { size: 60, fill: PAPER, bg: RED, pad: 14, t, t0: t1 + 1.75, ang: -.05 });
+  if (t >= t1 + 3.75) block('bs3', ['AGREEMENT: UNCHANGED'], 1120, 900, { size: 60, fill: INK, bg: PAPER, pad: 14, t, t0: t1 + 3.75, from: 'right' });
+  if (t >= t2) { ground(INK); block('ft', ['FREE-TRADE TALKS', 'TERMS OF REFERENCE: SIGNED'], 140, 380, { size: 100, fill: PAPER, t, t0: t2, ls: 3 });
+    block('ft2', ['NEGOTIATING PARTNER: NEW TEAM'], 150, 700, { size: 64, fill: PAPER, bg: RED, pad: 16, t, t0: t2 + 1.5 }); }
+  tag('SOURCE · PMINDIA JOINT STATEMENT 26 FEB 2026 · JERUSALEM POST 10 DEC 2026', 60, 1000 - 70);
+  logoBug();
+}
+function sPal(t) {
+  const t0 = S('p44'), t1 = S('p45');
+  ground(INK);
+  block('pl0', ['INDIA ON PALESTINE'], 120, 200, { size: 64, fill: PAPER, ls: 4, t, t0 });
+  if (t >= t0 + 1.0) quote('plq', t, t0 + 1.0, '"CLEAR AND LONG-STANDING"', 120, 400, { size: 110, w: 1600, who: 'PABITRA MARGHERITA, MINISTER OF STATE FOR EXTERNAL AFFAIRS · CAIRO · VIA ANI, 12 DEC 2026' });
+  if (t >= t0 + 5.5) block('pl2', ['A NEGOTIATED TWO-STATE SOLUTION'], 120, 740, { size: 72, fill: INK, bg: PAPER, pad: 16, t, t0: t0 + 5.5 });
+  if (t >= t1) block('pl3', ['DELHI: NO CHANGE'], 1150, 900, { size: 72, fill: PAPER, bg: RED, pad: 16, t, t0: t1, from: 'right' });
+  tag('SOURCE · DECCAN CHRONICLE (ANI) 12 DEC 2026 / THEPRINT (PTI) 23 MAR 2026', 60, 72);
+  logoBug();
+}
+function sNext(t) {
+  const t0 = S('p47'), t1 = S('p48');
+  ground(PAPER);
+  band(960, 560, 3400, 140, TH, INK);
+  const items = [['INQUIRY CHAIR', 'PICKED BY THE SUPREME COURT PRESIDENT', t0 + .25], ['DRAFT LAW', 'DUE WITHIN 90 DAYS', t0 + 3.0], ['ANY DAY', 'A VOTE THAT TESTS IT', t1 + .1]];
+  items.forEach(([a, b, tt], i) => {
+    if (t < tt) return; const x = 140 + i * 590, y = 560 + Math.tan(TH) * (x + 150 - 960) - 40;
+    cx.fillStyle = RED; cx.beginPath(); cx.arc(x + 150, y + 40, 34, 0, 7); cx.fill();
+    block('n' + i, [a], x, y - 170, { size: 68, fill: INK, t, t0: tt, ls: 3 });
+    block('nn' + i, [b], x, y + 200, { size: 30, fill: PAPER, bg: INK, pad: 8, t, t0: tt + .1, wt: 500, ls: 1 });
+  });
+  tag('SOURCE · TIMES OF ISRAEL 14 DEC 2026 · JTA/JERUSALEM POST 13 DEC 2026', 60, 72);
+  logoBug();
+}
+function sSilence(t) { ground(INK); cx.fillStyle = RED; cx.beginPath(); cx.arc(960, 540, 14, 0, 7); cx.fill(); }
+function sResult(t) {
+  const t0 = S('p49'), lt = t - t0, z = 1 + lt * .003;
+  cx.save(); cx.translate(W / 2, H / 2); cx.scale(z, z); cx.translate(-W / 2, -H / 2);
+  ground(PAPER);
+  const wo = slam(t, t0, .2);
+  cx.fillStyle = RED; poly([[-60, H + 140 + wo * 600], [1200 - wo * 1200, 700 + wo * 600], [1260 - wo * 1200, 860 + wo * 600], [-60, H + 400]]); cx.fill();
+  const a1 = slam(t, t0, .1) * 1000;
+  const b1 = txt(null, '58–50', 70 - a1, 330, { size: 300, fill: INK });
+  reg('r58', '58–50', [b1]);
+  txt('rcap', 'RECAP', 84, 400, { font: 'Mono', size: 26, fill: PAPER, bg: RED, pad: 8, ls: 4 });
+  const rows = [['p50', ['MINORITY GOVERNMENT', 'HELD UP FROM OUTSIDE', 'INQUIRY CAN QUESTION ITS OWN']], ['p51', ['GAZA · IRAN · WASHINGTON', 'INDIA: MOSTLY CARRY ON']]];
+  rows.forEach(([id, ls], i) => { if (t < S(id)) return; block('rr' + i, ls, 1020, 200 + i * 250, { size: 52, fill: i ? PAPER : INK, bg: i ? INK : PAPER2, pad: 16, t, t0: S(id), from: 'right', ls: 2, wt: 600 }); });
+  if (t >= S('p52')) { block('rb', ['OUT 2021 → BACK 2022'], 80, 620, { size: 84, fill: PAPER, bg: INK, pad: 18, t, t0: S('p52'), ls: 2 }); }
+  if (t >= S('p53') + 1.6) {
+    const o = slam(t, S('p53') + 1.6, .12);
+    cx.save(); cx.translate(700, 790); cx.rotate(-8 * Math.PI / 180); cx.scale(1 + o * 1.4, 1 + o * 1.4);
+    cx.strokeStyle = INK; cx.lineWidth = 12; cx.strokeRect(-360, -90, 720, 170); cx.fillStyle = INK; cx.fillRect(-340, -70, 680, 130); cx.restore();
+    txt('rf', 'REFUNDABLE', 700, 820, { size: 112, fill: PAPER, align: 'center', ang: -8 * Math.PI / 180, ls: 6 });
+  }
+  cx.restore();
+  logoBug();
+}
+function sOutro(t) {
+  const t0 = OUTRO;
+  ground(INK);
+  const bo = slam(t, t0, .2) * 2600;
+  band(960 - bo * Math.cos(TH), 760 - bo * Math.sin(TH), 3400, 180, TH, RED);
+  if (LOGO) { const s = back(seg(t, t0 + .25, t0 + .55), 1.4); cx.save(); cx.translate(470, 380); cx.scale(s, s); cx.drawImage(LOGO, -220, -220, 440, 440); cx.restore(); }
+  if (t >= t0 + .5) block('on', ['NEXT WEEK'], 800, 360, { size: 150, fill: PAPER, t, t0: t0 + .5, ls: 8 });
+  if (t >= t0 + .75) { const cxp = 820, cyp = 760 + Math.tan(TH) * (cxp - 960); txt('os', 'SEE YOU NEXT WEEK', cxp, cyp + 30, { size: 80, fill: PAPER, ang: TH, ls: 6 }); }
+  txt('ocr', 'MAPS: NATURAL EARTH (PUBLIC DOMAIN) · FONTS: OSWALD, SPACE MONO (OFL) · SATIRE BASED ON REPORTED FACTS · SOURCES IN THE DESCRIPTION', 960, 1040 - 20, { font: 'Mono', size: 17, fill: PAPER, align: 'center', pass: true });
+}
+
+// ============================================================ shot list
+const SC = [['p01', sUpdate], ['p02', sWindow], ['p05', sQuestion], ['p06', chapterCard(4, CHAPS[0][1])], ['p07', sGaza], ['p09', sFronts], ['p10', sWB],
+  ['p12', sIran], ['p15', sPhone], ['p19', chapterCard(5, CHAPS[1][1])], ['p20', sOpp], ['p22', sProtest], ['p24', sKnesset], ['p27', sTerm], ['p30', sWatch],
+  ['p32', chapterCard(6, CHAPS[2][1])], ['p33', sModi], ['p34', sFeb], ['p36', sTrade], ['p38', sPeople], ['p41', sBIA], ['p44', sPal],
+  ['p46', chapterCard(7, 'WHAT HAPPENS NEXT')], ['p47', sNext], ['SIL', sSilence], ['p49', sResult], ['OUT', sOutro]];
+const startOf = id => id === 'SIL' ? SIL : id === 'OUT' ? OUTRO : LN[id].chapter ? CH[id] : ST[id] - .25;
+const SHOTS = SC.map(([id, fn], i) => [i === 0 ? 0 : startOf(id), i + 1 < SC.length ? startOf(SC[i + 1][0]) : DUR + 1, fn, id]);
+const shotAt = t => SHOTS.find(s => t >= s[0] && t < s[1]) || SHOTS[SHOTS.length - 1];
+// red wipes into chapter cards, Iran, the trade chart and the outro; hard cuts (with a flash and a hit) elsewhere
+const WIPES = SHOTS.filter(s => ['p06', 'p19', 'p32', 'p46', 'p12', 'p36', 'p27', 'OUT'].includes(s[3])).map(s => s[0]);
+const CUTS = SHOTS.filter(s => !WIPES.includes(s[0]) && s[0] > 0).map(s => s[0]);
+function wipeAt(t) { for (const w0 of WIPES) if (t >= w0 - .25 && t < w0) return [w0, (t - (w0 - .25)) / .25]; return null; }
+const WIPE_A = 72 * Math.PI / 180;
+const wipeFront = p => lerp(-700, W + 700, eio(p));
+function wipeRegion(xc) { const dx = Math.cos(WIPE_A) / Math.sin(WIPE_A) * H / 2; return [[xc + dx, 0], [W + 2000, 0], [W + 2000, H], [xc - dx, H]]; }
+for (const c of CUTS) HITS.push([c, c === S('p49') ? 18 : 7]);
+for (const w of WIPES) HITS.push([w, 9]);
+
+// ============================================================ subtitles
+const SUBS = SCRIPT.lines.map((L, i) => {
+  const t0 = ST[L.id], d = VODUR[L.id];
+  const next = i + 1 < SCRIPT.lines.length ? ST[SCRIPT.lines[i + 1].id] - .05 : DUR - .05;
+  return { id: L.id, t0, t1: Math.min(t0 + Math.max(d + .6, 1.8), next), text: L.sub || L.text };
+});
+function subtitles(t) {
+  const s = SUBS.find(s => t >= s.t0 && t < s.t1); if (!s) return;
+  const a = clamp(Math.min((t - s.t0) / .08, (s.t1 - t) / .08));
+  const lines = wrap(s.text, 36, 1560, 500, .5);
+  cx.save(); cx.globalAlpha = a;
+  const w = Math.max(...lines.map(l => measure(l, 36, 500, .5))) + 60, h = lines.length > 1 ? 104 : 62;
+  const y0 = 1056 - h;
+  cx.fillStyle = 'rgba(20,18,16,.9)'; cx.fillRect(56, y0, w, h);
+  cx.fillStyle = RED; cx.fillRect(56, y0, 10, h);
+  lines.slice(0, 2).forEach((l, i) => txt(null, l, 88, y0 + 44 + i * 44, { size: 36, wt: 500, fill: PAPER, ls: .5 }));
+  cx.restore();
+}
+
+function render(t) {
+  TX = [];
+  const [sx, sy] = shake(t);
+  cx.setTransform(1, 0, 0, 1, sx, sy);
+  const w = wipeAt(t);
+  if (w) {
+    const [w0, p] = w, xc = wipeFront(p);
+    const prev = shotAt(w0 - 1e-3), next = shotAt(w0 + 1e-3);
+    prev[2](t);
+    const keep = TX; TX = [];
+    cx.save(); poly(wipeRegion(xc).map(([x, y]) => [W - x, y])); cx.clip(); next[2](Math.max(t, w0)); cx.restore();
+    TX = keep;
+    band(W - xc, H / 2, 260, 3000, WIPE_A - Math.PI / 2, RED);
+  } else shotAt(t)[2](t);
+  for (const c of CUTS) flash(t, c, 0, 0, W, H, .45);
+  cx.setTransform(1, 0, 0, 1, 0, 0);
+  subtitles(t);
+  cx.globalCompositeOperation = 'multiply'; cx.globalAlpha = .45; cx.drawImage(fibre, 0, 0); cx.globalAlpha = 1;
+  cx.globalCompositeOperation = 'source-over';
+}
+
+// ============================================================ events for the mixer
+const EV = [];
+const ev = (t, type, o = {}) => EV.push({ t: +t.toFixed(4), type, ...o });
+for (const w0 of WIPES) ev(w0 - .25, 'wipe');
+for (const c of CUTS) ev(c, c === S('p49') ? 'final' : 'cut');
+for (const id of ['p06', 'p19', 'p32', 'p46']) { ev(CH[id], 'chapter'); ev(CH[id] + .125, 'stamp', { g: 1 }); ev(CH[id] + .25, 'type', { g: .7 }); for (let i = 1; i <= 6; i++) ev(CH[id] + .375 + i * .0625, 'cell', { k: i }); }
+ev(S('p01') + .25, 'paper'); ev(S('p01') + 1.25, 'slam', { g: .8 }); ev(S('p01') + 5.2, 'marker', { d: .45 });
+ev(S('p02'), 'girder'); for (let y = 0; y <= 12; y++) ev(S('p02') + .25 + y * .0625, 'tick', { k: y }); ev(S('p02') + .5, 'type', { g: .6 }); ev(S('p03') + 1.6, 'slam', { g: .6 }); ev(S('p03') + 4.5, 'slam', { g: .6 });
+ev(S('p04'), 'stamp', { g: .9 }); ev(S('p04') + 1.25, 'stamp', { g: 1 });
+ev(S('p05') + .5, 'slam', { g: .9 }); ev(S('p05') + 1.0, 'marker', { d: .45 });
+ev(S('p07'), 'paper'); ev(S('p07') + .5, 'type', { g: .6 }); ev(S('p07') + 1.25, 'marker', { d: .5 }); ev(S('p07') + 3.5, 'iris');
+for (let i = 0; i < 20; i++) ev(S('p07') + 4.0 + i * .125, 'cell', { k: i });
+ev(S('p08') + .25, 'stamp', { g: 1 });
+ev(S('p09') + .25, 'slam', { g: .7 }); ev(S('p09') + 3.5, 'slam', { g: .8 });
+ev(S('p10') + .1, 'paper'); ev(S('p10') + 1.4, 'marker', { d: .45 }); ev(S('p11') + .1, 'paper'); ev(S('p11') + 1.3, 'marker', { d: .45 });
+{ const tAcc = E('p11') - 1.75; for (const c of [.25, .5, .625, .75, .875, .9375, 1.0, 1.0625, 1.125, 1.1875, 1.25]) ev(tAcc + c, 'flip'); ev(E('p11') - .4, 'verdict'); }
+ev(S('p12') + .5, 'type', { g: .6 }); ev(S('p12') + 1.25, 'marker', { d: .6 }); ev(S('p12') + 2.0, 'slam', { g: .6 });
+ev(S('p13') + .1, 'stand', { k: 0 }); ev(S('p13') + 1.5, 'stand', { k: 1 }); ev(S('p14') + .4, 'verdict');
+ev(S('p15') + .25, 'slam', { g: .9 }); ev(S('p16'), 'type', { g: .6 }); ev(S('p16') + 1.5, 'whoosh'); ev(S('p16') + 3.0, 'land'); ev(S('p16') + 3.25, 'stamp', { g: .7 });
+ev(S('p17') + .25, 'whoosh'); ev(S('p18'), 'type', { g: .6 });
+ev(S('p20') + .25, 'stamp', { g: 1 }); ev(S('p20') + 1.0, 'slam', { g: .7 }); ev(S('p21') + .25, 'slam', { g: .8 }); ev(S('p21') + 3.0, 'slam', { g: .8 });
+for (const c of [0, .5, 1.0, 1.5, 3.75]) ev(S('p22') + c, 'rivet', { g: .9 }); ev(S('p23') + .1, 'slam', { g: 1 });
+for (let i = 0; i < 15; i++) ev(S('p24') + .25 + i * .125, 'seat', { k: i }); for (let i = 0; i < 10; i++) ev(S('p24') + 2.6 + i * .125, 'seatr', { k: i });
+ev(S('p24') + 4.0, 'verdict'); ev(S('p25') + .25, 'slam', { g: .6 }); ev(S('p26') + .1, 'slam', { g: .9 });
+ev(S('p27') + .5, 'whoosh'); ev(S('p28') + .25, 'whoosh'); ev(S('p28') + 2.0, 'marker', { d: .4 }); ev(S('p29'), 'stamp', { g: .9 });
+ev(S('p30') + 1.6, 'stamp', { g: .8 }); ev(S('p30') + 2.6, 'stamp', { g: .8 }); ev(S('p30') + 3.5, 'stamp', { g: 1 }); ev(S('p31'), 'slam', { g: .7 });
+ev(S('p33') + .1, 'paper'); ev(S('p33') + 1.25, 'slam', { g: .7 }); ev(S('p33') + 4.6, 'marker', { d: .45 });
+ev(S('p34') + .25, 'girder'); ev(S('p34') + 1.5, 'type', { g: .7 }); ev(S('p34') + 2.5, 'type', { g: .5 }); ev(S('p34') + 3.5, 'slam', { g: .6 }); ev(S('p35'), 'slam', { g: .9 }); ev(S('p35') + 1.75, 'stamp', { g: .9 });
+ev(S('p36') + .5, 'stand', { k: 0 }); ev(S('p37') + .1, 'stand', { k: 1 }); ev(S('p37') + 1.0, 'marker', { d: .6 });
+for (let i = 0; i < 42; i += 3) ev(S('p38') + .25 + i * .0625, 'tick', { k: i % 12 }); for (let i = 0; i < 50; i += 3) ev(S('p39') + .5 + i * .0625, 'tick', { k: (i % 12) + 2 }); ev(S('p40'), 'stamp', { g: .9 });
+ev(S('p41') + .1, 'paper'); ev(S('p41') + 3.4, 'marker', { d: .45 }); ev(S('p42') + .1, 'type', { g: .6 }); ev(S('p42') + 1.75, 'stamp', { g: 1 }); ev(S('p42') + 3.75, 'stamp', { g: .8 }); ev(S('p43'), 'slam', { g: .8 });
+ev(S('p44'), 'type', { g: .6 }); ev(S('p44') + 1.0, 'slam', { g: .9 }); ev(S('p44') + 5.5, 'type', { g: .6 }); ev(S('p45'), 'stamp', { g: 1 });
+ev(S('p47') + .25, 'slam', { g: .7 }); ev(S('p47') + 3.0, 'slam', { g: .7 }); ev(S('p48') + .1, 'slam', { g: .8 });
+ev(SIL, 'silence');
+ev(S('p50'), 'slam', { g: .7 }); ev(S('p51'), 'slam', { g: .7 }); ev(S('p52'), 'slam', { g: .8 }); ev(S('p53') + 1.6, 'stamp', { g: 1.2 });
+ev(OUTRO, 'outro'); ev(OUTRO + .25, 'stamp', { g: .9 }); ev(OUTRO + .5, 'type', { g: .7 });
+for (const L of SCRIPT.lines) ev(ST[L.id], 'vo', { id: L.id });
+EV.sort((a, b) => a.t - b.t);
+
+window.DUR = DUR; window.EV = EV; window.SUBS = SUBS; window.ST = ST; window.CH = CH; window.SIL = SIL; window.OUTRO = OUTRO;
+window.render = render;
+window.TEXTS = t => { render(t); return TX; };
+window.READY = true;
+render(0);
+</script></body></html>

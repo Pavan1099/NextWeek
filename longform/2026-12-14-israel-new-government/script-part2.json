@@ -3,272 +3,295 @@
  "voice": "bm_george",
  "speed": 1.0,
  "channel": "Next Week",
- "gap": 0.42,
- "music": "desk",
+ "style": "lemo-opuscar kino-montage (Constructivist Montage)",
  "part": 2,
- "lead": 0.6,
- "outro": 1.2,
  "sources": [
-  "Euronews, 10 Dec 2026 / Truthout, 10 Dec 2026: Eisenkot pledged to implement Trump's 20-point Gaza plan and dismantle Hamas rule; said the war fronts are still open",
-  "Truthout, 10 Dec 2026 (VERIFY 2nd source): 'We will prevent the Iranian regime from having nuclear capabilities'",
-  "Israel Today, 10 Dec 2026 / Truthout, 10 Dec 2026: coalition agreement commits to strengthening Jewish communities in the West Bank; Eisenkot promised to remove unauthorised outposts",
-  "ABC News, 10 Dec 2026 / Truthout, 10 Dec 2026: Eisenkot spoke with Trump after taking office; Trump: 'I think he'll do a great job'; Israel Today: Rubio congratulated Lapid",
-  "Euronews, 10 Dec 2026 / Israel Today, 10 Dec 2026: Netanyahu leads the largest opposition faction; said he does not see this as the end of his career; Netanyahu pledged to back toppling the Iranian regime 'no matter where I am sitting'",
+  "Times of Israel, 14 Dec 2026 / TIME, 14 Dec 2026 / Haaretz, 14 Dec 2026 / UPI, 14 Dec 2026: cabinet unanimously approved the 7 Oct state commission of inquiry on Monday 14 Dec; members appointed by the Supreme Court president; review period 26 Aug 2014 to 26 Jan 2026; Eisenkot IDF chief of staff 2015-2019; Liberman defence minister 2016-2018; interim findings within a year",
+  "Shafaq News, 10 Dec 2026 / Yeni Safak, 11 Dec 2026 / Euronews, 10 Dec 2026: Eisenkot told the Knesset he would fully implement Trump's 20-point Gaza plan and dismantle Hamas rule; pledged to stop Iran acquiring nuclear capabilities; called Iran a 'serious threat'",
+  "Times of Israel (Eisenkot coalition deal vows to thwart nuclear Iran), Dec 2026: coalition deal commits to thwarting a nuclear Iran",
+  "Ynetnews (Eisenkot's government agenda revealed: support for West Bank settlements...), Dec 2026 / JFeed, Dec 2026 / Al-Monitor, Dec 2026: guidelines back West Bank settlements; IBTimes UK, Dec 2026 / Times of Israel (French), Dec 2026: coalition deal commits to curbing settler violence",
+  "Shafaq News, 10 Dec 2026 / ABC News, 10 Dec 2026: Trump: 'I think he'll do a great job. I spoke with him.'",
+  "Shafaq News, 10 Dec 2026: Netanyahu: completing the campaign against Iran 'until the regime falls' is a national goal; called the new government a 'government of deception and disaster'; said it could not survive 'a week' without the Arab-led parties",
+  "TIME, 14 Dec 2026 (citing Times of Israel): far-right protest in Tel Aviv on Sat 12 Dec blocked the Ayalon Highway for about five hours; 32 arrested; Netanyahu: 'We are just getting started'",
   "Euronews, 10 Dec 2026: Eisenkot: if the government stops fulfilling its missions he will 'return the decision to the voters'",
-  "Israel Today, 10 Dec 2026 (VERIFY 2nd source): government plans to limit prime ministers to two terms",
-  "Free Press Journal, 11 Dec 2026 / UNI, 11 Dec 2026: Modi's X post congratulating Eisenkot; 'Special Strategic Partnership'",
-  "Business Today, 26 Feb 2026 (VERIFY with MEA/PIB): Modi visited Israel 25-26 Feb 2026, addressed the Knesset, ties elevated to a Special Strategic Partnership, 17 agreements, up to 50,000 Indian workers over five years",
-  "Outlook Business, 27 Feb 2026 / MEA brief Feb 2026 / DD News, 23 Feb 2026: India-Israel trade peaked ~$10.8bn FY2023, ~$3.75bn FY2025",
-  "MEA brief Feb 2026 / ThePrint, 28 Nov 2024: over 42,000 Indian citizens in Israel (MEA); ~32,000 Indian workers as of Oct 2024",
-  "MEA brief Feb 2026 / Outlook Business, 27 Feb 2026: Bilateral Investment Agreement signed Sept 2025 during Finance Minister Smotrich's visit; Truthout / Jerusalem Post 10 Dec 2026: Smotrich no longer in cabinet; new finance minister Liran Avisar Ben-Horin",
-  "MEA brief Feb 2026 / Business Today: FTA terms of reference Nov 2025; talks resumed Feb 2026"
+  "Jerusalem Post, 25 Nov 2026 / Ynetnews, 25 Nov 2026: PM term-limit bill passed preliminary reading 65-48; after eight consecutive years as PM, an eight-year wait; Netanyahu has served more than 19 non-consecutive years; Likud says the bill targets him",
+  "PMIndia, 11 Dec 2026 / UNI, 11 Dec 2026 / DD India, 11 Dec 2026: Modi's X post congratulating Eisenkot: 'take our Special Strategic Partnership to new heights'",
+  "PMIndia India-Israel Joint Statement and List of Outcomes, 26 Feb 2026 / Al Jazeera, 25 Feb 2026 / Dawn, 25 Feb 2026: state visit 25-26 Feb 2026; Modi addressed the Knesset; partnership elevated to a Special Strategic Partnership; quota of up to 50,000 Indian workers over 5 years; Bilateral Investment Agreement signed by the two finance ministers in New Delhi, Sept 2025; FTA terms of reference signed",
+  "Outlook Business, 27 Feb 2026 / MEA brief Feb 2026 / DD News, 23 Feb 2026: India-Israel trade peaked ~$10.8bn in FY2023, ~$3.75bn in FY2025",
+  "MEA brief Feb 2026 / ThePrint, 28 Nov 2024: over 42,000 Indian citizens in Israel",
+  "Jerusalem Post, 10 Dec 2026 / Truthout, 10 Dec 2026: Smotrich no longer finance minister",
+  "Deccan Chronicle (ANI), 12 Dec 2026 / ThePrint (PTI), 23 Mar 2026: India's position on Palestine 'clear and long-standing' (MoS Pabitra Margherita, Cairo); negotiated two-state solution",
+  "JTA via Jerusalem Post, 13 Dec 2026 / Ynetnews, 9 Dec 2026: Basic Law on service due within 90 days (coalition deal)"
  ],
  "lines": [
   {
-   "text": "So, what actually changes? Start with Gaza.",
-   "hi": [
-    "Gaza"
-   ]
+   "id": "p01",
+   "text": "Before we go on, one update. On Monday, Eisenkot's cabinet approved the October the seventh inquiry. Unanimously.",
+   "sub": "First, an update: on Monday, 14 December, the cabinet approved the October 7 inquiry. Unanimously."
   },
   {
+   "id": "p02",
+   "text": "Its window runs from twenty fourteen to twenty twenty-six.",
+   "sub": "Its window runs from 2014 to 2026."
+  },
+  {
+   "id": "p03",
+   "text": "That covers four years of army chief Eisenkot, and two years of defence minister Liberman, who now sits in the same cabinet.",
+   "sub": "That covers 4 years of army chief Eisenkot, and 2 of defence minister Liberman, now in the same cabinet."
+  },
+  {
+   "id": "p04",
+   "text": "Both voted for it. Both are inside it.",
+   "gap": 0.7
+  },
+  {
+   "id": "p05",
+   "text": "Now, the question we left you with. What actually changes?"
+  },
+  {
+   "id": "p06",
    "text": "Chapter four. Gaza, Iran and Washington.",
+   "chapter": 4,
    "gap": 0.6
   },
   {
-   "text": "Eisenkot says he will implement President Trump's twenty-point plan for Gaza in full, and end Hamas's rule there.",
-   "hi": [
-    "twenty-point"
-   ]
+   "id": "p07",
+   "text": "In his first speech as prime minister, Eisenkot said he would fully implement President Trump's twenty-point plan for Gaza, and dismantle Hamas's rule there.",
+   "sub": "Eisenkot: he will fully implement Trump's 20-point plan for Gaza, and dismantle Hamas's rule."
   },
   {
-   "text": "That is, broadly, what the last government said it was doing too.",
+   "id": "p08",
+   "text": "That is, broadly, the plan the last government signed up to as well.",
+   "gap": 0.6
+  },
+  {
+   "id": "p09",
+   "text": "He also told the Knesset that the war's fronts are still open. A new prime minister does not close them by being new.",
+   "gap": 0.6
+  },
+  {
+   "id": "p10",
+   "text": "On the West Bank, his government's guidelines support Jewish settlements there."
+  },
+  {
+   "id": "p11",
+   "text": "His coalition deal also promises to crack down on violence by settlers. Both sentences sit in the same government.",
+   "gap": 2.4
+  },
+  {
+   "id": "p12",
+   "text": "On Iran, the promise is to stop the regime getting nuclear capabilities."
+  },
+  {
+   "id": "p13",
+   "text": "Netanyahu, from the opposition benches, says the campaign against Iran should go on until the regime falls.",
+   "sub": "Netanyahu, now in opposition: the campaign against Iran should go on \"until the regime falls\"."
+  },
+  {
+   "id": "p14",
+   "text": "On Iran, the two men mostly disagree about volume.",
    "gap": 0.7
   },
   {
-   "text": "He also told the Knesset the war's fronts are still open. A new prime minister does not close them by being new.",
-   "hi": [
-    "new"
-   ],
-   "gap": 0.6
+   "id": "p15",
+   "text": "And Washington? President Trump said he had spoken to Eisenkot, and added: I think he'll do a great job.",
+   "sub": "Trump: \"I think he'll do a great job. I spoke with him.\""
   },
   {
-   "text": "On the West Bank, his coalition deal promises to strengthen Jewish communities there,"
-  },
-  {
-   "text": "while he has promised to remove unauthorised outposts. Both sentences are in the same government.",
-   "hi": [
-    "same"
-   ],
+   "id": "p16",
+   "text": "He has said many warm things about Netanyahu too. Washington, it seems, backs whoever is holding the phone.",
    "gap": 0.7
   },
   {
-   "text": "On Iran, the line is: no nuclear capability for the regime. Netanyahu said much the same, louder, for thirty years.",
-   "hi": [
-    "thirty"
-   ],
+   "id": "p17",
+   "text": "So the honest answer is this. The tone may change faster than the policy.",
    "gap": 0.6
   },
   {
-   "text": "And Washington? Eisenkot spoke to President Trump on his first night."
-  },
-  {
-   "text": "Trump said he thinks Eisenkot will do a great job.",
-   "hi": [
-    "great"
-   ]
-  },
-  {
-   "text": "He had also endorsed Netanyahu before the election. Washington, it seems, backs whoever is holding the phone.",
-   "hi": [
-    "phone"
-   ],
-   "gap": 0.8
-  },
-  {
-   "text": "So the honest answer is: the tone may change faster than the policy.",
-   "hi": [
-    "tone"
-   ],
-   "gap": 0.6
-  },
-  {
+   "id": "p18",
    "text": "Which brings us to the man who is no longer holding the phone.",
    "gap": 0.6
   },
   {
+   "id": "p19",
    "text": "Chapter five. Netanyahu's next move.",
+   "chapter": 5,
    "gap": 0.6
   },
   {
-   "text": "Netanyahu now leads the largest party in opposition.",
-   "hi": [
-    "largest"
-   ]
+   "id": "p20",
+   "text": "Netanyahu now sits in opposition, at the head of the biggest bloc in the room."
   },
   {
-   "text": "He says this is not the end of his career, and on Iran he promised to back action no matter where he is sitting.",
-   "hi": [
-    "sitting"
-   ],
+   "id": "p21",
+   "text": "He has called the new team a government of deception and disaster, and said it could not survive a week without the Arab-led parties.",
+   "sub": "He calls it a \"government of deception and disaster\" that could not survive \"a week\" without the Arab-led parties."
+  },
+  {
+   "id": "p22",
+   "text": "On Saturday night, a far-right protest blocked a Tel Aviv highway for about five hours. Police arrested thirty-two people.",
+   "sub": "Saturday night: a far-right protest blocked a Tel Aviv highway for about 5 hours. 32 arrested."
+  },
+  {
+   "id": "p23",
+   "text": "Netanyahu's message to the crowds: we are just getting started.",
+   "sub": "Netanyahu to the crowds: \"We are just getting started.\"",
    "gap": 0.6
   },
   {
-   "text": "His best weapon is arithmetic. The government has fifty-eight votes in a House of a hundred and twenty.",
-   "hi": [
-    "fifty-eight"
-   ]
+   "id": "p24",
+   "text": "His best weapon is arithmetic. The government won its vote with fifty-eight, in a house of a hundred and twenty.",
+   "sub": "His best weapon is arithmetic: 58 votes, in a house of 120."
   },
   {
-   "text": "If Ra'am walks, or a few coalition members rebel, it falls.",
-   "hi": [
-    "falls"
-   ]
+   "id": "p25",
+   "text": "Every vote from here is a negotiation, with the coalition, and with the Arab-led parties outside it."
   },
   {
-   "text": "Eisenkot has already said that if his government stops working, he will hand the decision back to voters.",
-   "hi": [
-    "voters"
-   ],
+   "id": "p26",
+   "text": "Eisenkot says that if his government stops doing its job, he will return the decision to the voters.",
+   "sub": "Eisenkot: if the government stops doing its job, he will \"return the decision to the voters\".",
    "gap": 0.6
   },
   {
-   "text": "Meanwhile, his coalition wants to limit prime ministers to two terms.",
-   "hi": [
-    "two"
-   ]
+   "id": "p27",
+   "text": "Meanwhile, a bill from his camp would cap a prime minister at eight years in a row.",
+   "sub": "Meanwhile, a bill from his camp would cap a prime minister at 8 years in a row."
   },
   {
-   "text": "The man it replaced has served six.",
-   "gap": 0.9
+   "id": "p28",
+   "text": "The man it replaced has served more than nineteen years in total.",
+   "sub": "The man it replaced has served more than 19 years in total.",
+   "gap": 0.5
   },
   {
-   "text": "So we'll be watching three things: the draft law, the inquiry, and whether Ra'am stays.",
-   "hi": [
-    "Ra'am"
-   ],
+   "id": "p29",
+   "text": "Likud says the bill is aimed at one man. Nobody is seriously arguing about which one.",
+   "gap": 0.7
+  },
+  {
+   "id": "p30",
+   "text": "So, three things to watch. The draft law, the inquiry, and whether the Arab-led parties keep their support.",
    "gap": 0.6
   },
   {
-   "text": "And now, the bit that lands in India.",
-   "hi": [
-    "India"
-   ],
+   "id": "p31",
+   "text": "And now, the part that lands in India.",
    "gap": 0.6
   },
   {
+   "id": "p32",
    "text": "Chapter six. Why India should care.",
+   "chapter": 6,
    "gap": 0.6
   },
   {
-   "text": "Prime Minister Modi congratulated Eisenkot on X the morning after, promising to take the Special Strategic Partnership to new heights.",
-   "hi": [
-    "heights"
-   ]
+   "id": "p33",
+   "text": "Prime Minister Modi congratulated Eisenkot the same night, promising to take the Special Strategic Partnership to new heights.",
+   "sub": "Modi, the same night: \"take our Special Strategic Partnership to new heights\"."
   },
   {
-   "text": "That partnership was upgraded in February, when Modi addressed the Knesset, standing alongside Netanyahu.",
-   "hi": [
-    "February"
-   ]
+   "id": "p34",
+   "text": "That partnership was agreed in February, when Modi visited Israel and addressed the Knesset, with Netanyahu as his host.",
+   "sub": "That partnership was agreed in February, when Modi visited Israel and addressed the Knesset, with Netanyahu as host."
   },
   {
+   "id": "p35",
    "text": "Diplomacy is the art of being friends with the office, not the person in it.",
-   "hi": [
-    "office"
-   ],
-   "gap": 0.8
+   "gap": 0.7
   },
   {
+   "id": "p36",
    "text": "The relationship is real. Trade peaked at about ten point eight billion dollars in twenty twenty-two to twenty-three,",
-   "hi": [
-    "ten"
-   ]
+   "sub": "Trade peaked at about $10.8 billion in 2022-23,"
   },
   {
-   "text": "and fell to under four billion two years later, mostly as diamonds and petroleum products slowed.",
-   "hi": [
-    "four"
-   ]
+   "id": "p37",
+   "text": "and fell to under four billion two years later.",
+   "sub": "and fell to under $4 billion two years later."
   },
   {
+   "id": "p38",
    "text": "More than forty-two thousand Indians live in Israel, many of them caregivers and construction workers.",
-   "hi": [
-    "forty-two"
-   ]
+   "sub": "More than 42,000 Indians live in Israel, many of them caregivers and construction workers."
   },
   {
-   "text": "Israel has agreed to take up to fifty thousand more Indian workers over five years.",
-   "hi": [
-    "fifty"
-   ]
+   "id": "p39",
+   "text": "And Israel has agreed to take up to fifty thousand more Indian workers over five years.",
+   "sub": "Israel has agreed to take up to 50,000 more Indian workers over 5 years."
   },
   {
-   "text": "So when the war fronts stay open, it is also an Indian story.",
+   "id": "p40",
+   "text": "So when the war's fronts stay open, it is also an Indian story.",
    "gap": 0.6
   },
   {
-   "text": "And one footnote. India signed its investment agreement with Israel in September twenty twenty-five,"
+   "id": "p41",
+   "text": "One footnote. India's investment agreement with Israel was signed in September twenty twenty-five, by the two finance ministers.",
+   "sub": "India's investment agreement with Israel was signed in September 2025, by the two finance ministers."
   },
   {
-   "text": "during a visit by the then finance minister, Bezalel Smotrich."
+   "id": "p42",
+   "text": "Israel's was Bezalel Smotrich. He is no longer in the cabinet. The agreement, fortunately, does not care.",
+   "gap": 0.7
   },
   {
-   "text": "He is no longer in the cabinet. The agreement, fortunately, does not care.",
-   "hi": [
-    "care"
-   ],
-   "gap": 0.8
+   "id": "p43",
+   "text": "Free-trade talks are under way too, and India will now be continuing them with a new team."
   },
   {
-   "text": "Free-trade talks restarted this year, and India will now be continuing them with a new team.",
-   "hi": [
-    "new"
-   ],
+   "id": "p44",
+   "text": "And on Palestine, India's line has not moved either. This week, a minister of state called it clear and long-standing: a negotiated two-state solution.",
+   "sub": "On Palestine, India's line: \"clear and long-standing\", a negotiated two-state solution.",
    "gap": 0.6
   },
   {
+   "id": "p45",
+   "text": "In Delhi, at least, nothing changed this week.",
+   "gap": 0.7
+  },
+  {
+   "id": "p46",
    "text": "So, what happens next?",
-   "hi": [
-    "next"
-   ]
+   "chapter": 7
   },
   {
-   "text": "Within days, the cabinet's inquiry. Within ninety days, a draft law that could split the coalition.",
-   "hi": [
-    "ninety"
-   ]
+   "id": "p47",
+   "text": "A chair for the inquiry, picked by the Supreme Court president. A draft law, due within ninety days, that could split the coalition.",
+   "sub": "Next: an inquiry chair, picked by the Supreme Court president. A draft law, due within 90 days."
   },
   {
-   "text": "And at any moment, a vote that could end it. Fifty-eight does not leave much room.",
-   "hi": [
-    "room"
-   ],
+   "id": "p48",
+   "text": "And at any moment, a vote that tests it. Fifty-eight does not leave much room.",
+   "sub": "And at any moment, a vote that tests it. 58 does not leave much room.",
    "gap": 0.6
   },
   {
-   "text": "To recap. Netanyahu lost a confidence vote, fifty-eight to fifty."
+   "id": "p49",
+   "text": "To recap. Netanyahu lost a confidence vote, fifty-eight to fifty.",
+   "sub": "Recap: Netanyahu lost a confidence vote, 58 to 50."
   },
   {
-   "text": "Eisenkot leads a minority government held up from outside, with an exemption at its heart and an inquiry that may question him."
+   "id": "p50",
+   "text": "Eisenkot leads a minority government, held up from outside, with an inquiry that can question him and his defence minister."
   },
   {
-   "text": "The wars, Washington and India's interests mostly carry on.",
+   "id": "p51",
+   "text": "Gaza, Iran, Washington and India's interests mostly carry on.",
    "gap": 0.6
   },
   {
+   "id": "p52",
    "text": "Netanyahu has been ousted before, and came back eighteen months later.",
-   "hi": [
-    "before"
-   ]
+   "sub": "Netanyahu has been ousted before, and came back 18 months later."
   },
   {
+   "id": "p53",
    "text": "So if you're planning his farewell, maybe book a refundable ticket.",
-   "hi": [
-    "refundable"
-   ],
    "gap": 0.9
   },
   {
+   "id": "p54",
    "text": "We'll see you next week."
   }
  ]
