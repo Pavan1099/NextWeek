@@ -1,0 +1,35 @@
+{
+ "title": "Ep 8 | बोगता झरना | ₹350 | ₹500 Mein Bharat",
+ "voice": "sarvam bulbul:v4-flash",
+ "lead": 0.2,
+ "outro": 1.0,
+ "gap": 0.14,
+ "music": "bed",
+ "sources": [
+  "Telangana Tourism (telanganatourism.gov.in/blog/bogatha-waterfall.html): 'considered to be the 2nd largest waterfall of Telangana region', 'also described as the Niagara of Telangana'",
+  "Wikipedia, Bogatha Waterfall: colloquially known as 'the Telangana Niagara'; second largest waterfall in the Telangana region",
+  "Siasat.com, 'Visit Telangana's Niagara Falls, just 5 hours from Hyderabad': 'the second-biggest waterfall in the state'"
+ ],
+ "voices": {
+  "laddu": "shubh_hi_stories_mixed",
+  "kaalu": "ratan_hi_latenight",
+  "chintu": "rehan_hi_social",
+  "rani": "roopa_hi_narration",
+  "amma": "roopa_hi_companion"
+ },
+ "lines": [
+  {"who": "rani", "text": "नक्को! मैं गीली नहीं होऊँगी! तीस रुपये का पेट्रोल पिया है मैंने!"},
+  {"who": "kaalu", "text": "मैडम को पानी से डर लगता है... पेट्रोल से नहीं।"},
+  {"who": "chintu", "text": "हे गाइज़! तेलंगाना का नायग्रा, लाइव! और ये देखो... फ़ेक गाइड भाई!"},
+  {"who": "laddu", "text": "चिंटू, नक्को! वो पत्थर फिसलन वाला है!"},
+  {"who": "chintu", "text": "रिलैक्स ब्रो, आई एम अ प्रो... आआआ!"},
+  {"who": "laddu", "text": "पकड़ लिया! तू भी, और तेरा कैमरा भी!"},
+  {"who": "kaalu", "text": "हीरो बन गया... पर गीला हीरो।"},
+  {"who": "laddu", "text": "अब्बा कहते थे, बोगता तेलंगाना का दूसरा सबसे बड़ा झरना है... इसीलिए इसको तेलंगाना का नायग्रा बोलते।"},
+  {"who": "chintu", "text": "हम्म... ओके। बाय।"},
+  {"who": "laddu", "text": "क्या रे मामू... थैंक यू भी नहीं बोला!"},
+  {"who": "amma", "text": "बेटा, खाना खाया?", "phone": true},
+  {"who": "laddu", "text": "हौ अम्मा! आज तो पूरा झरना पी लिया!"},
+  {"who": "kaalu", "text": "उधर देखो... चिंटू चुपके से कोई नया वीडियो डाल रहा है।", "gap": 0.2}
+ ]
+}
