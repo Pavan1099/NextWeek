@@ -24,3 +24,12 @@ Ep 6 additions: `src/core/ramappa_world.js` (Ramappa temple grounds at x≈100, 
 Ep 7 additions: `src/core/laknavaram_world.js` (Laknavaram Lake at dusk: colourful hanging bridge along -z from the shore at z -2 to an island at z -24, `deckY(z)` gives the deck height; islands, low sun on the -x side, fireflies via `tick(t)`). Cameras for bridge shots stay ON the deck (|x| < 0.6) or high above the rails, else the rails/cables cross faces. Emotional episodes use `"music": "bed"`. Phone overlays (Chintu live / Amma call) and the Abba-diary page overlay are in ep07-shots.js.
 
 Ep 8 additions: `src/core/bogatha_world.js` (Bogatha Waterfall: two-tier falls with scrolling water textures on a red rock cliff at z ≈ -13..-16, pool, wet dark stepping rocks with the slip rock at `SLIP`, spray/drip particles via `tick(t)`). Chintu appears in-world as `new Toon(LOOK.chintu)`; for falls/tumbles rotate `chintu.mesh.rotation.z` instead of large `lean` values (big leans draw off the canvas). Portrait frames are narrow: keep two-shots within ~±10° of the camera axis.
+
+Ep 9 (from here: Lemo-Opuscar Tilt-Shift Miniature, no faceless-shorts engine): `episodes/ep09-lemo/` is a standalone Lemo page
+(`index.html` + `film.js` + `world.js`, three.js from `$LIB/node_modules`, render(t)/DUR/READY contract). Copy `src/look.js`,
+`src/core/toon.js`, `critters.js`, `critters2.js` (v2 cast, unchanged; swap `from 'three'` for `/node_modules/three/build/three.module.js`)
+into the project's `src/`, fonts = @fontsource noto-sans-devanagari 700/900 in `fonts/`. Bhadrachalam miniature in `world.js`
+(Godavari ghat, generic temple, meal pandal, time-lapse road). Tilt-shift = 2D canvas band blur + grade in `film.js`.
+Render: `node core/render/video.mjs <project> --fps 30 --workers 2 --size 1080x1920` (~9 min on 2 cores at full res);
+mix with `mix.py`; mux with ffmpeg two-pass loudnorm (library mux.sh needs ffmpeg 7; cloud has 6.1).
+`tools/reassemble_voice.py` re-lays the Sarvam lines with tighter gaps without re-calling the API.
