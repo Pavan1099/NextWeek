@@ -33,3 +33,5 @@ into the project's `src/`, fonts = @fontsource noto-sans-devanagari 700/900 in `
 Render: `node core/render/video.mjs <project> --fps 30 --workers 2 --size 1080x1920` (~9 min on 2 cores at full res);
 mix with `mix.py`; mux with ffmpeg two-pass loudnorm (library mux.sh needs ffmpeg 7; cloud has 6.1).
 `tools/reassemble_voice.py` re-lays the Sarvam lines with tighter gaps without re-calling the API.
+
+Ep 10 additions: `episodes/ep10-lemo/` (same Lemo page layout as ep09-lemo). `world.js` = Godavari road bridge at sunrise (deck top y 0, footpath z 0.6..8.4 for the cast, road lanes z 10.1/12.9, river at y -9, piers, sky dome + sun disc, bus + packet, petrol can). New overlays in `film.js`: Abba's-list diary page with an animated tick, voice-note card (Laxmi), route-vote card. Guest voice Laxmi = kavya_hi_conversational (voice note, phone filter).

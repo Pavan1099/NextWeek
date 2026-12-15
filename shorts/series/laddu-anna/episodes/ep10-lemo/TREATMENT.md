@@ -1,0 +1,5 @@
+# Ep 10 · Godavari bridge (last day in Telangana) — treatment (Tilt-Shift Miniature, 9:16, 30 fps)
+Candidates: (1) one sunrise on the bridge from a locked high vantage, sun climbing; (2) the relay: band hands attention Laddu -> Rani -> diary -> Laxmi's voice note -> Kaalu's catch -> Chintu -> vote; (3) a lateral track along the bridge like a process line. Chosen: 2 with a high-wide river rise for the place detail (hook needs Laddu's face on frame 0).
+Logline: on his last Telangana morning Laddu Anna pays ₹10 petrol, ticks Telangana off Abba's list, Kaalu catches Laxmi's bangle parcel thrown from a bus, Chintu mocks the jungle road ahead, Rani wants the sea, Kaalu wants the jungle, and viewers vote.
+Native moves: x24 stepped time-lapse traffic/boats/walkers with a smooth camera; speed drop to x1 on the packet catch, the Rani–Kaalu fight and Amma's call; band follows the speaker; high wide + top-down over the bridge for the Godavari fact.
+Captions: green road-sign panel in the lower blur band; counter: yellow sign badge top right. Place detail: Godavari is India's second-longest river after the Ganga (Wikipedia; Maps of India).
