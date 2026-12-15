@@ -1,2 +1,6 @@
-v2
-# Character redesign v2 (from Ep 4): Laddu Anna (look.js laddu: big, whiteshirt, chains, oiled hair + sunglasses; toon.js), Rani bullet motorcycle + Kaalu pit bull (critters2.js). Reuse these files unchanged.
+v3
+# Animation style v3 (Pavan, 2026-12-15): "chunky 3D toon" — real 3D models in three.js (src3/cast3d.js): soft clay/vinyl-toy
+# shading, big googly eyes, big heads, mitten hands, stubby legs, eye-level cameras in bright 3D sets, bold yellow captions
+# with a thick dark outline. Same characters and Look as v2 (Laddu all in white with gold chains, Rani the black bullet,
+# Kaalu the black pit bull with bat ears). Reuse src3/cast3d.js unchanged; review/v3-turnaround.jpg is the model sheet.
+# v2 (2D cut-outs: src/look.js, toon.js, critters2.js) is retired.

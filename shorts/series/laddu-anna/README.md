@@ -35,3 +35,20 @@ mix with `mix.py`; mux with ffmpeg two-pass loudnorm (library mux.sh needs ffmpe
 `tools/reassemble_voice.py` re-lays the Sarvam lines with tighter gaps without re-calling the API.
 
 Ep 10 additions: `episodes/ep10-lemo/` (same Lemo page layout as ep09-lemo). `world.js` = Godavari road bridge at sunrise (deck top y 0, footpath z 0.6..8.4 for the cast, road lanes z 10.1/12.9, river at y -9, piers, sky dome + sun disc, bus + packet, petrol can). New overlays in `film.js`: Abba's-list diary page with an animated tick, voice-note card (Laxmi), route-vote card. Guest voice Laxmi = kavya_hi_conversational (voice note, phone filter).
+
+## v3: chunky 3D toon style (from Ep 11, Pavan 2026-12-15) — CURRENT
+Pavan switched the series to a chunky, soft-shaded 3D cartoon look (eye-level cameras in bright, clean 3D sets like a
+real room or street; rounded vinyl-toy characters with big googly eyes; bold yellow Devanagari captions with a thick dark
+outline, no panel). This replaces the Tilt-Shift Miniature look and the v2 2D cut-outs.
+- Cast: `src3/cast3d.js` (three.js, served as `/node_modules/three/...` from the Lemo library): `makeLaddu()`, `makeKaalu()`,
+  `makeRani()`, `makeChintu()`, `makeAmma()`, `makeHuman(look)` for guests (copy LOOK3.laddu's fields; vary skin, hair,
+  shirt colour, shirtStyle 'tee'|'kurta'|'saree'|'whiteshirt', capHat, bun, bindi, glasses, moustache, scarf, lanyard).
+  Each returns `{ group, pose(st), h, head }` (Rani also `lamp`). `pose` is stateless: call it every frame with
+  t, talk (0..1 from the voice), blink, look [yaw, pitch], mood, armL/armR [raise, bend, fwd], walk phase, bob, squash,
+  lean, sit, holdR ('phone'|'cup'|'selfie'); Kaalu: tail, ear, sit, walk, jump; Rani: spin (wheel angle), bounce, ribbon, lean.
+- Model sheet: `review/v3-turnaround.jpg`; scene test: `review/v3-scene-test.jpg`; test page `src3/look-test.html` + `look-test.js`
+  (lighting recipe: ACES tone mapping, warm hemisphere 1.6, soft key 2.4 with a 2048 PCF-soft shadow map, cool fill 0.8).
+- Shots: eye level or slightly above, medium and close-ups (faces fill 1/3+ of the frame), 32° FOV; aim with
+  `obj.head.getWorldPosition()`. Sets: build each place as a clean, colourful 3D room/street with readable Hindi signs.
+- Captions: yellow (#FFD21F) Devanagari 80-92 px weight 900, 20+ px dark outline (#1A1208), current word white, lower third
+  above the bottom UI zone; scale down to fit 960 px. Counter badge stays (yellow, top right).
