@@ -32,3 +32,14 @@ Every factual claim in the script (Part 1 verified 15 Dec 2026; Part 2 lines to 
 
 Notes / conflicts: sources disagree whether the agreement was "signed" (Jagran, IANS say signed; PIB says "substantial conclusion" and entry into force needs signing of the final text). We follow PIB and say the joint statement was signed. The 17% figure is from the commerce ministry via news reports; the PIB release itself states no rate.
 Removed for lack of verification: "10 lakh jobs" (CTI, only a headline teaser read); Goyal's "legal scrubbing" verbatim quote (single secondary source) — paraphrased instead.
+
+## Part 2 additions (verified 15 Dec 2026, afternoon)
+| # | Claim (as used) | Supporting wording | Source | Date |
+|---|---|---|---|---|
+| P2-g | The signed joint statement doesn't mention a tariff rate | The Monday joint statement "does not mention any tariffs"; 17% tied to the USTR proposal (25%, or 17% with a deal) | https://www.etvbharat.com/en/bharat/live-blog--india-us-trade-deal-live-updates-narendra-modi-donald-trump-tariffs-new-delhi-washington-interim-bilateral-agreement-piyush-goyal-enn26121501603 ; The Eastern Strategist ("the Commerce Ministry release states no tariff rate") | 15 Dec 2026 |
+| P2-h | Goyal: India isn't committed to buying the $500 bn | "I have categorically explained that there is no commitment; it is an intention." | https://www.businesstoday.in/india/story/extremely-absurd-assumptions-piyush-goyal-on-rahul-gandhis-criticism-of-india-us-trade-deal-573330-2026-12-15 ; https://www.newsbytesapp.com/news/politics/india-us-trade-deal-clarification/story | 15 Dec 2026 |
+| P2-i | USTR: India "committed to purchase" | Greer: India committed to purchase $500 billion of US energy products, aircraft…, over 5 years | NewsGram ; Eastern Strategist ("USTR says India 'committed'") | 15 Dec 2026 |
+| P2-j | Kharge: "India cannot afford permanent concessions in exchange for temporary tariff relief." | verbatim; also demanded a detailed PM statement in Parliament in the Winter Session | https://www.siasat.com/us-trade-deal-appears-to-mortgage-indians-interests-kharge-3601608/ (PTI) ; https://english.publictv.in/what-has-india-conceded-kharge-demands-full-account-of-india-us-trade-agreement-from-govt/ | 15 Dec 2026 |
+| P2-k | 1.4 billion people | Kharge: "140 crore Indians" | Siasat (PTI) ; Public TV | 15 Dec 2026 |
+| P2-l | Purchase categories: energy, aircraft & engines, GPUs/data-centre goods, coking coal | PIB release (quoted via ANI by Public TV) | PIB ; Public TV | 15 Dec 2026 |
+Not reported as of this run: any farmer protest having taken place (only statements); any government statement in Parliament.

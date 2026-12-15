@@ -1,0 +1,981 @@
+{
+ "dur": 305.815,
+ "title": null,
+ "sections": [
+  {
+   "id": "S5",
+   "style": "dataviz",
+   "t0": 0.0,
+   "t1": 99.351
+  },
+  {
+   "id": "S6",
+   "style": "visual-investigation",
+   "t0": 99.351,
+   "t1": 227.705
+  },
+  {
+   "id": "S7",
+   "style": "caption-news",
+   "t0": 227.705,
+   "t1": 305.815
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "wav": "p2_01",
+   "off": 0.0,
+   "dur": 5.65,
+   "t0": 0.6,
+   "t1": 6.25,
+   "sec": "S5",
+   "kind": "bridge",
+   "sub": "$500 billion. Over five years. That's $100 billion a year.",
+   "chunks": [
+    {
+     "t0": 0.6,
+     "t1": 3.574,
+     "text": "$500 billion. Over five years."
+    },
+    {
+     "t0": 3.574,
+     "t1": 6.25,
+     "text": "That's $100 billion a year."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_02",
+   "wav": "p2_02",
+   "off": 0.0,
+   "dur": 3.627,
+   "t0": 6.75,
+   "t1": 10.377,
+   "sec": "S5",
+   "kind": "bridge",
+   "sub": "$500 billion is a promise nobody can check.",
+   "chunks": [
+    {
+     "t0": 6.75,
+     "t1": 10.377,
+     "text": "$500 billion is a promise nobody can check."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    4,
+    "Five hundred billion is a promise nobody can check."
+   ]
+  },
+  {
+   "id": "p2_03",
+   "wav": "p2_03",
+   "off": 0.0,
+   "dur": 2.707,
+   "t0": 10.777,
+   "t1": 13.484,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "To see why, you need one comparison.",
+   "chunks": [
+    {
+     "t0": 10.777,
+     "t1": 13.484,
+     "text": "To see why, you need one comparison."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_04",
+   "wav": "p2_04",
+   "off": 0.0,
+   "dur": 11.38,
+   "t0": 13.784,
+   "t1": 25.164,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "In 2024-25, India bought $45 billion of goods from America. That's everything. Every barrel, every engine part, every bag of almonds.",
+   "chunks": [
+    {
+     "t0": 13.784,
+     "t1": 18.871,
+     "text": "In 2024-25, India bought $45 billion of goods from America."
+    },
+    {
+     "t0": 18.871,
+     "t1": 25.164,
+     "text": "That's everything. Every barrel, every engine part, every bag of almonds."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_05",
+   "wav": "p2_05",
+   "off": 0.0,
+   "dur": 5.621,
+   "t0": 25.664,
+   "t1": 31.285,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "The promise is $100 billion a year. More than double. Every year, for five years.",
+   "chunks": [
+    {
+     "t0": 25.664,
+     "t1": 28.123,
+     "text": "The promise is $100 billion a year."
+    },
+    {
+     "t0": 28.123,
+     "t1": 31.285,
+     "text": "More than double. Every year, for five years."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "id": "p2_06",
+   "wav": "p2_06",
+   "off": 0.0,
+   "dur": 5.027,
+   "t0": 32.085,
+   "t1": 37.112,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Economists quoted by Reuters have already asked whether that's even possible.",
+   "chunks": [
+    {
+     "t0": 32.085,
+     "t1": 37.112,
+     "text": "Economists quoted by Reuters have already asked whether that's even possible."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_07",
+   "wav": "p2_07",
+   "off": 0.0,
+   "dur": 4.105,
+   "t0": 37.412,
+   "t1": 41.517,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "And it gets stranger when you read the two governments side by side.",
+   "chunks": [
+    {
+     "t0": 37.412,
+     "t1": 41.517,
+     "text": "And it gets stranger when you read the two governments side by side."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_08",
+   "wav": "p2_08",
+   "off": 0.0,
+   "dur": 7.97,
+   "t0": 41.817,
+   "t1": 49.787,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "India: it \"intends to purchase, subject to availability, technical feasibility and commercial terms\".",
+   "chunks": [
+    {
+     "t0": 41.817,
+     "t1": 47.077,
+     "text": "India: it \"intends to purchase, subject to availability, technical"
+    },
+    {
+     "t0": 47.077,
+     "t1": 49.787,
+     "text": "feasibility and commercial terms\"."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_09",
+   "wav": "p2_09",
+   "off": 0.0,
+   "dur": 4.359,
+   "t0": 50.087,
+   "t1": 54.446,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "The US Trade Representative: India \"committed to purchase\".",
+   "chunks": [
+    {
+     "t0": 50.087,
+     "t1": 54.446,
+     "text": "The US Trade Representative: India \"committed to purchase\"."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_10",
+   "wav": "p2_10",
+   "off": 0.0,
+   "dur": 6.276,
+   "t0": 55.046,
+   "t1": 61.322,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "\"Intends\" or \"committed\". Same deal, two verbs. One of them is a wish. The other is a bill.",
+   "chunks": [
+    {
+     "t0": 55.046,
+     "t1": 58.323,
+     "text": "\"Intends\" or \"committed\". Same deal, two verbs."
+    },
+    {
+     "t0": 58.323,
+     "t1": 61.322,
+     "text": "One of them is a wish. The other is a bill."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_10b",
+   "wav": "p2_10b",
+   "off": 0.0,
+   "dur": 10.038,
+   "t0": 61.722,
+   "t1": 71.76,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Here's my problem with that. If it's a wish in New Delhi and a bill in Washington, then when the purchases fall short, guess which side decides what happens next.",
+   "chunks": [
+    {
+     "t0": 61.722,
+     "t1": 65.612,
+     "text": "Here's my problem with that. If it's a wish in New Delhi and a"
+    },
+    {
+     "t0": 65.612,
+     "t1": 69.439,
+     "text": "bill in Washington, then when the purchases fall short, guess"
+    },
+    {
+     "t0": 69.439,
+     "t1": 71.76,
+     "text": "which side decides what happens next."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_11",
+   "wav": "p2_11",
+   "off": 0.0,
+   "dur": 7.761,
+   "t0": 72.16,
+   "t1": 79.921,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Piyush Goyal says India isn't committed to buying it at all. If he's right, good. Then put that sentence in the agreement.",
+   "chunks": [
+    {
+     "t0": 72.16,
+     "t1": 76.008,
+     "text": "Piyush Goyal says India isn't committed to buying it at all."
+    },
+    {
+     "t0": 76.008,
+     "t1": 79.921,
+     "text": "If he's right, good. Then put that sentence in the agreement."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_12",
+   "wav": "p2_12",
+   "off": 0.0,
+   "dur": 9.646,
+   "t0": 80.221,
+   "t1": 89.867,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Because here's the other problem. The government doesn't buy most of these things. Airlines buy aircraft. Refiners buy crude. Companies buy chips.",
+   "chunks": [
+    {
+     "t0": 80.221,
+     "t1": 82.447,
+     "text": "Because here's the other problem."
+    },
+    {
+     "t0": 82.447,
+     "t1": 85.685,
+     "text": "The government doesn't buy most of these things."
+    },
+    {
+     "t0": 85.685,
+     "t1": 88.518,
+     "text": "Airlines buy aircraft. Refiners buy crude."
+    },
+    {
+     "t0": 88.518,
+     "t1": 89.867,
+     "text": "Companies buy chips."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_13",
+   "wav": "p2_13",
+   "off": 0.0,
+   "dur": 8.734,
+   "t0": 90.167,
+   "t1": 98.901,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "A government can't promise other people's shopping. Unless it plans to lean on them. And that's exactly the kind of thing a Parliament should ask about.",
+   "chunks": [
+    {
+     "t0": 90.167,
+     "t1": 93.137,
+     "text": "A government can't promise other people's shopping."
+    },
+    {
+     "t0": 93.137,
+     "t1": 95.0,
+     "text": "Unless it plans to lean on them."
+    },
+    {
+     "t0": 95.0,
+     "t1": 98.901,
+     "text": "And that's exactly the kind of thing a Parliament should ask about."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "id": "p2_14",
+   "wav": "p2_14",
+   "off": 0.0,
+   "dur": 3.59,
+   "t0": 99.701,
+   "t1": 103.291,
+   "sec": "S6",
+   "kind": "bridge",
+   "sub": "A deal on moving ground needs a text we can read.",
+   "chunks": [
+    {
+     "t0": 99.701,
+     "t1": 103.291,
+     "text": "A deal on moving ground needs a text we can read."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    5,
+    "A deal on moving ground needs a text we can read."
+   ]
+  },
+  {
+   "id": "p2_15",
+   "wav": "p2_15",
+   "off": 0.0,
+   "dur": 7.51,
+   "t0": 103.691,
+   "t1": 111.201,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Remember the recap. 50. 18. Struck down. 10. 25. 17. All in 16 months.",
+   "chunks": [
+    {
+     "t0": 103.691,
+     "t1": 108.045,
+     "text": "Remember the recap. 50. 18. Struck down."
+    },
+    {
+     "t0": 108.045,
+     "t1": 111.201,
+     "text": "10. 25. 17. All in 16 months."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_16",
+   "wav": "p2_16",
+   "off": 0.0,
+   "dur": 12.875,
+   "t0": 111.601,
+   "t1": 124.476,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Now here's a detail that surprised me. The joint statement signed on Monday doesn't mention a tariff rate at all. The 17 comes from officials and a US proposal, not from a signed page.",
+   "chunks": [
+    {
+     "t0": 111.601,
+     "t1": 114.289,
+     "text": "Now here's a detail that surprised me."
+    },
+    {
+     "t0": 114.289,
+     "t1": 118.958,
+     "text": "The joint statement signed on Monday doesn't mention a tariff rate"
+    },
+    {
+     "t0": 118.958,
+     "t1": 124.476,
+     "text": "at all. The 17 comes from officials and a US proposal, not from a signed page."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_17",
+   "wav": "p2_17",
+   "off": 0.0,
+   "dur": 6.0,
+   "t0": 124.976,
+   "t1": 130.976,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "And India's own statement says either side can \"rebalance in the event of a tariff modification by the other\".",
+   "chunks": [
+    {
+     "t0": 124.976,
+     "t1": 128.499,
+     "text": "And India's own statement says either side can \"rebalance in the"
+    },
+    {
+     "t0": 128.499,
+     "t1": 130.976,
+     "text": "event of a tariff modification by the other\"."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_18",
+   "wav": "p2_18",
+   "off": 0.0,
+   "dur": 12.008,
+   "t0": 131.276,
+   "t1": 143.284,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "To be fair, that cuts both ways. But a tariff in Washington can change with one signature. A tariff cut in New Delhi, once a market has adjusted to it, is very hard to take back.",
+   "chunks": [
+    {
+     "t0": 131.276,
+     "t1": 133.472,
+     "text": "To be fair, that cuts both ways."
+    },
+    {
+     "t0": 133.472,
+     "t1": 137.383,
+     "text": "But a tariff in Washington can change with one signature."
+    },
+    {
+     "t0": 137.383,
+     "t1": 141.706,
+     "text": "A tariff cut in New Delhi, once a market has adjusted to it, is"
+    },
+    {
+     "t0": 141.706,
+     "t1": 143.284,
+     "text": "very hard to take back."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_18b",
+   "wav": "p2_18b",
+   "off": 0.0,
+   "dur": 7.735,
+   "t0": 143.884,
+   "t1": 151.619,
+   "sec": "S6",
+   "kind": "joke",
+   "sub": "It's a bit like a rent agreement where the landlord can change the rent by text message, and you've already sold your old flat.",
+   "chunks": [
+    {
+     "t0": 143.884,
+     "t1": 147.936,
+     "text": "It's a bit like a rent agreement where the landlord can change the"
+    },
+    {
+     "t0": 147.936,
+     "t1": 151.619,
+     "text": "rent by text message, and you've already sold your old flat."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_19",
+   "wav": "p2_19",
+   "off": 0.0,
+   "dur": 8.329,
+   "t0": 152.119,
+   "t1": 160.448,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Mallikarjun Kharge: \"India cannot afford permanent concessions in exchange for temporary tariff relief.\"",
+   "chunks": [
+    {
+     "t0": 152.119,
+     "t1": 157.375,
+     "text": "Mallikarjun Kharge: \"India cannot afford permanent concessions in"
+    },
+    {
+     "t0": 157.375,
+     "t1": 160.448,
+     "text": "exchange for temporary tariff relief.\""
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_20",
+   "wav": "p2_20",
+   "off": 0.0,
+   "dur": 3.175,
+   "t0": 161.048,
+   "t1": 164.223,
+   "sec": "S6",
+   "kind": "bridge",
+   "sub": "Now, the best case against me. And it's a good one.",
+   "chunks": [
+    {
+     "t0": 161.048,
+     "t1": 162.953,
+     "text": "Now, the best case against me."
+    },
+    {
+     "t0": 162.953,
+     "t1": 164.223,
+     "text": "And it's a good one."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_21",
+   "wav": "p2_21",
+   "off": 0.0,
+   "dur": 8.971,
+   "t0": 164.623,
+   "t1": 173.594,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "One. In India, Parliament doesn't vote on trade deals. The government signs them. That's how it has worked under every government, of every party.",
+   "chunks": [
+    {
+     "t0": 164.623,
+     "t1": 167.987,
+     "text": "One. In India, Parliament doesn't vote on trade deals."
+    },
+    {
+     "t0": 167.987,
+     "t1": 171.912,
+     "text": "The government signs them. That's how it has worked under every"
+    },
+    {
+     "t0": 171.912,
+     "t1": 173.594,
+     "text": "government, of every party."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_22",
+   "wav": "p2_22",
+   "off": 0.0,
+   "dur": 6.686,
+   "t0": 173.894,
+   "t1": 180.58,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Two. You don't publish a contract while the lawyers are still fixing it. That hands the other side your weak spots.",
+   "chunks": [
+    {
+     "t0": 173.894,
+     "t1": 177.472,
+     "text": "Two. You don't publish a contract while the lawyers are still"
+    },
+    {
+     "t0": 177.472,
+     "t1": 180.58,
+     "text": "fixing it. That hands the other side your weak spots."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_23",
+   "wav": "p2_23",
+   "off": 0.0,
+   "dur": 8.946,
+   "t0": 180.88,
+   "t1": 189.826,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Three. Exporters need this now. FICCI's president: \"I think these matters can be addressed later.\"",
+   "chunks": [
+    {
+     "t0": 180.88,
+     "t1": 183.739,
+     "text": "Three. Exporters need this now."
+    },
+    {
+     "t0": 183.739,
+     "t1": 189.826,
+     "text": "FICCI's president: \"I think these matters can be addressed later.\""
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_24",
+   "wav": "p2_24",
+   "off": 0.0,
+   "dur": 6.212,
+   "t0": 190.426,
+   "t1": 196.638,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "I accept the first point. There's no legal rule that says Parliament must see it. I'm not claiming one.",
+   "chunks": [
+    {
+     "t0": 190.426,
+     "t1": 193.897,
+     "text": "I accept the first point. There's no legal rule that says"
+    },
+    {
+     "t0": 193.897,
+     "t1": 196.638,
+     "text": "Parliament must see it. I'm not claiming one."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_25",
+   "wav": "p2_25",
+   "off": 0.0,
+   "dur": 11.03,
+   "t0": 197.038,
+   "t1": 208.068,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "On the second and third, here's my answer. The negotiating is over. The government itself calls it a \"substantial conclusion\". And the lawyers need 2 to 3 months anyway.",
+   "chunks": [
+    {
+     "t0": 197.038,
+     "t1": 199.812,
+     "text": "On the second and third, here's my answer."
+    },
+    {
+     "t0": 199.812,
+     "t1": 203.577,
+     "text": "The negotiating is over. The government itself calls it a"
+    },
+    {
+     "t0": 203.577,
+     "t1": 208.068,
+     "text": "\"substantial conclusion\". And the lawyers need 2 to 3 months anyway."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_26",
+   "wav": "p2_26",
+   "off": 0.0,
+   "dur": 10.662,
+   "t0": 208.368,
+   "t1": 219.03,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "So tabling the text in Parliament during those months doesn't delay the deal by a single day. It just means the people who'll live with it get to read it before it's locked.",
+   "chunks": [
+    {
+     "t0": 208.368,
+     "t1": 212.171,
+     "text": "So tabling the text in Parliament during those months doesn't"
+    },
+    {
+     "t0": 212.171,
+     "t1": 214.104,
+     "text": "delay the deal by a single day."
+    },
+    {
+     "t0": 214.104,
+     "t1": 219.03,
+     "text": "It just means the people who'll live with it get to read it before it's locked."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "id": "p2_26b",
+   "wav": "p2_26b",
+   "off": 0.0,
+   "dur": 7.525,
+   "t0": 219.83,
+   "t1": 227.355,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "And honestly, if the deal is as good as the government says, publishing it is the best advert it could possibly buy.",
+   "chunks": [
+    {
+     "t0": 219.83,
+     "t1": 223.756,
+     "text": "And honestly, if the deal is as good as the government says,"
+    },
+    {
+     "t0": 223.756,
+     "t1": 227.355,
+     "text": "publishing it is the best advert it could possibly buy."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "id": "p2_27",
+   "wav": "p2_27",
+   "off": 0.0,
+   "dur": 2.188,
+   "t0": 228.055,
+   "t1": 230.243,
+   "sec": "S7",
+   "kind": "bridge",
+   "sub": "So what should happen? Three things.",
+   "chunks": [
+    {
+     "t0": 228.055,
+     "t1": 230.243,
+     "text": "So what should happen? Three things."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_28",
+   "wav": "p2_28",
+   "off": 0.0,
+   "dur": 6.531,
+   "t0": 230.643,
+   "t1": 237.174,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "One. Publish India's list of tariff cuts, line by line, the way the protected list was published.",
+   "chunks": [
+    {
+     "t0": 230.643,
+     "t1": 234.929,
+     "text": "One. Publish India's list of tariff cuts, line by line, the way"
+    },
+    {
+     "t0": 234.929,
+     "t1": 237.174,
+     "text": "the protected list was published."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_29",
+   "wav": "p2_29",
+   "off": 0.0,
+   "dur": 7.237,
+   "t0": 237.474,
+   "t1": 244.711,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Two. Put the text before Parliament, with a real debate, while the lawyers work. Before the cabinet signs, not after.",
+   "chunks": [
+    {
+     "t0": 237.474,
+     "t1": 241.592,
+     "text": "Two. Put the text before Parliament, with a real debate, while the"
+    },
+    {
+     "t0": 241.592,
+     "t1": 244.711,
+     "text": "lawyers work. Before the cabinet signs, not after."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_30",
+   "wav": "p2_30",
+   "off": 0.0,
+   "dur": 6.299,
+   "t0": 245.011,
+   "t1": 251.31,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Three. Write down, in the agreement, whether $500 billion is a forecast or an obligation.",
+   "chunks": [
+    {
+     "t0": 245.011,
+     "t1": 249.449,
+     "text": "Three. Write down, in the agreement, whether $500 billion is a"
+    },
+    {
+     "t0": 249.449,
+     "t1": 251.31,
+     "text": "forecast or an obligation."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_30b",
+   "wav": "p2_30b",
+   "off": 0.0,
+   "dur": 8.341,
+   "t0": 251.91,
+   "t1": 260.251,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "None of this is radical. It's what you'd want from any big contract with your name on it. Read it first. Know the price. Know who pays.",
+   "chunks": [
+    {
+     "t0": 251.91,
+     "t1": 255.547,
+     "text": "None of this is radical. It's what you'd want from any big"
+    },
+    {
+     "t0": 255.547,
+     "t1": 257.429,
+     "text": "contract with your name on it."
+    },
+    {
+     "t0": 257.429,
+     "t1": 260.251,
+     "text": "Read it first. Know the price. Know who pays."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_31",
+   "wav": "p2_31",
+   "off": 0.0,
+   "dur": 13.6,
+   "t0": 260.851,
+   "t1": 274.451,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "What would change my mind? If the text shows India's cuts are just February's list, and $500 billion is plainly a forecast, then the silence was caution, not cover. And I'll say so, right here.",
+   "chunks": [
+    {
+     "t0": 260.851,
+     "t1": 265.575,
+     "text": "What would change my mind? If the text shows India's cuts are just"
+    },
+    {
+     "t0": 265.575,
+     "t1": 270.228,
+     "text": "February's list, and $500 billion is plainly a forecast, then the"
+    },
+    {
+     "t0": 270.228,
+     "t1": 272.447,
+     "text": "silence was caution, not cover."
+    },
+    {
+     "t0": 272.447,
+     "t1": 274.451,
+     "text": "And I'll say so, right here."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_32",
+   "wav": "p2_32",
+   "off": 0.0,
+   "dur": 6.354,
+   "t0": 275.051,
+   "t1": 281.405,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "So here's where I land. 17% is worth having. The jobs are real. Take the deal.",
+   "chunks": [
+    {
+     "t0": 275.051,
+     "t1": 278.682,
+     "text": "So here's where I land. 17% is worth having."
+    },
+    {
+     "t0": 278.682,
+     "t1": 281.405,
+     "text": "The jobs are real. Take the deal."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_33",
+   "wav": "p2_33",
+   "off": 0.0,
+   "dur": 6.567,
+   "t0": 282.005,
+   "t1": 288.572,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Just don't ask a country of 1.4 billion people to trust a deal it isn't allowed to read.",
+   "chunks": [
+    {
+     "t0": 282.005,
+     "t1": 286.911,
+     "text": "Just don't ask a country of 1.4 billion people to trust a deal it"
+    },
+    {
+     "t0": 286.911,
+     "t1": 288.572,
+     "text": "isn't allowed to read."
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "id": "p2_34",
+   "wav": "p2_34",
+   "off": 0.0,
+   "dur": 11.543,
+   "t0": 289.472,
+   "t1": 301.015,
+   "sec": "S7",
+   "kind": "bridge",
+   "sub": "Now you tell me. If the text says India is cutting tariffs on soybean oil and fruit, is 17% still worth it? Tell me in the comments. Especially if you think I'm wrong.",
+   "chunks": [
+    {
+     "t0": 289.472,
+     "t1": 293.739,
+     "text": "Now you tell me. If the text says India is cutting tariffs on"
+    },
+    {
+     "t0": 293.739,
+     "t1": 296.888,
+     "text": "soybean oil and fruit, is 17% still worth it?"
+    },
+    {
+     "t0": 296.888,
+     "t1": 301.015,
+     "text": "Tell me in the comments. Especially if you think I'm wrong."
+    }
+   ],
+   "gap": 1.6
+  }
+ ]
+}

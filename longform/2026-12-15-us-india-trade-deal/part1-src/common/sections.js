@@ -108,7 +108,9 @@ function S1(ctx, gt) {
     [L0('p1_03'), L0('p1_03') + 1.4, (c, lt) => { clip(c, 'g_usflag', lt); footTag(c, 'G20 SUMMIT · DORAL, MIAMI · DEC 2026 · WHITE HOUSE (PD)'); }],
     [L0('p1_03') + 1.4, L0('p1_03') + 2.4, (c, lt) => { clip(c, 'g_modi', lt, { fx: .3, from: .67 }); footTag(c, 'G20 SUMMIT · DORAL, MIAMI · DEC 2026 · WHITE HOUSE (PD)'); }],
     [L0('p1_03') + 2.4, L0('p1_03') + 3.6, (c, lt) => { clip(c, 'g_sign', lt, { from: 0 }); footTag(c, 'G20 SUMMIT · DORAL, MIAMI · DEC 2026 · WHITE HOUSE (PD)'); }],
-    [L0('p1_03') + 3.6, L0('p1_04'), (c, lt) => { clip(c, 'g_family', lt, { speed: .57 }); footTag(c, 'G20 LEADERS · DORAL, MIAMI · DEC 2026 · WHITE HOUSE (PD)'); }],
+    [L0('p1_03') + 3.6, L0('p1_03') + 5.6, (c, lt) => { clip(c, 'g_family', lt, { from: 1.0 }); footTag(c, 'G20 LEADERS · DORAL, MIAMI · DEC 2026 · WHITE HOUSE (PD)'); }],
+    [L0('p1_03') + 5.6, L0('p1_04'), (c, lt) => { clip(c, 'd_folders', lt + 1); footTag(c, 'JOINT STATEMENT · DORAL · 14 DEC 2026 · WHITE HOUSE (PD)'); }],
+    [999, 999, (c, lt) => { clip(c, 'g_family', lt, { speed: .57 }); footTag(c, 'G20 LEADERS · DORAL, MIAMI · DEC 2026 · WHITE HOUSE (PD)'); }],
     [L0('p1_04'), L0('p1_05'), (c, lt) => { clip(c, 'd_talk', lt); footTag(c, 'TRUMP–MODI MEETING · DORAL · 14 DEC 2026 · WHITE HOUSE (PD)'); }],
     [L0('p1_05'), L0('p1_06'), (c, lt) => { freeze(c, 'd_talk', 2.9, lt, 'NOT YET'); }],
     [L0('p1_06'), L0('p1_07'), (c, lt) => { clip(c, 'd_wide', lt); footTag(c, 'TRUMP–MODI MEETING · DORAL · 14 DEC 2026 · WHITE HOUSE (PD)'); }],
@@ -368,8 +370,7 @@ function S4(ctx, gt) {
       if (gt > L0('p1_45') + .8) { c.strokeStyle = VI.red; c.lineWidth = 4; c.beginPath(); c.moveTo(120, 700); c.lineTo(900, 700); c.stroke(); txt(c, 'THE SLOGANS: OVERHEATED', 120, 790, '700 64px Oswald', VI.t2, { id: 'ov' }); }
       if (gt > L0('p1_45') + 3.2) { circle(c, 1380, 520, 150, gt, L0('p1_45') + 3.2); txt(c, 'THE REQUEST: FAIR', 1000, 790, '700 64px Oswald', VI.red, { id: 'fr' }); }
       if (gt > L0('p1_45') + .8) viTag(c, 'OPINION', 120, 860); }],
-    [L0('p1_46'), 9999, (c, lt) => { c.fillStyle = '#050506'; c.fillRect(0, 0, W, H); c.fillStyle = VI.red; c.beginPath(); c.arc(960, 470, 10, 0, 7); c.fill();
-      const a = L0('p1_46') + 1.2; if (gt > a) { const k = back((gt - a) / .3); c.save(); c.translate(960, 470); c.scale(k, k); txt(c, '$500 BN', 0, 60, '700 220px Oswald', VI.t, { align: 'center', pass: true }); c.restore(); reg('f500', '$500 BN', 600, 360, 1320, 560); }
+    [L0('p1_46'), 9999, (c, lt) => { c.fillStyle = '#050506'; c.fillRect(0, 0, W, H); const a = L0('p1_46') + 1.2; if (gt < a) { c.fillStyle = VI.red; c.beginPath(); c.arc(960, 470, 10, 0, 7); c.fill(); } if (gt > a) { const k = back((gt - a) / .3); c.save(); c.translate(960, 470); c.scale(k, k); txt(c, '$500 BN', 0, 60, '700 220px Oswald', VI.t, { align: 'center', pass: true }); c.restore(); reg('f500', '$500 BN', 600, 360, 1320, 560); }
       if (gt > ch('p1_46', 2).t0) txt(c, 'PART 2 →', 960, 720, '600 40px PlexMono', VI.red, { align: 'center', track: 8, id: 'p2' }); }],
   ];
   runShots(ctx, gt, shots);
@@ -377,9 +378,11 @@ function S4(ctx, gt) {
   subtitles(ctx, gt); bug(ctx);
 }
 
+export const P1 = { runShots, photo, bottomGrad, topGrad, clip, still, print, claim, freeze, quoteBig, ch, viGround, viTag, flashIn, paper, circle, panelImg, board, claimCard, VI, YEL, INK };
+import { SECTIONS2 } from './sections2.js';
 export const SECTIONS = { S1, S2, S3, S4 };
 export function drawSection(ctx, gt, sec) {
-  SECTIONS[sec.id](ctx, gt);
+  (SECTIONS[sec.id] || SECTIONS2[sec.id])(ctx, gt);
   const nxt = TL.sections[TL.sections.findIndex(s => s.id === sec.id) + 1];
   wipe(ctx, gt, sec, c => { const n = nxt && gt > sec.t1 - .4 ? TL.sections.indexOf(nxt) : TL.sections.indexOf(sec);
     txt(c, String(n), 960, 640, '700 360px Oswald', 'rgba(255,255,255,.9)', { align: 'center', pass: true }); });

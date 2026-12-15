@@ -68,7 +68,7 @@ export async function loadTimeline() {
   TL = await (await fetch('timeline.json')).json();
   const m = await (await fetch('media/clips.json')).json(); Object.assign(CLIPS, m);
   const faces = [['Oswald', 'fonts/Oswald.ttf', '200 700'], ['InterTight', 'fonts/InterTight.ttf', '100 900'], ['PlexMono', 'fonts/PlexMono.ttf', '600'],
-    ['BarlowXB', 'fonts/BarlowXB.ttf', '800'], ['BarlowSB', 'fonts/BarlowSB.ttf', '600'], ['SerifIt', 'fonts/SerifItalic.ttf', '200 900']];
+    ['BarlowXB', 'fonts/BarlowXB.ttf', '800'], ['BarlowSB', 'fonts/BarlowSB.ttf', '600'], ['SerifIt', 'fonts/SerifItalic.ttf', '200 900'], ['Caveat', 'fonts/Caveat.ttf', '400 700'], ['Newsreader', 'fonts/Newsreader.ttf', '200 800']];
   await Promise.all(faces.map(async ([n, u, w]) => { const ff = new FontFace(n, `url(${u})`, { weight: w }); await ff.load(); document.fonts.add(ff); }));
   await new Promise(r => { const e = img('logo.png'); if (e) r(); else Promise.all(pending).then(r); });
   return TL;

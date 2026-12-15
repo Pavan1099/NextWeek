@@ -1,105 +1,321 @@
 {
-  "cycle": "2026-12-15-us-india-trade-deal",
-  "part": 2,
-  "voice": "bm_george",
-  "speed": 1.0,
-  "status": "DRAFT written 2026-12-15 with Part 1. Part 2 run must re-check: any published text / fact sheet with India's tariff-cut schedule; whether the 17% is confirmed officially; Winter Session statement by PM/Goyal (Kharge's demand); SKM protest outcome; anything new on the $500bn wording (PIB 'intends' vs USTR 'committed'). Adjust claims, never facts. Sections S5 dataviz, S6 visual-investigation, S7 caption-news.",
-  "lines": [
-    {"id":"p2_01","sec":"S5","kind":"bridge","gap":0.4,
-     "tts":"Five hundred billion dollars. Over five years, that's a hundred billion a year.",
-     "sub":"$500 billion. Over five years, that's $100 billion a year."},
-    {"id":"p2_02","sec":"S5","kind":"bridge","chapter":[4,"Five hundred billion is a promise nobody can check."],"gap":0.4,
-     "tts":"Five hundred billion is a promise nobody can check.",
-     "sub":"$500 billion is a promise nobody can check."},
-    {"id":"p2_03","sec":"S5","kind":"fact","gap":0.4,
-     "tts":"Here's what India bought from America in twenty twenty-four twenty-five. Forty-five billion dollars. All of it. Every barrel, every part, every almond.",
-     "sub":"Here's what India bought from America in 2024-25: $45 billion. All of it. Every barrel, every part, every almond."},
-    {"id":"p2_04","sec":"S5","kind":"opinion","gap":0.7,
-     "tts":"The promise is a hundred a year. More than double. Every year. For five years.",
-     "sub":"The promise is $100 billion a year. More than double. Every year. For five years."},
-    {"id":"p2_05","sec":"S5","kind":"fact","gap":0.3,
-     "tts":"Economists quoted by Reuters have already asked whether that's even possible.",
-     "sub":"Economists quoted by Reuters have already asked whether that's even possible."},
-    {"id":"p2_06","sec":"S5","kind":"fact","gap":0.3,
-     "tts":"And here's the strange part. Read the two governments' statements side by side.",
-     "sub":"And here's the strange part. Read the two governments' statements side by side."},
-    {"id":"p2_07","sec":"S5","kind":"fact","gap":0.3,
-     "tts":"India says it intends to purchase, subject to availability, technical feasibility and commercial terms.",
-     "sub":"India: it \"intends to purchase, subject to availability, technical feasibility and commercial terms\"."},
-    {"id":"p2_08","sec":"S5","kind":"fact","gap":0.6,
-     "tts":"The US trade representative says India committed to purchase.",
-     "sub":"The US Trade Representative: India \"committed to purchase\"."},
-    {"id":"p2_09","sec":"S5","kind":"opinion","gap":0.3,
-     "tts":"Intends, or committed. Same deal, two verbs. One of them is a wish. The other is a bill.",
-     "sub":"\"Intends\" or \"committed\". Same deal, two verbs. One of them is a wish. The other is a bill."},
-    {"id":"p2_10","sec":"S5","kind":"opinion","gap":0.3,
-     "tts":"And who pays it? The government doesn't buy most of these things. Airlines buy aircraft. Refiners buy crude. Companies buy chips. The government can't promise their shopping for them.",
-     "sub":"And who pays it? The government doesn't buy most of these things. Airlines buy aircraft. Refiners buy crude. Companies buy chips. The government can't promise their shopping for them."},
-    {"id":"p2_11","sec":"S5","kind":"fact","gap":0.6,
-     "tts":"Rahul Gandhi asked the same thing: on what basis have you committed to buying five hundred billion dollars of US goods? It's a fair question, whoever asks it.",
-     "sub":"Rahul Gandhi asked the same thing: \"On what basis have you committed to buying $500 billion of US goods?\" It's a fair question, whoever asks it."},
-
-    {"id":"p2_12","sec":"S6","kind":"bridge","chapter":[5,"A deal on moving ground needs a text we can read."],"gap":0.4,
-     "tts":"A deal on moving ground needs a text we can read.",
-     "sub":"A deal on moving ground needs a text we can read."},
-    {"id":"p2_13","sec":"S6","kind":"opinion","gap":0.3,
-     "tts":"Remember the recap. Fifty, eighteen, struck down, ten, twenty-five, seventeen. In sixteen months.",
-     "sub":"Remember the recap. 50, 18, struck down, 10, 25, 17. In 16 months."},
-    {"id":"p2_14","sec":"S6","kind":"fact","gap":0.3,
-     "tts":"The deal knows this. India's own statement says either side can rebalance if the other changes its tariffs.",
-     "sub":"The deal knows this. India's own statement says either side can \"rebalance in the event of a tariff modification by the other\"."},
-    {"id":"p2_15","sec":"S6","kind":"opinion","gap":0.5,
-     "tts":"That cuts both ways, to be fair. But a tariff in Washington can change with one signature. A tariff cut in New Delhi, once a market has adjusted to it, is very hard to take back.",
-     "sub":"That cuts both ways, to be fair. But a tariff in Washington can change with one signature. A tariff cut in New Delhi, once a market has adjusted to it, is very hard to take back."},
-    {"id":"p2_16","sec":"S6","kind":"fact","gap":0.6,
-     "tts":"Even the seventeen isn't the whole bill. The commerce minister confirms it's charged on top of normal US import duties.",
-     "sub":"Even the 17 isn't the whole bill. The commerce minister confirms it's charged on top of normal US import duties."},
-
-    {"id":"p2_17","sec":"S6","kind":"bridge","gap":0.4,
-     "tts":"Now, the best case against me. And it's a good one.",
-     "sub":"Now, the best case against me. And it's a good one."},
-    {"id":"p2_18","sec":"S6","kind":"fact","gap":0.3,
-     "tts":"One. In India, Parliament doesn't vote on trade deals. The government signs them. That's been true under every government, of every party.",
-     "sub":"One. In India, Parliament doesn't vote on trade deals. The government signs them. That's been true under every government, of every party."},
-    {"id":"p2_19","sec":"S6","kind":"opinion","gap":0.3,
-     "tts":"Two. You don't publish a contract while the lawyers are still fixing it. That hands the other side your weak spots.",
-     "sub":"Two. You don't publish a contract while the lawyers are still fixing it. That hands the other side your weak spots."},
-    {"id":"p2_20","sec":"S6","kind":"fact","gap":0.5,
-     "tts":"Three. Exporters need this now. Industry body FICCI's president said the open questions can be addressed later.",
-     "sub":"Three. Exporters need this now. FICCI's president: \"I think these matters can be addressed later.\""},
-    {"id":"p2_21","sec":"S6","kind":"opinion","gap":0.4,
-     "tts":"I accept the first point. There's no legal rule that says Parliament must see it. I'm not claiming one.",
-     "sub":"I accept the first point. There's no legal rule that says Parliament must see it. I'm not claiming one."},
-    {"id":"p2_22","sec":"S6","kind":"opinion","gap":0.3,
-     "tts":"But on the second and third, here's my answer. The negotiating is over. The government itself calls it concluded. And the lawyers need two to three months anyway.",
-     "sub":"But on the second and third, here's my answer. The negotiating is over. The government itself calls it concluded. And the lawyers need 2 to 3 months anyway."},
-    {"id":"p2_23","sec":"S6","kind":"opinion","gap":0.7,
-     "tts":"So tabling the text in Parliament during those months doesn't delay the deal by a single day. It just means the people who'll live with it get to read it before it's locked.",
-     "sub":"So tabling the text in Parliament during those months doesn't delay the deal by a single day. It just means the people who'll live with it get to read it before it's locked."},
-
-    {"id":"p2_24","sec":"S7","kind":"bridge","gap":0.4,
-     "tts":"So what should happen? Three things.",
-     "sub":"So what should happen? Three things."},
-    {"id":"p2_25","sec":"S7","kind":"opinion","gap":0.3,
-     "tts":"Publish India's list of tariff cuts, the way the protected list was published. Line by line.",
-     "sub":"Publish India's list of tariff cuts, the way the protected list was published. Line by line."},
-    {"id":"p2_26","sec":"S7","kind":"opinion","gap":0.3,
-     "tts":"Put the text before Parliament, with a debate, while the lawyers work. Before the cabinet signs, not after.",
-     "sub":"Put the text before Parliament, with a debate, while the lawyers work. Before the cabinet signs, not after."},
-    {"id":"p2_27","sec":"S7","kind":"opinion","gap":0.5,
-     "tts":"And write down, in the agreement, whether five hundred billion is a forecast or an obligation.",
-     "sub":"And write down, in the agreement, whether $500 billion is a forecast or an obligation."},
-    {"id":"p2_28","sec":"S7","kind":"opinion","gap":0.6,
-     "tts":"And what would change my mind? If the text comes out and India's cuts are just the February list, and five hundred billion is plainly a forecast, then the silence was caution, not cover. And I'll say so, right here.",
-     "sub":"What would change my mind? If the text shows India's cuts are just the February list, and $500 billion is plainly a forecast, then the silence was caution, not cover. And I'll say so, right here."},
-    {"id":"p2_29","sec":"S7","kind":"opinion","gap":0.5,
-     "tts":"So here's where I land. Seventeen per cent is worth having. The jobs are real. Sign it.",
-     "sub":"So here's where I land. 17% is worth having. The jobs are real. Sign it."},
-    {"id":"p2_30","sec":"S7","kind":"opinion","gap":0.8,
-     "tts":"Just don't ask a country of one point four billion people to trust a deal it isn't allowed to read.",
-     "sub":"Just don't ask a country of 1.4 billion people to trust a deal it isn't allowed to read."},
-    {"id":"p2_31","sec":"S7","kind":"bridge","gap":1.5,
-     "tts":"Now you tell me. If the text says India is cutting tariffs on soybean oil and fruit, is seventeen per cent still worth it? Tell me in the comments. Especially if you think I'm wrong.",
-     "sub":"Now you tell me. If the text says India is cutting tariffs on soybean oil and fruit, is 17% still worth it? Tell me in the comments. Especially if you think I'm wrong."}
-  ]
+ "cycle": "2026-12-15-us-india-trade-deal",
+ "part": 2,
+ "voice": "bm_george",
+ "speed": 1.0,
+ "status": "FINAL, re-checked 15 Dec 2026 afternoon: joint statement mentions no tariffs (ETV Bharat live blog); Goyal says the deal does not commit India to buy $500bn (ETV, paraphrase of his X post); Kharge demanded a PM statement in Parliament (PTI via Siasat; Public TV); no protests reported yet.",
+ "lines": [
+  {
+   "id": "p2_01",
+   "sec": "S5",
+   "kind": "bridge",
+   "gap": 0.5,
+   "tts": "Five hundred billion dollars. Over five years. That's a hundred billion dollars a year.",
+   "sub": "$500 billion. Over five years. That's $100 billion a year."
+  },
+  {
+   "id": "p2_02",
+   "sec": "S5",
+   "kind": "bridge",
+   "chapter": [
+    4,
+    "Five hundred billion is a promise nobody can check."
+   ],
+   "gap": 0.4,
+   "tts": "Five hundred billion is a promise nobody can check.",
+   "sub": "$500 billion is a promise nobody can check."
+  },
+  {
+   "id": "p2_03",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "To see why, you need one comparison.",
+   "sub": "To see why, you need one comparison."
+  },
+  {
+   "id": "p2_04",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.5,
+   "tts": "In twenty twenty-four twenty-five, India bought forty-five billion dollars of goods from America. That's everything. Every barrel, every engine part, every bag of almonds.",
+   "sub": "In 2024-25, India bought $45 billion of goods from America. That's everything. Every barrel, every engine part, every bag of almonds."
+  },
+  {
+   "id": "p2_05",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.8,
+   "tts": "The promise is a hundred billion a year. More than double. Every year, for five years.",
+   "sub": "The promise is $100 billion a year. More than double. Every year, for five years."
+  },
+  {
+   "id": "p2_06",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Economists quoted by Reuters have already asked whether that's even possible.",
+   "sub": "Economists quoted by Reuters have already asked whether that's even possible."
+  },
+  {
+   "id": "p2_07",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "And it gets stranger when you read the two governments side by side.",
+   "sub": "And it gets stranger when you read the two governments side by side."
+  },
+  {
+   "id": "p2_08",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "India's statement says it intends to purchase, subject to availability, technical feasibility and commercial terms.",
+   "sub": "India: it \"intends to purchase, subject to availability, technical feasibility and commercial terms\"."
+  },
+  {
+   "id": "p2_09",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.6,
+   "tts": "The US trade representative says India committed to purchase.",
+   "sub": "The US Trade Representative: India \"committed to purchase\"."
+  },
+  {
+   "id": "p2_10",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "Intends, or committed. Same deal, two verbs. One of them is a wish. The other is a bill.",
+   "sub": "\"Intends\" or \"committed\". Same deal, two verbs. One of them is a wish. The other is a bill."
+  },
+  {
+   "id": "p2_10b",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "Here's my problem with that. If it's a wish in New Delhi and a bill in Washington, then when the purchases fall short, guess which side decides what happens next.",
+   "sub": "Here's my problem with that. If it's a wish in New Delhi and a bill in Washington, then when the purchases fall short, guess which side decides what happens next."
+  },
+  {
+   "id": "p2_11",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Piyush Goyal says India isn't committed to buying it at all. If he's right, good. Then put that sentence in the agreement.",
+   "sub": "Piyush Goyal says India isn't committed to buying it at all. If he's right, good. Then put that sentence in the agreement."
+  },
+  {
+   "id": "p2_12",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Because here's the other problem. The government doesn't buy most of these things. Airlines buy aircraft. Refiners buy crude. Companies buy chips.",
+   "sub": "Because here's the other problem. The government doesn't buy most of these things. Airlines buy aircraft. Refiners buy crude. Companies buy chips."
+  },
+  {
+   "id": "p2_13",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.8,
+   "tts": "A government can't promise other people's shopping. Unless it plans to lean on them. And that's exactly the kind of thing a Parliament should ask about.",
+   "sub": "A government can't promise other people's shopping. Unless it plans to lean on them. And that's exactly the kind of thing a Parliament should ask about."
+  },
+  {
+   "id": "p2_14",
+   "sec": "S6",
+   "kind": "bridge",
+   "chapter": [
+    5,
+    "A deal on moving ground needs a text we can read."
+   ],
+   "gap": 0.4,
+   "tts": "A deal on moving ground needs a text we can read.",
+   "sub": "A deal on moving ground needs a text we can read."
+  },
+  {
+   "id": "p2_15",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "Remember the recap. Fifty. Eighteen. Struck down. Ten. Twenty-five. Seventeen. All in sixteen months.",
+   "sub": "Remember the recap. 50. 18. Struck down. 10. 25. 17. All in 16 months."
+  },
+  {
+   "id": "p2_16",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.5,
+   "tts": "Now here's a detail that surprised me. The joint statement signed on Monday doesn't mention a tariff rate at all. The seventeen comes from officials and a US proposal, not from a signed page.",
+   "sub": "Now here's a detail that surprised me. The joint statement signed on Monday doesn't mention a tariff rate at all. The 17 comes from officials and a US proposal, not from a signed page."
+  },
+  {
+   "id": "p2_17",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "And India's own statement says either side can rebalance if the other changes its tariffs.",
+   "sub": "And India's own statement says either side can \"rebalance in the event of a tariff modification by the other\"."
+  },
+  {
+   "id": "p2_18",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "To be fair, that cuts both ways. But a tariff in Washington can change with one signature. A tariff cut in New Delhi, once a market has adjusted to it, is very hard to take back.",
+   "sub": "To be fair, that cuts both ways. But a tariff in Washington can change with one signature. A tariff cut in New Delhi, once a market has adjusted to it, is very hard to take back."
+  },
+  {
+   "id": "p2_18b",
+   "sec": "S6",
+   "kind": "joke",
+   "gap": 0.5,
+   "tts": "It's a bit like a rent agreement where the landlord can change the rent by text message, and you've already sold your old flat.",
+   "sub": "It's a bit like a rent agreement where the landlord can change the rent by text message, and you've already sold your old flat."
+  },
+  {
+   "id": "p2_19",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.6,
+   "tts": "Mallikarjun Kharge put it in one line: India cannot afford permanent concessions in exchange for temporary tariff relief.",
+   "sub": "Mallikarjun Kharge: \"India cannot afford permanent concessions in exchange for temporary tariff relief.\""
+  },
+  {
+   "id": "p2_20",
+   "sec": "S6",
+   "kind": "bridge",
+   "gap": 0.4,
+   "tts": "Now, the best case against me. And it's a good one.",
+   "sub": "Now, the best case against me. And it's a good one."
+  },
+  {
+   "id": "p2_21",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "One. In India, Parliament doesn't vote on trade deals. The government signs them. That's how it has worked under every government, of every party.",
+   "sub": "One. In India, Parliament doesn't vote on trade deals. The government signs them. That's how it has worked under every government, of every party."
+  },
+  {
+   "id": "p2_22",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Two. You don't publish a contract while the lawyers are still fixing it. That hands the other side your weak spots.",
+   "sub": "Two. You don't publish a contract while the lawyers are still fixing it. That hands the other side your weak spots."
+  },
+  {
+   "id": "p2_23",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.6,
+   "tts": "Three. Exporters need this now. The president of the industry body FICCI put it simply: I think these matters can be addressed later.",
+   "sub": "Three. Exporters need this now. FICCI's president: \"I think these matters can be addressed later.\""
+  },
+  {
+   "id": "p2_24",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "I accept the first point. There's no legal rule that says Parliament must see it. I'm not claiming one.",
+   "sub": "I accept the first point. There's no legal rule that says Parliament must see it. I'm not claiming one."
+  },
+  {
+   "id": "p2_25",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "On the second and third, here's my answer. The negotiating is over. The government itself calls it a substantial conclusion. And the lawyers need two to three months anyway.",
+   "sub": "On the second and third, here's my answer. The negotiating is over. The government itself calls it a \"substantial conclusion\". And the lawyers need 2 to 3 months anyway."
+  },
+  {
+   "id": "p2_26",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.8,
+   "tts": "So tabling the text in Parliament during those months doesn't delay the deal by a single day. It just means the people who'll live with it get to read it before it's locked.",
+   "sub": "So tabling the text in Parliament during those months doesn't delay the deal by a single day. It just means the people who'll live with it get to read it before it's locked."
+  },
+  {
+   "id": "p2_26b",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.7,
+   "tts": "And honestly, if the deal is as good as the government says, publishing it is the best advert it could possibly buy.",
+   "sub": "And honestly, if the deal is as good as the government says, publishing it is the best advert it could possibly buy."
+  },
+  {
+   "id": "p2_27",
+   "sec": "S7",
+   "kind": "bridge",
+   "gap": 0.4,
+   "tts": "So what should happen? Three things.",
+   "sub": "So what should happen? Three things."
+  },
+  {
+   "id": "p2_28",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "One. Publish India's list of tariff cuts, line by line, the way the protected list was published.",
+   "sub": "One. Publish India's list of tariff cuts, line by line, the way the protected list was published."
+  },
+  {
+   "id": "p2_29",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Two. Put the text before Parliament, with a real debate, while the lawyers work. Before the cabinet signs, not after.",
+   "sub": "Two. Put the text before Parliament, with a real debate, while the lawyers work. Before the cabinet signs, not after."
+  },
+  {
+   "id": "p2_30",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "Three. Write down, in the agreement, whether five hundred billion is a forecast or an obligation.",
+   "sub": "Three. Write down, in the agreement, whether $500 billion is a forecast or an obligation."
+  },
+  {
+   "id": "p2_30b",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "None of this is radical. It's what you'd want from any big contract with your name on it. Read it first. Know the price. Know who pays.",
+   "sub": "None of this is radical. It's what you'd want from any big contract with your name on it. Read it first. Know the price. Know who pays."
+  },
+  {
+   "id": "p2_31",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "And what would change my mind? If the text comes out, India's cuts are just February's list, and five hundred billion is plainly a forecast, then the silence was caution, not cover. And I'll say so, right here.",
+   "sub": "What would change my mind? If the text shows India's cuts are just February's list, and $500 billion is plainly a forecast, then the silence was caution, not cover. And I'll say so, right here."
+  },
+  {
+   "id": "p2_32",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "So here's where I land. Seventeen per cent is worth having. The jobs are real. Take the deal.",
+   "sub": "So here's where I land. 17% is worth having. The jobs are real. Take the deal."
+  },
+  {
+   "id": "p2_33",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.9,
+   "tts": "Just don't ask a country of one point four billion people to trust a deal it isn't allowed to read.",
+   "sub": "Just don't ask a country of 1.4 billion people to trust a deal it isn't allowed to read."
+  },
+  {
+   "id": "p2_34",
+   "sec": "S7",
+   "kind": "bridge",
+   "gap": 1.6,
+   "tts": "Now you tell me. If the text says India is cutting tariffs on soybean oil and fruit, is seventeen per cent still worth it? Tell me in the comments. Especially if you think I'm wrong.",
+   "sub": "Now you tell me. If the text says India is cutting tariffs on soybean oil and fruit, is 17% still worth it? Tell me in the comments. Especially if you think I'm wrong."
+  }
+ ]
 }

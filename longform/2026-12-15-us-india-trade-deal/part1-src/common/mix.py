@@ -52,9 +52,9 @@ def style_at(t):
     for s in secs:
         if s['t0'] <= t < s['t1']: return s['style']
     return secs[-1]['style']
-silences = [(TL['title'][0], TL['title'][0] + .01)]
+silences = [(TL['title'][0], TL['title'][0] + .01)] if TL['title'] else []
 for L in TL['lines']:
-    if L['id'] in ('p1_05', 'p1_46', 'p2_30'): silences.append((L['t0'] - .7, L['t0'] + .15))
+    if L['id'] in ('p1_05', 'p1_46', 'p2_20', 'p2_33'): silences.append((L['t0'] - .7, L['t0'] + .15))
 def silent(t): return any(a <= t < b for a, b in silences)
 t = .45; bi = 0
 title0, title1 = TL['title'] if TL['title'] else (-9, -9)

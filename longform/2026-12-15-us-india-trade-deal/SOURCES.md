@@ -17,3 +17,12 @@
 | scotus | "A double rainbow arches over the U.S. Supreme Court building in Washington D.C." | NPS / Tom Engberg | Public domain | S2 |
 
 Not used (checked and rejected): Pranpur 12 (children on a bench — not weavers), JNPT dock photo (no port activity visible), goyal_tehan (replaced by Doral footage of Goyal). No CC BY-SA, NC/ND, broadcaster or unknown-licence material. No AI-generated images. Music: original synthesized score; voice: Kokoro bm_george (Apache 2.0). Fonts: Oswald, Inter Tight, IBM Plex Mono, Barlow Condensed, Source Serif 4 (OFL).
+
+## Part 2 additions
+| Asset | What / where / when | Author | Licence |
+|---|---|---|---|
+| loksabha | "Inside view of Lok Sabha chamber in New Parliament building", 27 May 2023 | PIB / Government of India | GODL-India |
+| parl_bldg | "Glimpses of the new Parliament Building, in New Delhi (2)", 27 May 2023 | PIB / Government of India | GODL-India |
+| winter23 | "PM addressing the media before the start of winter session of parliament, in New Delhi on December 04, 2023" | PIB / Prime Minister's Office | GODL-India |
+| kharge | "Mallikarjun Kharge and the Federal Republic of Germany's Minister of Education and Research", New Delhi, 31 May 2011 | PIB / Ministry of Labour | GODL-India |
+Part 2 also reuses: Doral 14 Dec 2026 video (White House, PD), G20 welcome ceremony (White House, PD), Pranpur, lungi, Tiruppur photos (CC BY), all credited above.
