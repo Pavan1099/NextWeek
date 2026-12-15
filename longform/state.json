@@ -2,7 +2,7 @@
   "cycles": [
     {
       "id": "2026-12-06-delimitation",
-      "topic": "Delimitation package: Constitution (132nd Amendment) Bill, Delimitation (Second) Bill, UT Laws (Amendment) Second Bill \u2014 Lok Sabha 543 to 824, women's reservation",
+      "topic": "Delimitation package: Constitution (132nd Amendment) Bill, Delimitation (Second) Bill, UT Laws (Amendment) Second Bill — Lok Sabha 543 to 824, women's reservation",
       "topic_request": null,
       "title": "India's Parliament Is Getting 281 New MPs. Who Asked?",
       "started": "2026-12-06",
@@ -64,6 +64,28 @@
       ],
       "published_url": "https://www.youtube.com/watch?v=x_PFEXzfJx8",
       "note": "Part 1 done 2026-12-14: 6:11 (371.1 s), CRF18 render (166.2 MB) re-encoded slow/animation CRF20 (95.9 MB = 91.4 MiB). Words spread inside line times (Whisper blocked). Part 2 (script-part2.json) is a DRAFT of ~590 words: expand to 720-1,000 words (5:00-7:30, total ~11.5-13 min) and re-verify per plan.md checklist (did the cabinet approve the Oct 7 commission on 14 Dec? second sources for the Iran quote, two-term limit, Feb 2026 Modi visit, 'six terms'; add India's stated position on Palestine for balance; any 14-16 Dec news). New helpers (knesset hemicycle by groups, revolvingDoor, podium, bar, line61, magnifier, fbig) are in part1-src/shots.js. Thumbnail options in plan.md. Part 2 done 2026-12-15 in the NEW Lemo-Opuscar Constructivist Montage style (kino-montage; Pavan's 2026-12-14 override): 5:52 (352.0 s), 1920x1080 24fps, CRF18 slow (56.2 MB). Script re-verified and expanded to ~790 words (cabinet approved Oct 7 inquiry unanimously 14 Dec; term-limit bill = 8 consecutive years cap, prelim reading 65-48 on 25 Nov; Netanyahu 19+ years; Modi Knesset address confirmed; India's two-state position added; 12 Dec protest). No photos/footage: shell cannot reach Commons/Archive/PIB; maps from Natural Earth. Source in part2-src/. 2026-12-15 publish FAILED at YouTube upload: final.mp4 (12:03.1, 1920x1080 30fps, 805 kbps video + 160 kbps AAC, 88.2 MB; Part 1 graded with brand/grade.txt, Part 2 ungraded because the grade turned its print red neon; two-pass slow/film at 836 kbps target) is on the media branch and in Drive (hydrate file from Drive upload run_d42a6044); thumbnail.jpg committed (58|vs 50 + NO MAJORITY?!); description with chapters in description.txt. Zapier youtube_upload_video returned 'This action has been throttled without retry' 3 times over ~8 min. Next run: Step 5 from the YouTube upload (re-upload final.mp4 raw URL to Drive for a fresh hydrate URL if needed), then thumbnail, log, published_url. Published 2026-12-15 by Pavan manually in YouTube Studio (Zapier upload kept returning 429), public, custom thumbnail set, not made for kids. Category came through as 28 (Science & Technology) and no tags; should be 25 News & Politics."
+    },
+    {
+      "id": "2026-12-15-us-india-trade-deal",
+      "topic": "US–India interim trade deal announced at the G20, Doral/Miami, 14 Dec 2026 (17% tariff; protected farm list; $500bn purchase intent; joint statement signed, agreement text unsigned and unpublished). OPINION: take the deal, but Parliament should read the text before the cabinet signs.",
+      "topic_request": "Pavan's live message 15 Dec 2026: 'use topic us india trade deal' (no MY TAKE line)",
+      "title": "17% Is a Good Deal for India. So Why Can't We Read It?",
+      "thesis": "India should take this deal, because 17% is a real win for millions of export jobs, but Parliament should see the full text before the cabinet signs, because we know what India protected, not what it gave, and its biggest promise is $500 billion.",
+      "started": "2026-12-15",
+      "styles": {
+        "S1 hook+thesis": "caption-news",
+        "S2 ch1 what happened": "news-package",
+        "S3 ch2 jobs case": "caption-news",
+        "S4 ch3 what India gave": "visual-investigation",
+        "P2 S5 ch4 $500bn": "dataviz (planned)",
+        "P2 S6 ch5 moving ground + case against": "visual-investigation (planned)",
+        "P2 S7 what next + verdict": "caption-news (planned)"
+      },
+      "parts_done": [
+        1
+      ],
+      "published_url": null,
+      "note": "Part 1 done 2026-12-15: 5:48 (348.4 s), 1920x1080 24fps HEVC CRF20 (76.1 MB), -14.0 LUFS. Built with the Lemo-Opuscar library (styles: S1 caption-news, S2 news-package, S3 caption-news, S4 visual-investigation) on a shared common layer (part1-src/common/common.js). Real footage: White House PD video of the Doral bilateral + joint-statement signing (14 Dec 2026), G20 Miami welcome ceremony (PD), VOA 2017, G7 Evian (PD); CC BY/GODL photos (Pranpur handloom, Tiruppur factory, dairy farmer, Greer, Ramesh). Whisper blocked (huggingface 403): subtitle chunks timed proportionally inside exact line times. Part 2 (script-part2.json) is a DRAFT of ~600 words: expand to 720-1,000 words (5:00-7:00; total 10:00-13:00) and re-check per its status field (published text? official 17%? Winter Session statement? SKM protests? $500bn wording). Planned Part 2 styles: S5 dataviz ($45bn vs $100bn/yr), S6 visual-investigation (moving ground + case against), S7 caption-news (what next + verdict + comment question). Reuse part1-src (common.js unchanged; no title card; lead 0.6). Thumbnail options in plan.md."
     }
   ]
 }

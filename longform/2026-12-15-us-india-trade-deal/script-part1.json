@@ -1,0 +1,389 @@
+{
+ "cycle": "2026-12-15-us-india-trade-deal",
+ "part": 1,
+ "voice": "bm_george",
+ "speed": 1.0,
+ "note": "tts = spoken text (numbers spelled out); sub = subtitle text (digits). kind: fact | opinion | joke | bridge. gap = silence after the line (s).",
+ "lines": [
+  {
+   "id": "p1_01",
+   "sec": "S1",
+   "kind": "fact",
+   "gap": 0.5,
+   "tts": "Fifty per cent.",
+   "sub": "50 per cent."
+  },
+  {
+   "id": "p1_02",
+   "sec": "S1",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "That was America's tariff on most Indian goods last year. Shirts, shrimp, carpets. An extra half of their value, just to get through the door.",
+   "sub": "That was America's tariff on most Indian goods last year. Shirts, shrimp, carpets. An extra half of their value, just to get through the door."
+  },
+  {
+   "id": "p1_03",
+   "sec": "S1",
+   "kind": "fact",
+   "gap": 0.6,
+   "tts": "On Monday, at the G twenty in Florida, India and the United States announced a deal. Our number is now set to be seventeen.",
+   "sub": "On Monday, at the G20 in Florida, India and the United States announced a deal. Our number is now set to be 17."
+  },
+  {
+   "id": "p1_04",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "So, is it a good deal? I think it probably is.",
+   "sub": "So, is it a good deal? I think it probably is."
+  },
+  {
+   "id": "p1_05",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.7,
+   "tts": "And I still don't think India should sign it yet.",
+   "sub": "And I still don't think India should sign it yet."
+  },
+  {
+   "id": "p1_06",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Here's my case in one line. Take the deal, but let Parliament read it first.",
+   "sub": "Here's my case in one line. Take the deal, but let Parliament read it first."
+  },
+  {
+   "id": "p1_07",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.5,
+   "tts": "Because right now we know what India protected. We don't know what India gave. And the biggest promise in it is five hundred billion dollars.",
+   "sub": "Because right now we know what India protected. We don't know what India gave. And the biggest promise in it is $500 billion."
+  },
+  {
+   "id": "p1_08",
+   "sec": "S1",
+   "kind": "bridge",
+   "gap": 0.6,
+   "tts": "First, how we got here. Then why seventeen is worth having. Then what's missing.",
+   "sub": "First, how we got here. Then why 17 is worth having. Then what's missing."
+  },
+  {
+   "id": "p1_09",
+   "sec": "S2",
+   "kind": "bridge",
+   "chapter": [
+    1,
+    "Seventeen is the latest number. Not the last."
+   ],
+   "gap": 0.4,
+   "tts": "Seventeen is the latest number. Not the last.",
+   "sub": "17 is the latest number. Not the last."
+  },
+  {
+   "id": "p1_10",
+   "sec": "S2",
+   "kind": "joke",
+   "gap": 0.3,
+   "tts": "Quick recap, because this tariff has had more plot twists than a daily soap.",
+   "sub": "Quick recap, because this tariff has had more plot twists than a daily soap."
+  },
+  {
+   "id": "p1_11",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Twenty twenty-five. Washington puts fifty per cent on most Indian goods. Half of that is a penalty for buying Russian oil.",
+   "sub": "2025. Washington puts 50% on most Indian goods. Half of that is a penalty for buying Russian oil."
+  },
+  {
+   "id": "p1_12",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "February twenty twenty-six. A framework deal. The rate drops to eighteen, the oil penalty goes, and according to the White House, India commits to stop buying Russian oil.",
+   "sub": "February 2026. A framework deal. The rate drops to 18, the oil penalty goes, and according to the White House, India commits to stop buying Russian oil."
+  },
+  {
+   "id": "p1_13",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Two weeks later, the US Supreme Court strikes down the whole reciprocal tariff system. The framework loses its floor.",
+   "sub": "Two weeks later, the US Supreme Court strikes down the whole reciprocal tariff system. The framework loses its floor."
+  },
+  {
+   "id": "p1_14",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "July. A new ten per cent tariff on sixty countries, India included, under a different law.",
+   "sub": "July. A new 10% tariff on 60 countries, India included, under a different law."
+  },
+  {
+   "id": "p1_15",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "November. Washington proposes up to twenty-five per cent on India, and says it could be seventeen if there's a deal.",
+   "sub": "November. Washington proposes up to 25% on India, and says it could be 17 if there's a deal."
+  },
+  {
+   "id": "p1_16",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.6,
+   "tts": "And on Monday, there's a deal. Seventeen it is.",
+   "sub": "And on Monday, there's a deal. 17 it is."
+  },
+  {
+   "id": "p1_17",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "What does India get? The commerce ministry says about thirty billion dollars of labour-heavy exports get better terms. Textiles, leather, gems and jewellery, toys.",
+   "sub": "What does India get? The commerce ministry says about $30 billion of labour-heavy exports get better terms. Textiles, leather, gems and jewellery, toys."
+  },
+  {
+   "id": "p1_18",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "What stays protected? Dairy, meat, poultry, G M food, maize, cereals, millets, ethanol and tobacco.",
+   "sub": "What stays protected? Dairy, meat, poultry, GM food, maize, cereals, millets, ethanol and tobacco."
+  },
+  {
+   "id": "p1_19",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.5,
+   "tts": "And what does India promise? To buy five hundred billion dollars of American goods over five years. Energy, aircraft, chips, coal.",
+   "sub": "And what does India promise? To buy $500 billion of American goods over five years. Energy, aircraft, chips, coal."
+  },
+  {
+   "id": "p1_20",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Now the part that didn't make the headlines. What got signed on Monday was a joint statement. The deal itself isn't signed yet, and its final text hasn't been published.",
+   "sub": "Now the part that didn't make the headlines. What got signed on Monday was a joint statement. The deal itself isn't signed yet, and its final text hasn't been published."
+  },
+  {
+   "id": "p1_21",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.8,
+   "tts": "The government's own word is substantial conclusion. Officials say the lawyers on both sides still need two to three months with it.",
+   "sub": "The government's own word is \"substantial conclusion\". Officials say the lawyers on both sides still need 2 to 3 months with it."
+  },
+  {
+   "id": "p1_22",
+   "sec": "S3",
+   "kind": "bridge",
+   "chapter": [
+    2,
+    "Seventeen per cent is a real win for real jobs."
+   ],
+   "gap": 0.4,
+   "tts": "Seventeen per cent is a real win for real jobs.",
+   "sub": "17% is a real win for real jobs."
+  },
+  {
+   "id": "p1_23",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Let me start with what's good, because a lot of it is.",
+   "sub": "Let me start with what's good, because a lot of it is."
+  },
+  {
+   "id": "p1_24",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "In trade, you don't need a low tariff. You need a lower tariff than the other guy.",
+   "sub": "In trade, you don't need a low tariff. You need a lower tariff than the other guy."
+  },
+  {
+   "id": "p1_25",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.5,
+   "tts": "Under this deal, India is set at seventeen. Bangladesh and Indonesia, eighteen. Vietnam and China, twenty.",
+   "sub": "Under this deal, India is set at 17. Bangladesh and Indonesia, 18. Vietnam and China, 20."
+  },
+  {
+   "id": "p1_26",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "One point, three points. Sounds like nothing. But in garments, margins are thin, and a gap of a few points is often the difference between getting the order and watching it go to Dhaka.",
+   "sub": "One point, three points. Sounds like nothing. But in garments, margins are thin, and a gap of a few points is often the difference between getting the order and watching it go to Dhaka."
+  },
+  {
+   "id": "p1_27",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.6,
+   "tts": "The man who runs the Tiruppur Exporters' Association put it in five words. Tiruppur is going to flourish.",
+   "sub": "The head of the Tiruppur Exporters' Association put it in five words: \"Tiruppur is going to flourish.\""
+  },
+  {
+   "id": "p1_28",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "And look at who works in these industries. Textiles, leather, carpets, shrimp, gem polishing. These aren't boardroom jobs. They're the jobs India most needs more of.",
+   "sub": "And look at who works in these industries. Textiles, leather, carpets, shrimp, gem polishing. These aren't boardroom jobs. They're the jobs India most needs more of."
+  },
+  {
+   "id": "p1_29",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "There's a quieter win too. For more than a year, an exporter couldn't price a contract six months out, because nobody knew what the tariff would be. A deal buys predictability.",
+   "sub": "There's a quieter win too. For more than a year, an exporter couldn't price a contract six months out, because nobody knew what the tariff would be. A deal buys predictability."
+  },
+  {
+   "id": "p1_30",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "The exporters' federation, FIEO, called it a major confidence booster. For once, I think the press release is right.",
+   "sub": "The exporters' federation, FIEO, called it \"a major confidence booster\". For once, I think the press release is right."
+  },
+  {
+   "id": "p1_31",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "So, should India take seventeen? Yes. Easily.",
+   "sub": "So, should India take 17? Yes. Easily."
+  },
+  {
+   "id": "p1_32",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.9,
+   "tts": "But taking a deal and signing it blind are not the same thing.",
+   "sub": "But taking a deal and signing it blind are not the same thing."
+  },
+  {
+   "id": "p1_33",
+   "sec": "S4",
+   "kind": "bridge",
+   "chapter": [
+    3,
+    "We know what India protected. Not what it gave."
+   ],
+   "gap": 0.4,
+   "tts": "We know what India protected. Not what it gave.",
+   "sub": "We know what India protected. Not what it gave."
+  },
+  {
+   "id": "p1_34",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Here's my problem. Read the government's own statement on this deal.",
+   "sub": "Here's my problem. Read the government's own statement on this deal."
+  },
+  {
+   "id": "p1_35",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "It tells you, in detail, what India protected. Dairy. Poultry. G M food. Maize. It's a long, reassuring list.",
+   "sub": "It tells you, in detail, what India protected. Dairy. Poultry. GM food. Maize. It's a long, reassuring list."
+  },
+  {
+   "id": "p1_36",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "Now look for the other list. The American goods that will now come in cheaper. It isn't there.",
+   "sub": "Now look for the other list. The American goods that will now come in cheaper. It isn't there."
+  },
+  {
+   "id": "p1_37",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "The American side is less shy. The US trade representative, Jamieson Greer, says India will eliminate or reduce tariffs on all US industrial goods and a wide range of US food and agricultural products.",
+   "sub": "The American side is less shy. US Trade Representative Jamieson Greer: India will \"eliminate or reduce tariffs on all US industrial goods and a wide range of US food and agricultural products.\""
+  },
+  {
+   "id": "p1_38",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "In February, that wide range had names. Distillers' grains and red sorghum for animal feed, tree nuts, fruit, soybean oil, wine and spirits.",
+   "sub": "In February, that wide range had names. Distillers' grains and red sorghum for animal feed, tree nuts, fruit, soybean oil, wine and spirits."
+  },
+  {
+   "id": "p1_39",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "Is that list still in the deal? Longer now? Shorter? We don't know.",
+   "sub": "Is that list still in the deal? Longer now? Shorter? We don't know."
+  },
+  {
+   "id": "p1_40",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Congress's Jairam Ramesh asked exactly that, and called the deal high on intent, opaque in content.",
+   "sub": "Congress's Jairam Ramesh asked exactly that, and called the deal \"high on intent, opaque in content\"."
+  },
+  {
+   "id": "p1_41",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "The government's answer: farmers are protected. Piyush Goyal says dairy is off the table, and that none of India's recent trade deals gave anything away on dairy.",
+   "sub": "The government's answer: farmers are protected. Piyush Goyal says \"dairy is off the table\", and that none of India's recent trade deals gave anything away on dairy."
+  },
+  {
+   "id": "p1_42",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "And on dairy, I believe him.",
+   "sub": "And on dairy, I believe him."
+  },
+  {
+   "id": "p1_43",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "But dairy isn't the only farm in India. Soybeans are on the protected list. Soybean oil was on February's concession list. Ask a soybean farmer in Madhya Pradesh whether those are two different markets.",
+   "sub": "But dairy isn't the only farm in India. Soybeans are on the protected list. Soybean oil was on February's concession list. Ask a soybean farmer in Madhya Pradesh whether those are two different markets."
+  },
+  {
+   "id": "p1_44",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "The farmers' coalition, the Samyukt Kisan Morcha, has already called protests, and asked for the draft to be placed before Parliament.",
+   "sub": "The farmers' coalition Samyukt Kisan Morcha has already called protests, and asked for the draft to be placed before Parliament."
+  },
+  {
+   "id": "p1_45",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "You can think their slogans are overheated, and I do, and still agree with the request. I do that too.",
+   "sub": "You can think their slogans are overheated, and I do, and still agree with the request. I do that too."
+  },
+  {
+   "id": "p1_46",
+   "sec": "S4",
+   "kind": "bridge",
+   "gap": 1.2,
+   "tts": "Because there's a second thing we can't read. It's one number. Five hundred billion dollars. That's part two.",
+   "sub": "Because there's a second thing we can't read. It's one number. $500 billion. That's Part 2."
+  }
+ ]
+}

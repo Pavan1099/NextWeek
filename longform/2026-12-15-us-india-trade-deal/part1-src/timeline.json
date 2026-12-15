@@ -1,0 +1,1170 @@
+{
+ "dur": 348.426,
+ "title": [
+  6.218,
+  9.818
+ ],
+ "sections": [
+  {
+   "id": "S1",
+   "style": "caption-news",
+   "t0": 0.0,
+   "t1": 52.111
+  },
+  {
+   "id": "S2",
+   "style": "news-package",
+   "t0": 52.111,
+   "t1": 156.052
+  },
+  {
+   "id": "S3",
+   "style": "caption-news",
+   "t0": 156.052,
+   "t1": 236.032
+  },
+  {
+   "id": "S4",
+   "style": "visual-investigation",
+   "t0": 236.032,
+   "t1": 348.426
+  }
+ ],
+ "lines": [
+  {
+   "id": "p1_01",
+   "wav": "p1_01",
+   "off": 0.0,
+   "dur": 1.368,
+   "t0": 0.45,
+   "t1": 1.818,
+   "sec": "S1",
+   "kind": "fact",
+   "sub": "50 per cent.",
+   "chunks": [
+    {
+     "t0": 0.45,
+     "t1": 1.818,
+     "text": "50 per cent."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p1_02a",
+   "wav": "p1_02",
+   "off": 0.0,
+   "dur": 3.65,
+   "t0": 2.318,
+   "t1": 5.968,
+   "sec": "S1",
+   "kind": "fact",
+   "sub": "That was America's tariff on most Indian goods last year.",
+   "chunks": [
+    {
+     "t0": 2.318,
+     "t1": 5.968,
+     "text": "That was America's tariff on most Indian goods last year."
+    }
+   ],
+   "gap": 0.25
+  },
+  {
+   "id": "p1_02b",
+   "wav": "p1_02",
+   "off": 3.88,
+   "dur": 5.3500000000000005,
+   "t0": 9.968,
+   "t1": 15.318,
+   "sec": "S1",
+   "kind": "fact",
+   "sub": "Shirts, shrimp, carpets. An extra half of their value, just to get through the door.",
+   "chunks": [
+    {
+     "t0": 9.968,
+     "t1": 14.222,
+     "text": "Shirts, shrimp, carpets. An extra half of their value, just to get"
+    },
+    {
+     "t0": 14.222,
+     "t1": 15.318,
+     "text": "through the door."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_03",
+   "wav": "p1_03",
+   "off": 0.0,
+   "dur": 8.709,
+   "t0": 15.618,
+   "t1": 24.327,
+   "sec": "S1",
+   "kind": "fact",
+   "sub": "On Monday, at the G20 in Florida, India and the United States announced a deal. Our number is now set to be 17.",
+   "chunks": [
+    {
+     "t0": 15.618,
+     "t1": 20.448,
+     "text": "On Monday, at the G20 in Florida, India and the United States"
+    },
+    {
+     "t0": 20.448,
+     "t1": 24.327,
+     "text": "announced a deal. Our number is now set to be 17."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_04",
+   "wav": "p1_04",
+   "off": 0.0,
+   "dur": 3.127,
+   "t0": 24.927,
+   "t1": 28.054,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "So, is it a good deal? I think it probably is.",
+   "chunks": [
+    {
+     "t0": 24.927,
+     "t1": 28.054,
+     "text": "So, is it a good deal? I think it probably is."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_05",
+   "wav": "p1_05",
+   "off": 0.0,
+   "dur": 3.14,
+   "t0": 28.454,
+   "t1": 31.594,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "And I still don't think India should sign it yet.",
+   "chunks": [
+    {
+     "t0": 28.454,
+     "t1": 31.594,
+     "text": "And I still don't think India should sign it yet."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "id": "p1_06",
+   "wav": "p1_06",
+   "off": 0.0,
+   "dur": 5.094,
+   "t0": 32.294,
+   "t1": 37.388,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "Here's my case in one line. Take the deal, but let Parliament read it first.",
+   "chunks": [
+    {
+     "t0": 32.294,
+     "t1": 37.388,
+     "text": "Here's my case in one line. Take the deal, but let Parliament read it first."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_07",
+   "wav": "p1_07",
+   "off": 0.0,
+   "dur": 8.727,
+   "t0": 37.688,
+   "t1": 46.415,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "Because right now we know what India protected. We don't know what India gave. And the biggest promise in it is $500 billion.",
+   "chunks": [
+    {
+     "t0": 37.688,
+     "t1": 41.023,
+     "text": "Because right now we know what India protected."
+    },
+    {
+     "t0": 41.023,
+     "t1": 43.151,
+     "text": "We don't know what India gave."
+    },
+    {
+     "t0": 43.151,
+     "t1": 46.415,
+     "text": "And the biggest promise in it is $500 billion."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p1_08",
+   "wav": "p1_08",
+   "off": 0.0,
+   "dur": 4.946,
+   "t0": 46.915,
+   "t1": 51.861,
+   "sec": "S1",
+   "kind": "bridge",
+   "sub": "First, how we got here. Then why 17 is worth having. Then what's missing.",
+   "chunks": [
+    {
+     "t0": 46.915,
+     "t1": 50.487,
+     "text": "First, how we got here. Then why 17 is worth having."
+    },
+    {
+     "t0": 50.487,
+     "t1": 51.861,
+     "text": "Then what's missing."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_09",
+   "wav": "p1_09",
+   "off": 0.0,
+   "dur": 3.345,
+   "t0": 52.461,
+   "t1": 55.806,
+   "sec": "S2",
+   "kind": "bridge",
+   "sub": "17 is the latest number. Not the last.",
+   "chunks": [
+    {
+     "t0": 52.461,
+     "t1": 55.806,
+     "text": "17 is the latest number. Not the last."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    1,
+    "Seventeen is the latest number. Not the last."
+   ]
+  },
+  {
+   "id": "p1_10",
+   "wav": "p1_10",
+   "off": 0.0,
+   "dur": 4.766,
+   "t0": 56.206,
+   "t1": 60.972,
+   "sec": "S2",
+   "kind": "joke",
+   "sub": "Quick recap, because this tariff has had more plot twists than a daily soap.",
+   "chunks": [
+    {
+     "t0": 56.206,
+     "t1": 60.972,
+     "text": "Quick recap, because this tariff has had more plot twists than a daily soap."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_11",
+   "wav": "p1_11",
+   "off": 0.0,
+   "dur": 8.264,
+   "t0": 61.272,
+   "t1": 69.536,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "2025. Washington puts 50% on most Indian goods. Half of that is a penalty for buying Russian oil.",
+   "chunks": [
+    {
+     "t0": 61.272,
+     "t1": 65.318,
+     "text": "2025. Washington puts 50% on most Indian goods."
+    },
+    {
+     "t0": 65.318,
+     "t1": 69.536,
+     "text": "Half of that is a penalty for buying Russian oil."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_12",
+   "wav": "p1_12",
+   "off": 0.0,
+   "dur": 11.185,
+   "t0": 69.836,
+   "t1": 81.021,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "February 2026. A framework deal. The rate drops to 18, the oil penalty goes, and according to the White House, India commits to stop buying Russian oil.",
+   "chunks": [
+    {
+     "t0": 69.836,
+     "t1": 72.222,
+     "text": "February 2026. A framework deal."
+    },
+    {
+     "t0": 72.222,
+     "t1": 76.994,
+     "text": "The rate drops to 18, the oil penalty goes, and according to the"
+    },
+    {
+     "t0": 76.994,
+     "t1": 81.021,
+     "text": "White House, India commits to stop buying Russian oil."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_13",
+   "wav": "p1_13",
+   "off": 0.0,
+   "dur": 7.755,
+   "t0": 81.321,
+   "t1": 89.076,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "Two weeks later, the US Supreme Court strikes down the whole reciprocal tariff system. The framework loses its floor.",
+   "chunks": [
+    {
+     "t0": 81.321,
+     "t1": 85.332,
+     "text": "Two weeks later, the US Supreme Court strikes down the whole"
+    },
+    {
+     "t0": 85.332,
+     "t1": 89.076,
+     "text": "reciprocal tariff system. The framework loses its floor."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_14",
+   "wav": "p1_14",
+   "off": 0.0,
+   "dur": 6.472,
+   "t0": 89.376,
+   "t1": 95.848,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "July. A new 10% tariff on 60 countries, India included, under a different law.",
+   "chunks": [
+    {
+     "t0": 89.376,
+     "t1": 95.848,
+     "text": "July. A new 10% tariff on 60 countries, India included, under a different law."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_15",
+   "wav": "p1_15",
+   "off": 0.0,
+   "dur": 7.697,
+   "t0": 96.148,
+   "t1": 103.845,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "November. Washington proposes up to 25% on India, and says it could be 17 if there's a deal.",
+   "chunks": [
+    {
+     "t0": 96.148,
+     "t1": 101.308,
+     "text": "November. Washington proposes up to 25% on India, and says it"
+    },
+    {
+     "t0": 101.308,
+     "t1": 103.845,
+     "text": "could be 17 if there's a deal."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_16",
+   "wav": "p1_16",
+   "off": 0.0,
+   "dur": 3.341,
+   "t0": 104.145,
+   "t1": 107.486,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "And on Monday, there's a deal. 17 it is.",
+   "chunks": [
+    {
+     "t0": 104.145,
+     "t1": 107.486,
+     "text": "And on Monday, there's a deal. 17 it is."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_17",
+   "wav": "p1_17",
+   "off": 0.0,
+   "dur": 11.049,
+   "t0": 108.086,
+   "t1": 119.135,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "What does India get? The commerce ministry says about $30 billion of labour-heavy exports get better terms. Textiles, leather, gems and jewellery, toys.",
+   "chunks": [
+    {
+     "t0": 108.086,
+     "t1": 112.874,
+     "text": "What does India get? The commerce ministry says about $30 billion"
+    },
+    {
+     "t0": 112.874,
+     "t1": 115.894,
+     "text": "of labour-heavy exports get better terms."
+    },
+    {
+     "t0": 115.894,
+     "t1": 119.135,
+     "text": "Textiles, leather, gems and jewellery, toys."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_18",
+   "wav": "p1_18",
+   "off": 0.0,
+   "dur": 7.25,
+   "t0": 119.435,
+   "t1": 126.685,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "What stays protected? Dairy, meat, poultry, GM food, maize, cereals, millets, ethanol and tobacco.",
+   "chunks": [
+    {
+     "t0": 119.435,
+     "t1": 123.845,
+     "text": "What stays protected? Dairy, meat, poultry, GM food, maize,"
+    },
+    {
+     "t0": 123.845,
+     "t1": 126.685,
+     "text": "cereals, millets, ethanol and tobacco."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_19",
+   "wav": "p1_19",
+   "off": 0.0,
+   "dur": 8.945,
+   "t0": 126.985,
+   "t1": 135.93,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "And what does India promise? To buy $500 billion of American goods over five years. Energy, aircraft, chips, coal.",
+   "chunks": [
+    {
+     "t0": 126.985,
+     "t1": 132.21,
+     "text": "And what does India promise? To buy $500 billion of American goods"
+    },
+    {
+     "t0": 132.21,
+     "t1": 135.93,
+     "text": "over five years. Energy, aircraft, chips, coal."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p1_20",
+   "wav": "p1_20",
+   "off": 0.0,
+   "dur": 10.55,
+   "t0": 136.43,
+   "t1": 146.98,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "Now the part that didn't make the headlines. What got signed on Monday was a joint statement. The deal itself isn't signed yet, and its final text hasn't been published.",
+   "chunks": [
+    {
+     "t0": 136.43,
+     "t1": 139.21,
+     "text": "Now the part that didn't make the headlines."
+    },
+    {
+     "t0": 139.21,
+     "t1": 142.242,
+     "text": "What got signed on Monday was a joint statement."
+    },
+    {
+     "t0": 142.242,
+     "t1": 146.98,
+     "text": "The deal itself isn't signed yet, and its final text hasn't been published."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_21",
+   "wav": "p1_21",
+   "off": 0.0,
+   "dur": 8.322,
+   "t0": 147.28,
+   "t1": 155.602,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "The government's own word is \"substantial conclusion\". Officials say the lawyers on both sides still need 2 to 3 months with it.",
+   "chunks": [
+    {
+     "t0": 147.28,
+     "t1": 150.818,
+     "text": "The government's own word is \"substantial conclusion\"."
+    },
+    {
+     "t0": 150.818,
+     "t1": 155.602,
+     "text": "Officials say the lawyers on both sides still need 2 to 3 months with it."
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "id": "p1_22",
+   "wav": "p1_22",
+   "off": 0.0,
+   "dur": 3.619,
+   "t0": 156.402,
+   "t1": 160.021,
+   "sec": "S3",
+   "kind": "bridge",
+   "sub": "17% is a real win for real jobs.",
+   "chunks": [
+    {
+     "t0": 156.402,
+     "t1": 160.021,
+     "text": "17% is a real win for real jobs."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    2,
+    "Seventeen per cent is a real win for real jobs."
+   ]
+  },
+  {
+   "id": "p1_23",
+   "wav": "p1_23",
+   "off": 0.0,
+   "dur": 3.169,
+   "t0": 160.421,
+   "t1": 163.59,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "Let me start with what's good, because a lot of it is.",
+   "chunks": [
+    {
+     "t0": 160.421,
+     "t1": 163.59,
+     "text": "Let me start with what's good, because a lot of it is."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_24",
+   "wav": "p1_24",
+   "off": 0.0,
+   "dur": 5.08,
+   "t0": 163.89,
+   "t1": 168.97,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "In trade, you don't need a low tariff. You need a lower tariff than the other guy.",
+   "chunks": [
+    {
+     "t0": 163.89,
+     "t1": 166.273,
+     "text": "In trade, you don't need a low tariff."
+    },
+    {
+     "t0": 166.273,
+     "t1": 168.97,
+     "text": "You need a lower tariff than the other guy."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_25",
+   "wav": "p1_25",
+   "off": 0.0,
+   "dur": 7.755,
+   "t0": 169.37,
+   "t1": 177.125,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "Under this deal, India is set at 17. Bangladesh and Indonesia, 18. Vietnam and China, 20.",
+   "chunks": [
+    {
+     "t0": 169.37,
+     "t1": 172.543,
+     "text": "Under this deal, India is set at 17."
+    },
+    {
+     "t0": 172.543,
+     "t1": 177.125,
+     "text": "Bangladesh and Indonesia, 18. Vietnam and China, 20."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p1_26",
+   "wav": "p1_26",
+   "off": 0.0,
+   "dur": 11.595,
+   "t0": 177.625,
+   "t1": 189.22,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "One point, three points. Sounds like nothing. But in garments, margins are thin, and a gap of a few points is often the difference between getting the order and watching it go to Dhaka.",
+   "chunks": [
+    {
+     "t0": 177.625,
+     "t1": 180.476,
+     "text": "One point, three points. Sounds like nothing."
+    },
+    {
+     "t0": 180.476,
+     "t1": 184.468,
+     "text": "But in garments, margins are thin, and a gap of a few points is"
+    },
+    {
+     "t0": 184.468,
+     "t1": 189.22,
+     "text": "often the difference between getting the order and watching it go to Dhaka."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_27",
+   "wav": "p1_27",
+   "off": 0.0,
+   "dur": 7.506,
+   "t0": 189.52,
+   "t1": 197.026,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "The head of the Tiruppur Exporters' Association put it in five words: \"Tiruppur is going to flourish.\"",
+   "chunks": [
+    {
+     "t0": 189.52,
+     "t1": 194.128,
+     "text": "The head of the Tiruppur Exporters' Association put it in five"
+    },
+    {
+     "t0": 194.128,
+     "t1": 197.026,
+     "text": "words: \"Tiruppur is going to flourish.\""
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_28",
+   "wav": "p1_28",
+   "off": 0.0,
+   "dur": 10.495,
+   "t0": 197.626,
+   "t1": 208.121,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "And look at who works in these industries. Textiles, leather, carpets, shrimp, gem polishing. These aren't boardroom jobs. They're the jobs India most needs more of.",
+   "chunks": [
+    {
+     "t0": 197.626,
+     "t1": 200.33,
+     "text": "And look at who works in these industries."
+    },
+    {
+     "t0": 200.33,
+     "t1": 203.55,
+     "text": "Textiles, leather, carpets, shrimp, gem polishing."
+    },
+    {
+     "t0": 203.55,
+     "t1": 208.121,
+     "text": "These aren't boardroom jobs. They're the jobs India most needs more of."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_29",
+   "wav": "p1_29",
+   "off": 0.0,
+   "dur": 10.871,
+   "t0": 208.421,
+   "t1": 219.292,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "There's a quieter win too. For more than a year, an exporter couldn't price a contract six months out, because nobody knew what the tariff would be. A deal buys predictability.",
+   "chunks": [
+    {
+     "t0": 208.421,
+     "t1": 212.17,
+     "text": "There's a quieter win too. For more than a year, an exporter"
+    },
+    {
+     "t0": 212.17,
+     "t1": 216.293,
+     "text": "couldn't price a contract six months out, because nobody knew what"
+    },
+    {
+     "t0": 216.293,
+     "t1": 219.292,
+     "text": "the tariff would be. A deal buys predictability."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_30",
+   "wav": "p1_30",
+   "off": 0.0,
+   "dur": 7.52,
+   "t0": 219.592,
+   "t1": 227.112,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "The exporters' federation, FIEO, called it \"a major confidence booster\". For once, I think the press release is right.",
+   "chunks": [
+    {
+     "t0": 219.592,
+     "t1": 223.577,
+     "text": "The exporters' federation, FIEO, called it \"a major confidence"
+    },
+    {
+     "t0": 223.577,
+     "t1": 227.112,
+     "text": "booster\". For once, I think the press release is right."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_31",
+   "wav": "p1_31",
+   "off": 0.0,
+   "dur": 3.547,
+   "t0": 227.512,
+   "t1": 231.059,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "So, should India take 17? Yes. Easily.",
+   "chunks": [
+    {
+     "t0": 227.512,
+     "t1": 231.059,
+     "text": "So, should India take 17? Yes. Easily."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_32",
+   "wav": "p1_32",
+   "off": 0.0,
+   "dur": 4.023,
+   "t0": 231.459,
+   "t1": 235.482,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "But taking a deal and signing it blind are not the same thing.",
+   "chunks": [
+    {
+     "t0": 231.459,
+     "t1": 235.482,
+     "text": "But taking a deal and signing it blind are not the same thing."
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "id": "p1_33",
+   "wav": "p1_33",
+   "off": 0.0,
+   "dur": 3.28,
+   "t0": 236.382,
+   "t1": 239.662,
+   "sec": "S4",
+   "kind": "bridge",
+   "sub": "We know what India protected. Not what it gave.",
+   "chunks": [
+    {
+     "t0": 236.382,
+     "t1": 239.662,
+     "text": "We know what India protected. Not what it gave."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    3,
+    "We know what India protected. Not what it gave."
+   ]
+  },
+  {
+   "id": "p1_34",
+   "wav": "p1_34",
+   "off": 0.0,
+   "dur": 4.342,
+   "t0": 240.062,
+   "t1": 244.404,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "Here's my problem. Read the government's own statement on this deal.",
+   "chunks": [
+    {
+     "t0": 240.062,
+     "t1": 244.404,
+     "text": "Here's my problem. Read the government's own statement on this deal."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_35",
+   "wav": "p1_35",
+   "off": 0.0,
+   "dur": 8.203,
+   "t0": 244.704,
+   "t1": 252.907,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "It tells you, in detail, what India protected. Dairy. Poultry. GM food. Maize. It's a long, reassuring list.",
+   "chunks": [
+    {
+     "t0": 244.704,
+     "t1": 248.264,
+     "text": "It tells you, in detail, what India protected."
+    },
+    {
+     "t0": 248.264,
+     "t1": 250.663,
+     "text": "Dairy. Poultry. GM food. Maize."
+    },
+    {
+     "t0": 250.663,
+     "t1": 252.907,
+     "text": "It's a long, reassuring list."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_36",
+   "wav": "p1_36",
+   "off": 0.0,
+   "dur": 5.692,
+   "t0": 253.207,
+   "t1": 258.899,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "Now look for the other list. The American goods that will now come in cheaper. It isn't there.",
+   "chunks": [
+    {
+     "t0": 253.207,
+     "t1": 257.246,
+     "text": "Now look for the other list. The American goods that will now come"
+    },
+    {
+     "t0": 257.246,
+     "t1": 258.899,
+     "text": "in cheaper. It isn't there."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_37",
+   "wav": "p1_37",
+   "off": 0.0,
+   "dur": 15.066,
+   "t0": 259.499,
+   "t1": 274.565,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "The American side is less shy. US Trade Representative Jamieson Greer: India will \"eliminate or reduce tariffs on all US industrial goods and a wide range of US food and agricultural products.\"",
+   "chunks": [
+    {
+     "t0": 259.499,
+     "t1": 261.878,
+     "text": "The American side is less shy."
+    },
+    {
+     "t0": 261.878,
+     "t1": 264.97,
+     "text": "US Trade Representative Jamieson Greer:"
+    },
+    {
+     "t0": 264.97,
+     "t1": 270.204,
+     "text": "India will \"eliminate or reduce tariffs on all US industrial goods"
+    },
+    {
+     "t0": 270.204,
+     "t1": 274.565,
+     "text": "and a wide range of US food and agricultural products.\""
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_38",
+   "wav": "p1_38",
+   "off": 0.0,
+   "dur": 9.853,
+   "t0": 274.865,
+   "t1": 284.718,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "In February, that wide range had names. Distillers' grains and red sorghum for animal feed, tree nuts, fruit, soybean oil, wine and spirits.",
+   "chunks": [
+    {
+     "t0": 274.865,
+     "t1": 277.65,
+     "text": "In February, that wide range had names."
+    },
+    {
+     "t0": 277.65,
+     "t1": 282.076,
+     "text": "Distillers' grains and red sorghum for animal feed, tree nuts,"
+    },
+    {
+     "t0": 282.076,
+     "t1": 284.718,
+     "text": "fruit, soybean oil, wine and spirits."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_39",
+   "wav": "p1_39",
+   "off": 0.0,
+   "dur": 4.164,
+   "t0": 285.018,
+   "t1": 289.182,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "Is that list still in the deal? Longer now? Shorter? We don't know.",
+   "chunks": [
+    {
+     "t0": 285.018,
+     "t1": 286.974,
+     "text": "Is that list still in the deal?"
+    },
+    {
+     "t0": 286.974,
+     "t1": 289.182,
+     "text": "Longer now? Shorter? We don't know."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_40",
+   "wav": "p1_40",
+   "off": 0.0,
+   "dur": 6.882,
+   "t0": 289.782,
+   "t1": 296.664,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "Congress's Jairam Ramesh asked exactly that, and called the deal \"high on intent, opaque in content\".",
+   "chunks": [
+    {
+     "t0": 289.782,
+     "t1": 294.186,
+     "text": "Congress's Jairam Ramesh asked exactly that, and called the deal"
+    },
+    {
+     "t0": 294.186,
+     "t1": 296.664,
+     "text": "\"high on intent, opaque in content\"."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_41",
+   "wav": "p1_41",
+   "off": 0.0,
+   "dur": 10.613,
+   "t0": 296.964,
+   "t1": 307.577,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "The government's answer: farmers are protected. Piyush Goyal says \"dairy is off the table\", and that none of India's recent trade deals gave anything away on dairy.",
+   "chunks": [
+    {
+     "t0": 296.964,
+     "t1": 300.043,
+     "text": "The government's answer: farmers are protected."
+    },
+    {
+     "t0": 300.043,
+     "t1": 303.974,
+     "text": "Piyush Goyal says \"dairy is off the table\", and that none of"
+    },
+    {
+     "t0": 303.974,
+     "t1": 307.577,
+     "text": "India's recent trade deals gave anything away on dairy."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_42",
+   "wav": "p1_42",
+   "off": 0.0,
+   "dur": 2.126,
+   "t0": 307.877,
+   "t1": 310.003,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "And on dairy, I believe him.",
+   "chunks": [
+    {
+     "t0": 307.877,
+     "t1": 310.003,
+     "text": "And on dairy, I believe him."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_43",
+   "wav": "p1_43",
+   "off": 0.0,
+   "dur": 13.35,
+   "t0": 310.403,
+   "t1": 323.753,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "But dairy isn't the only farm in India. Soybeans are on the protected list. Soybean oil was on February's concession list. Ask a soybean farmer in Madhya Pradesh whether those are two different markets.",
+   "chunks": [
+    {
+     "t0": 310.403,
+     "t1": 313.033,
+     "text": "But dairy isn't the only farm in India."
+    },
+    {
+     "t0": 313.033,
+     "t1": 315.392,
+     "text": "Soybeans are on the protected list."
+    },
+    {
+     "t0": 315.392,
+     "t1": 318.494,
+     "text": "Soybean oil was on February's concession list."
+    },
+    {
+     "t0": 318.494,
+     "t1": 322.539,
+     "text": "Ask a soybean farmer in Madhya Pradesh whether those are two"
+    },
+    {
+     "t0": 322.539,
+     "t1": 323.753,
+     "text": "different markets."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_44",
+   "wav": "p1_44",
+   "off": 0.0,
+   "dur": 8.471,
+   "t0": 324.053,
+   "t1": 332.524,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "The farmers' coalition Samyukt Kisan Morcha has already called protests, and asked for the draft to be placed before Parliament.",
+   "chunks": [
+    {
+     "t0": 324.053,
+     "t1": 328.188,
+     "text": "The farmers' coalition Samyukt Kisan Morcha has already called"
+    },
+    {
+     "t0": 328.188,
+     "t1": 332.524,
+     "text": "protests, and asked for the draft to be placed before Parliament."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_45",
+   "wav": "p1_45",
+   "off": 0.0,
+   "dur": 6.558,
+   "t0": 332.824,
+   "t1": 339.382,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "You can think their slogans are overheated, and I do, and still agree with the request. I do that too.",
+   "chunks": [
+    {
+     "t0": 332.824,
+     "t1": 336.915,
+     "text": "You can think their slogans are overheated, and I do, and still"
+    },
+    {
+     "t0": 336.915,
+     "t1": 339.382,
+     "text": "agree with the request. I do that too."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_46",
+   "wav": "p1_46",
+   "off": 0.0,
+   "dur": 6.644,
+   "t0": 339.982,
+   "t1": 346.626,
+   "sec": "S4",
+   "kind": "bridge",
+   "sub": "Because there's a second thing we can't read. It's one number. $500 billion. That's Part 2.",
+   "chunks": [
+    {
+     "t0": 339.982,
+     "t1": 343.304,
+     "text": "Because there's a second thing we can't read."
+    },
+    {
+     "t0": 343.304,
+     "t1": 346.626,
+     "text": "It's one number. $500 billion. That's Part 2."
+    }
+   ],
+   "gap": 1.2
+  }
+ ]
+}
