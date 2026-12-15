@@ -29,6 +29,43 @@ const shadowAll = (g) => g.traverse((o) => { if (o.isMesh) { o.castShadow = true
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const lerp = (a, b, k) => a + (b - a) * k;
 
+// ---------- continuous limbs: a tube swept through joint points (radius and colour vary along it) ----------
+// update(points) is called every frame with the joint positions in the parent's space, so a limb bends smoothly at
+// the elbow/knee and grows out of the body with no seam (start the first point inside the body).
+class Sweep {
+  constructor(parent, radiusFn, colorFn, n = 28, m = 18, matOpts = {}) {
+    this.n = n; this.m = m; this.rf = radiusFn;
+    const g = new THREE.BufferGeometry(); const N = (n + 1) * (m + 1);
+    g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(N * 3), 3)); g.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(N * 3), 3));
+    const col = new Float32Array(N * 3); const c = new THREE.Color();
+    for (let i = 0; i <= n; i++) { c.set(colorFn(i / n)); for (let j = 0; j <= m; j++) { const k = (i * (m + 1) + j) * 3; col[k] = c.r; col[k + 1] = c.g; col[k + 2] = c.b; } }
+    g.setAttribute('color', new THREE.BufferAttribute(col, 3));
+    const idx = []; for (let i = 0; i < n; i++) for (let j = 0; j < m; j++) { const a = i * (m + 1) + j, b = a + m + 1; idx.push(a, a + 1, b, b, a + 1, b + 1); }
+    g.setIndex(idx);
+    this.mesh = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: '#FFFFFF', vertexColors: true, roughness: 0.66, side: THREE.DoubleSide, ...matOpts }));
+    this.mesh.castShadow = this.mesh.receiveShadow = true; this.mesh.frustumCulled = false; parent.add(this.mesh);
+    this.curve = null;
+  }
+  update(pts) {
+    const { n, m } = this; const cv = new THREE.CatmullRomCurve3(pts, false, 'centripetal'); this.curve = cv;
+    const fr = cv.computeFrenetFrames(n, false); const pos = this.mesh.geometry.attributes.position, nor = this.mesh.geometry.attributes.normal; const p = new THREE.Vector3();
+    for (let i = 0; i <= n; i++) { const u = i / n; cv.getPointAt(u, p); const N = fr.normals[i], B = fr.binormals[i]; const r = this.rf(u);
+      for (let j = 0; j <= m; j++) { const v = j / m * Math.PI * 2; const c0 = Math.cos(v), s0 = Math.sin(v); const nx = N.x * c0 + B.x * s0, ny = N.y * c0 + B.y * s0, nz = N.z * c0 + B.z * s0; const k = i * (m + 1) + j; pos.setXYZ(k, p.x + nx * r, p.y + ny * r, p.z + nz * r); nor.setXYZ(k, nx, ny, nz); } }
+    pos.needsUpdate = true; nor.needsUpdate = true; this.mesh.geometry.computeBoundingSphere();
+  }
+  at(u) { return this.curve.getPointAt(u); }
+  tan(u) { return this.curve.getTangentAt(u); }
+}
+// smooth body of revolution from a (radius, y) profile, coloured by height
+function lathe(profile, colorAt, depth = 0.9) {
+  const pts = profile.map(([r, y]) => new THREE.Vector2(r, y)); const g = new THREE.LatheGeometry(pts, 56);
+  const pos = g.attributes.position; const col = new Float32Array(pos.count * 3); const c = new THREE.Color();
+  for (let i = 0; i < pos.count; i++) { c.set(colorAt(pos.getY(i))); col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b; }
+  g.setAttribute('color', new THREE.BufferAttribute(col, 3)); g.computeVertexNormals();
+  const ms = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: '#FFFFFF', vertexColors: true, roughness: 0.72 })); ms.scale.z = depth; ms.castShadow = ms.receiveShadow = true; return ms;
+}
+const smooth = (u, k) => { const a = k.findIndex((x) => x[0] >= u); if (a <= 0) return k[Math.max(0, a)][1]; const [u0, r0] = k[a - 1], [u1, r1] = k[a]; const f = (u - u0) / (u1 - u0); const e = f * f * (3 - 2 * f); return r0 + (r1 - r0) * e; };
+
 // ---------- googly eye: white ball, black iris with a catch-light, skin lids for blinks ----------
 function eye(r, lidMat, irisCol = '#16121C') {
   const g = new THREE.Group();
@@ -79,19 +116,25 @@ export function makeHuman(L) {
   const skin = mat(L.skin || '#C98552'); const skinDark = (L.skinDark || '#9C5E36');
   const shirtM = mat(L.shirt || '#FFFFFF', { roughness: 0.75 }); const pantsM = mat(L.pants || '#2B3A6B', { roughness: 0.8 });
   // legs (hip pivots)
-  const legs = []; for (const sx of [-1, 1]) { const hip = new THREE.Group(); hip.position.set(sx * (big ? 0.2 : 0.15), 0.52, 0); const leg = Cap(big ? 0.14 : 0.11, 0.34, pantsM); leg.position.y = -0.24; hip.add(leg);
-    const foot = Box(0.2, 0.08, 0.3, mat(L.shoes || '#F2F2F2'), 0.035); foot.position.set(0, -0.5, 0.05); hip.add(foot);
-    if (L.shoes === 'chappal') { foot.material = mat('#F4EFE6'); const toe = S(0.07, skin, 1.3, 0.6, 1); toe.position.set(0, -0.44, 0.12); hip.add(toe); }
-    body.add(hip); legs.push(hip); }
+  const legR = big ? [[0, 0.17], [0.3, 0.16], [0.6, 0.14], [1, 0.12]] : [[0, 0.13], [0.3, 0.12], [0.6, 0.105], [1, 0.09]];
+  const legs = []; for (const sx of [-1, 1]) { const hip = new THREE.Group(); hip.position.set(sx * (big ? 0.2 : 0.14), 0.56, 0); body.add(hip);
+    const knee = new THREE.Group(); knee.position.y = -0.24; hip.add(knee); const ankle = new THREE.Group(); ankle.position.y = -0.24; knee.add(ankle);
+    const foot = Box(0.22, 0.09, 0.32, mat(L.shoes && L.shoes !== 'chappal' ? L.shoes : '#F4EFE6'), 0.04); foot.position.set(0, -0.05, 0.06); ankle.add(foot);
+    if (L.shoes === 'chappal') { const ft = S(0.1, skin, 1.0, 0.55, 1.35); ft.position.set(0, 0.0, 0.07); ankle.add(ft); }
+    const tube = new Sweep(body, (u) => smooth(u, legR), () => L.pants || '#2B3A6B', 20, 18, { roughness: 0.8 });
+    legs.push({ hip, knee, ankle, tube, sx }); }
   // torso: pear belly
   const torso = new THREE.Group(); torso.position.y = 0.55; body.add(torso);
-  const belly = S(big ? 0.5 : 0.31, shirtM, 1.0, big ? 1.0 : 1.12, big ? 0.92 : 0.78); belly.position.y = big ? 0.38 : 0.36; torso.add(belly);
-  const chest = S(big ? 0.42 : 0.31, shirtM, 1.08, 0.9, 0.85); chest.position.y = big ? 0.74 : 0.66; torso.add(chest);
+  const prof = big ? [[0.001, -0.2], [0.22, -0.18], [0.36, -0.08], [0.47, 0.1], [0.53, 0.32], [0.52, 0.5], [0.47, 0.7], [0.44, 0.86], [0.36, 1.0], [0.2, 1.1], [0.13, 1.16], [0.001, 1.2]]
+                   : [[0.001, -0.14], [0.18, -0.12], [0.27, -0.03], [0.31, 0.15], [0.33, 0.35], [0.32, 0.55], [0.3, 0.72], [0.25, 0.86], [0.14, 0.97], [0.1, 1.02], [0.001, 1.05]];
+  const hem = big ? 0.0 : 0.02; const lowCol = L.shirtStyle === 'saree' ? (L.shirt || '#C8365F') : (L.pants || '#2B3A6B');
+  const belly = lathe(prof, (y) => (y < hem ? lowCol : y > (big ? 1.08 : 0.95) ? (L.skin || '#C98552') : (L.shirt || '#FFFFFF')), big ? 0.88 : 0.8); torso.add(belly);
+  if (L.shirtStyle === 'whiteshirt' || L.shirtStyle === 'tee') { const hm = Tor(big ? 0.4 : 0.27, 0.025, shirtM); hm.rotation.x = Math.PI / 2; hm.scale.y = big ? 0.88 : 0.8; hm.position.y = hem + 0.01; torso.add(hm); }
   if (L.shirtStyle === 'saree') { const pallu = Box(0.16, 0.9, 0.05, mat(L.accent || '#FFD60A'), 0.02); pallu.position.set(0.12, 0.55, 0.29); pallu.rotation.z = 0.5; torso.add(pallu); }
   if (L.shirtStyle === 'whiteshirt') {
     // open collar: skin V + collar flaps + buttons + rolled look
-    const v = S(0.12, skin, 0.85, 1.3, 0.3); v.position.set(0, big ? 0.9 : 0.8, big ? 0.3 : 0.22); torso.add(v);
-    for (const sx of [-1, 1]) { const c = Box(0.2, 0.06, 0.14, shirtM, 0.025); c.position.set(sx * 0.13, big ? 1.04 : 0.92, big ? 0.24 : 0.18); c.rotation.set(-0.5, 0, sx * -0.55); torso.add(c); }
+    const v = S(0.12, skin, 0.85, 1.3, 0.3); v.position.set(0, big ? 0.92 : 0.8, big ? 0.36 : 0.22); torso.add(v);
+    for (const sx of [-1, 1]) { const c = Box(0.2, 0.06, 0.14, shirtM, 0.025); c.position.set(sx * 0.13, big ? 1.04 : 0.92, big ? 0.3 : 0.18); c.rotation.set(-0.5, 0, sx * -0.55); torso.add(c); }
     for (let i = 0; i < 3; i++) { const b = S(0.022, mat('#D8DCE6')); b.position.set(0, (big ? 0.62 : 0.5) - i * 0.17, (big ? 0.47 : 0.3) - i * 0.0); torso.add(b); }
   }
   if (L.pocket) { const p = Box(0.15, 0.17, 0.04, shirtM, 0.02); p.position.set(-0.2, big ? 0.72 : 0.62, big ? 0.38 : 0.27); p.rotation.y = -0.35; torso.add(p);
@@ -110,17 +153,18 @@ export function makeHuman(L) {
     const mat2 = Cyl(0.08, 0.08, 0.52, mat('#2FA38A')); mat2.rotation.z = Math.PI / 2; mat2.position.set(0, big ? 1.0 : 0.88, big ? -0.52 : -0.36); torso.add(mat2); }
   // arms (shoulder pivots -> elbow -> hand)
   const arms = []; for (const sx of [-1, 1]) { const sh = new THREE.Group(); sh.position.set(sx * (big ? 0.5 : 0.36), big ? 0.9 : 0.8, 0); torso.add(sh);
-    const up = Cap(big ? 0.12 : 0.09, 0.16, L.shirtStyle === 'whiteshirt' || L.shirtStyle === 'tee' || L.shirtStyle === 'kurta' || L.shirtStyle === 'saree' ? shirtM : skin); up.position.y = -0.15; sh.add(up);
     const el = new THREE.Group(); el.position.y = -0.3; sh.add(el);
-    if (L.shirtStyle === 'whiteshirt') { const cuff = Tor(big ? 0.11 : 0.085, 0.035, shirtM); cuff.rotation.x = Math.PI / 2; cuff.position.y = 0.01; el.add(cuff); }
-    const fa = Cap(big ? 0.1 : 0.08, 0.14, L.shirtStyle === 'kurta' || L.shirtStyle === 'saree' ? skin : skin); fa.position.y = -0.12; el.add(fa);
     const hand = new THREE.Group(); hand.position.y = -0.3; el.add(hand);
+    const sleeveU = { whiteshirt: 0.52, tee: 0.42, saree: 0.36, kurta: 0.9 }[L.shirtStyle] ?? 0.45;
+    const armR = big ? [[0, 0.15], [0.22, 0.14], [0.5, 0.12], [0.75, 0.1], [1, 0.088]] : [[0, 0.11], [0.22, 0.1], [0.5, 0.085], [0.75, 0.075], [1, 0.066]];
+    const tube = new Sweep(torso, (u) => smooth(u, armR) + (u < sleeveU ? 0.012 : 0), (u) => (u < sleeveU ? (L.shirt || '#FFFFFF') : (L.skin || '#C98552')), 26, 18);
+    const cuff = Tor((big ? 0.122 : 0.088), 0.018, shirtM); cuff.castShadow = true; torso.add(cuff);
     const palm = S(big ? 0.11 : 0.09, skin, 1, 1.05, 0.7); hand.add(palm);
     for (let f = 0; f < 3; f++) { const fg = Cap(0.03, 0.06, skin); fg.position.set((f - 1) * 0.045, -0.1, 0.01); hand.add(fg); }
     const th = Cap(0.03, 0.05, skin); th.position.set(-sx * 0.085, -0.03, 0.04); th.rotation.z = -sx * 0.9; hand.add(th);
     if (L.bracelet && sx > 0) { const br = Tor(0.1, 0.03, gold()); br.rotation.x = Math.PI / 2; br.position.y = -0.24; el.add(br); const rg = Tor(0.032, 0.012, gold()); rg.position.set(0, -0.1, 0.025); rg.rotation.x = 0.2; hand.add(rg); }
     if (L.bracelet && sx < 0) { const rg = Tor(0.032, 0.012, gold()); rg.position.set(0.045, -0.1, 0.025); hand.add(rg); }
-    arms.push({ sh, el, hand, sx }); }
+    arms.push({ sh, el, hand, sx, tube, cuff, sleeveU }); }
   // head
   const neck = new THREE.Group(); neck.position.y = big ? 1.08 : 0.96; torso.add(neck);
   const head = new THREE.Group(); head.position.y = big ? 0.5 : 0.44; neck.add(head);
@@ -160,14 +204,14 @@ export function makeHuman(L) {
     // walk cycle
     const wk = st.walk !== undefined; const ph = wk ? st.walk : 0;
     const sit = st.sit || 0;
-    legs[0].rotation.x = wk ? Math.sin(ph) * 0.6 : -sit * 1.4; legs[1].rotation.x = wk ? -Math.sin(ph) * 0.6 : -sit * 1.4;
+    legs.forEach((l, i) => { const s2 = Math.sin(ph + (i ? Math.PI : 0)); l.hip.rotation.x = wk ? s2 * 0.55 : -sit * 1.4; l.knee.rotation.x = wk ? Math.max(0, -Math.cos(ph + (i ? Math.PI : 0))) * 0.7 : sit * 1.4; l.ankle.rotation.x = wk ? -l.knee.rotation.x * 0.4 : 0; });
     const bob = (st.bob || 0) + (wk ? Math.abs(Math.sin(ph)) * 0.05 : 0) + Math.sin(t * 2.1) * 0.008 - sit * 0.3;
     const sq = st.squash || 0;   // + = squash (down), - = stretch
     body.position.y = bob; body.scale.set(1 + sq * 0.12, 1 - sq * 0.15, 1 + sq * 0.12);
     torso.rotation.z = (st.lean || 0) + (wk ? Math.sin(ph) * 0.04 : 0); torso.rotation.x = (st.leanF || 0);
     // breathing + belly/chain jiggle
     const br = Math.sin(t * 2.4) * 0.012 + (wk ? Math.sin(ph * 2) * 0.02 : 0) + talk * Math.sin(t * 17) * 0.01;
-    belly.scale.set(1 + br, (big ? 1 : 1.12) - br * 0.5, (big ? 0.92 : 0.78) + br);
+    belly.scale.set(1 + br, 1 - br * 0.3, (big ? 0.88 : 0.8) * (1 + br));
     // head
     head.rotation.set(look[1] + (talk > 0.05 ? Math.sin(t * 7.3) * 0.05 : 0), look[0] + Math.sin(t * 0.9) * 0.04, (mood === 'worried' ? 0.1 : 0) + (talk > 0.05 ? Math.sin(t * 3.1) * 0.04 : 0));
     // eyes, brows, mouth
@@ -179,6 +223,14 @@ export function makeHuman(L) {
     // arms: [raise, bend, fwd]
     arms.forEach((a, i) => { const A = (i ? st.armR : st.armL) || [0.05, 0.1, 0]; const swing = wk ? Math.sin(ph + (i ? 0 : Math.PI)) * 0.45 : 0;
       a.sh.rotation.set(-(A[2] || 0) * 1.2 + swing, 0, a.sx * (0.12 + A[0] * 2.2)); a.el.rotation.set(-A[1] * 1.6, 0, 0); a.hand.rotation.set(0, 0, a.sx * -A[0] * 0.6); });
+    // continuous limbs: joint positions -> swept tubes
+    root.updateMatrixWorld(true);
+    const P = (o, space, off) => { const v = off ? off.clone() : new THREE.Vector3(); o.localToWorld(v); return space.worldToLocal(v); };
+    arms.forEach((a) => { const inner = new THREE.Vector3(a.sh.position.x - a.sx * (big ? 0.2 : 0.14), a.sh.position.y - 0.03, 0);
+      a.tube.update([inner, P(a.sh, torso), P(a.sh, torso, new THREE.Vector3(0, -0.15, 0)), P(a.el, torso), P(a.el, torso, new THREE.Vector3(0, -0.15, 0)), P(a.hand, torso, new THREE.Vector3(0, 0.05, 0))]);
+      const cu = a.tube.at(a.sleeveU), ct = a.tube.tan(a.sleeveU); a.cuff.position.copy(cu); a.cuff.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), ct); });
+    legs.forEach((l) => { const top = new THREE.Vector3(l.hip.position.x * 0.6, l.hip.position.y + (big ? 0.22 : 0.16), 0);
+      l.tube.update([top, P(l.hip, body), P(l.hip, body, new THREE.Vector3(0, -0.12, 0)), P(l.knee, body), P(l.knee, body, new THREE.Vector3(0, -0.12, 0)), P(l.ankle, body, new THREE.Vector3(0, 0.02, 0))]); });
     // prop in right hand
     if (prop.userData.k !== st.holdR) { arms[1].hand.remove(prop); prop = new THREE.Group(); prop.userData.k = st.holdR;
       if (st.holdR === 'phone' || st.holdR === 'selfie') { const ph2 = Box(0.11, 0.2, 0.02, mat('#24242E', { roughness: 0.3 }), 0.015); ph2.position.set(0, -0.12, 0.08); prop.add(ph2); const sc3 = Box(0.095, 0.17, 0.005, mat('#7FD3FF', { emissive: '#2A6A90', emissiveIntensity: 0.6 }), 0.01); sc3.position.set(0, -0.12, 0.093); prop.add(sc3); }
@@ -203,12 +255,13 @@ export const makeAmma = () => makeHuman(LOOK3.amma);
 export function makeKaalu() {
   const root = new THREE.Group(); const body = new THREE.Group(); root.add(body);
   const fur = mat('#2A2733', { roughness: 0.45 }), furHi = mat('#3B3746', { roughness: 0.45 }), pink = mat('#F08CA8');
-  const torso = new THREE.Group(); torso.position.y = 0.55; body.add(torso);
-  const chest = S(0.36, fur, 1.05, 1.0, 1.0); chest.position.set(0, 0.06, 0.22); torso.add(chest);
-  const rear = S(0.3, fur, 1.0, 0.95, 1.1); rear.position.set(0, 0.02, -0.28); torso.add(rear);
-  const bib = S(0.2, furHi, 1.2, 1.2, 0.6); bib.position.set(0, -0.05, 0.5); torso.add(bib);
-  const legs = []; for (const [x, z] of [[-0.2, 0.32], [0.2, 0.32], [-0.18, -0.32], [0.18, -0.32]]) { const hp = new THREE.Group(); hp.position.set(x, 0.38, z); body.add(hp); const lg = Cap(0.1, 0.2, fur); lg.position.y = -0.18; hp.add(lg); const pw = S(0.11, fur, 1.1, 0.6, 1.3); pw.position.set(0, -0.36, 0.04); hp.add(pw); legs.push(hp); }
-  const tailP = new THREE.Group(); tailP.position.set(0, 0.62, -0.58); body.add(tailP); const tail = Cap(0.05, 0.25, fur); tail.position.y = 0.14; tail.rotation.x = 0.3; tailP.add(tail);
+  // one continuous body: a tube swept along the spine from rump to neck (broad chest, tucked waist), legs and tail grow out of it
+  const FUR = '#2A2733', fm = { roughness: 0.45 };
+  const spine = new Sweep(body, (u) => smooth(u, [[0, 0.17], [0.1, 0.27], [0.32, 0.26], [0.48, 0.245], [0.68, 0.37], [0.86, 0.27], [1, 0.2]]), () => FUR, 40, 24, fm);
+  const rump = S(0.175, fur); body.add(rump);
+  const bib = S(0.2, furHi, 1.15, 1.3, 0.35); bib.position.set(0, 0.58, 0.62); body.add(bib);
+  const legs = [[-0.19, 0.3, 1], [0.19, 0.3, 1], [-0.17, -0.32, 0], [0.17, -0.32, 0]].map(([x, z, front]) => ({ x, z, front, tube: new Sweep(body, (u) => smooth(u, [[0, 0.13], [0.45, 0.105], [1, 0.088]]), () => FUR, 18, 16, fm), paw: (() => { const pw = S(0.11, fur, 1.1, 0.62, 1.35); body.add(pw); return pw; })() }));
+  const tailT = new Sweep(body, (u) => smooth(u, [[0, 0.075], [1, 0.035]]), () => FUR, 14, 12, fm); const tailTip = S(0.036, fur); body.add(tailTip);
   // neck + head
   const neck = new THREE.Group(); neck.position.set(0, 0.85, 0.42); body.add(neck);
   const collar = Tor(0.24, 0.05, mat('#8A3FD1', { roughness: 0.8 })); collar.rotation.x = Math.PI / 2 - 0.4; neck.add(collar);
@@ -229,15 +282,24 @@ export function makeKaalu() {
   function pose(st = {}) {
     const t = st.t || 0, talk = st.talk || 0, mood = st.mood || 'smug', look = st.look || [0, 0];
     const wk = st.walk !== undefined, ph = st.walk || 0, sit = st.sit || 0;
-    legs.forEach((l, i) => { l.rotation.x = wk ? Math.sin(ph + (i % 2 ? Math.PI : 0) + (i > 1 ? Math.PI / 2 : 0)) * 0.5 : (i > 1 ? -sit * 1.2 : 0); });
-    torso.rotation.x = -sit * 0.5; neck.position.y = 0.85 + sit * 0.05; tailP.position.y = 0.62 - sit * 0.3;
+    neck.position.y = 0.85 + sit * 0.05;
+    const V = (x, y, z) => new THREE.Vector3(x, y, z);
+    const ry = 0.6 - sit * 0.25;
+    spine.update([V(0, ry + 0.02, -0.55), V(0, ry, -0.3), V(0, 0.6 - sit * 0.1, 0.0), V(0, 0.66, 0.28), V(0, 0.86 + sit * 0.05, 0.45), V(0, 1.02 + sit * 0.05, 0.52)]);
+    rump.position.copy(spine.at(0));
+    legs.forEach((l, i) => { const sw = wk ? Math.sin(ph + (i % 2 ? Math.PI : 0) + (l.front ? 0 : Math.PI / 2)) * 0.16 : 0; const lift = wk ? Math.max(0, Math.cos(ph + (i % 2 ? Math.PI : 0) + (l.front ? 0 : Math.PI / 2))) * 0.06 : 0;
+      let pts;
+      if (l.front) pts = [V(l.x * 0.85, 0.64, l.z), V(l.x, 0.45, l.z + 0.03), V(l.x * 1.05, 0.3, l.z + 0.05 + sw * 0.5), V(l.x * 1.05, 0.09 + lift, l.z + 0.06 + sw)];
+      else if (sit > 0.5) pts = [V(l.x * 0.85, ry, l.z), V(l.x * 1.2, ry - 0.12, l.z + 0.08), V(l.x * 1.25, 0.2, l.z + 0.22), V(l.x * 1.15, 0.09, l.z + 0.42)];
+      else pts = [V(l.x * 0.85, ry, l.z), V(l.x, 0.42, l.z + 0.06), V(l.x * 1.05, 0.28, l.z + 0.1 + sw * 0.5), V(l.x * 1.05, 0.09 + lift, l.z + 0.02 + sw)];
+      l.tube.update(pts); l.paw.position.copy(pts[3]).add(V(0, -0.02, 0.05)); });
+    const wag = Math.sin(st.tail !== undefined ? st.tail : t * 6) * 0.18; const tb = spine.at(0.03);
+    const tp = [tb.clone().add(V(0, 0.02, 0.05)), tb.clone().add(V(wag * 0.3, 0.12, -0.12)), tb.clone().add(V(wag, 0.26, -0.2))]; tailT.update(tp); tailTip.position.copy(tp[2]);
     const sq = st.squash || 0; body.scale.set(1 + sq * 0.12, 1 - sq * 0.15, 1 + sq * 0.1); body.position.y = (wk ? Math.abs(Math.sin(ph * 2)) * 0.03 : 0) + Math.sin(t * 2.6) * 0.006 + (st.jump || 0);
-    chest.scale.set(1.05 + Math.sin(t * 2.6) * 0.012, 1, 1);
     head.rotation.set(look[1] + (talk > 0.05 ? Math.sin(t * 6) * 0.05 : 0), look[0] + Math.sin(t * 0.7) * 0.05, talk > 0.05 ? Math.sin(t * 2.7) * 0.06 : 0);
     jaw.rotation.x = clamp(talk) * 0.45; cheeks.forEach((c, i) => { c.position.y = -0.13 + (talk > 0.05 ? Math.sin(t * 22 + i) * 0.012 : Math.sin(t * 3 + i) * 0.004); });
     tongue.visible = talk > 0.1 || mood === 'happy';
     const e1 = st.ear !== undefined ? st.ear : t * 2.2; ears.forEach((e, i) => { const sx = i ? 1 : -1; e.rotation.z = sx * (-0.3 + Math.sin(e1 + i) * 0.08); e.rotation.x = Math.sin(e1 * 1.3 + i) * 0.06; });
-    tailP.rotation.z = Math.sin(st.tail !== undefined ? st.tail : t * 6) * 0.5;
     eyes.forEach((e) => setEye(e, st.blink || 0, look[0] * 0.4, look[1] * 0.4, mood === 'shock' ? 1 : 0));
     // smug: half-lidded; angry: brows down in
     if (mood === 'smug') eyes.forEach((e) => setEye(e, st.blink || 0, look[0] * 0.4, look[1] * 0.4, 0, 0.35));

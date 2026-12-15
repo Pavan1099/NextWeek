@@ -70,3 +70,15 @@ window.render = (t) => {
   R.render(scene, cam); ctx.drawImage(GL, 0, 0);
   badge(); cap(['क्या रे मामू! आज चाय फ़्री!', 'लड्डू स्पेशल चाय, अभी के अभी!', 'ये फिर से उधार माँगेगा।', 'हाय... मेरा पेट्रोल ख़त्म!'][k], 1);
 };
+const prev2 = window.render; window.DUR = 21;
+window.render = (t) => {
+  if (t < 19) return prev2(t);
+  set.visible = false; floor.visible = true; scene.background.set('#BFD9EA');
+  cast.forEach((c, i) => { c.group.visible = i < 2; c.group.rotation.y = 0; });
+  const L = cast[0], K = cast[1];
+  L.group.position.set(-0.55, 0, 0); L.group.rotation.y = 0.25; K.group.position.set(0.9, 0, 0.4); K.group.rotation.y = -0.9;
+  L.pose({ t, talk: 0.5, mood: 'worried', armR: [0.85, 0.75, 0.25], armL: [0.3, 0.8, 0.6], walk: t < 20 ? undefined : 1.2 });
+  K.pose({ t, mood: 'smug', walk: 0.9 + (t - 19) * 2 });
+  cam.position.set(0.1, 1.6, 10.5); cam.lookAt(0.1, 1.15, 0); cam.fov = 30; cam.updateProjectionMatrix();
+  R.render(scene, cam); ctx.drawImage(GL, 0, 0);
+};

@@ -46,7 +46,10 @@ outline, no panel). This replaces the Tilt-Shift Miniature look and the v2 2D cu
   Each returns `{ group, pose(st), h, head }` (Rani also `lamp`). `pose` is stateless: call it every frame with
   t, talk (0..1 from the voice), blink, look [yaw, pitch], mood, armL/armR [raise, bend, fwd], walk phase, bob, squash,
   lean, sit, holdR ('phone'|'cup'|'selfie'); Kaalu: tail, ear, sit, walk, jump; Rani: spin (wheel angle), bounce, ribbon, lean.
-- Model sheet: `review/v3-turnaround.jpg`; scene test: `review/v3-scene-test.jpg`; test page `src3/look-test.html` + `look-test.js`
+- Limbs and bodies are continuous (Pavan, 2026-12-15: no balloon segments): arms, legs, Kaalu's spine, legs and tail are
+  `Sweep` tubes rebuilt every frame through the joint positions, starting inside the body; the human torso is one smooth
+  lathe (shirt over trousers). Keep it that way for any new character.
+- Model sheet: `review/v3-turnaround.jpg`; pose test (bent arm, walk): `review/v3-pose-test.jpg`; scene test: `review/v3-scene-test.jpg`; test page `src3/look-test.html` + `look-test.js`
   (lighting recipe: ACES tone mapping, warm hemisphere 1.6, soft key 2.4 with a 2048 PCF-soft shadow map, cool fill 0.8).
 - Shots: eye level or slightly above, medium and close-ups (faces fill 1/3+ of the frame), 32° FOV; aim with
   `obj.head.getWorldPosition()`. Sets: build each place as a clean, colourful 3D room/street with readable Hindi signs.
