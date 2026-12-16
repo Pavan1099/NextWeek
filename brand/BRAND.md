@@ -43,6 +43,21 @@ Cut The Clutter / National Interest, adapted for a channel with no host), so vie
 - Must read at phone size: check `<out>_phone.png` (320x180) next to the channel's last thumbnail. Set it on YouTube after upload.
 `brand/thumbnail.py` (sunburst/sticker style) is retired for long-form.
 
+## The Next Week voice (EVERY Next Week video: Shorts and long-form; Pavan's rule, 2026-12-16)
+One narrator, one flow, one speed, everywhere. Reference: the Short "A New Mammal Was Hiding In Colorado"
+(youtube.com/shorts/SlAm_s49JGE); its first 14 s are in `brand/voice-reference.m4a`. Listen-compare against it is not
+possible here, so match it by these settings, measured from that video:
+- **Engine/voice:** Lemo-Opuscar library Kokoro (`core/tts/tts.py`), voice **`af_heart`**, `"lang": "en-us"`, **`"speed": 1.05`**
+  on every line. No other voice, no per-video casting, no pitch or tempo changes in ffmpeg (no atempo/asetrate/rubberband).
+- **Flow:** short spoken lines (one sentence or clause each, about 6-12 words), laid back to back with **about 0.3 s** between
+  lines; at most 0.6 s before/after a line that must land, and only a few per video. That gives roughly 190-200 words per
+  minute while speaking (about 170-180 wpm overall). Plan script length on that pace (Shorts ~35-45 s ≈ 100-130 words;
+  long-form 5-7 min part ≈ 900-1,200 words).
+- **Delivery in the writing:** conversational, curious, a question hook first; contractions; numbers spelled out for TTS
+  (digits in captions). Rewrite a line rather than slowing it down.
+- **Sound:** voice compressed, music and foley well under it, master -14 LUFS.
+- Not for the Laddu Anna series (separate channel, its own Sarvam voices).
+
 ## Everywhere else
 - A small logo bug on screen for the whole video: top-right on long-form (main.js), top-left on Shorts (brand_short.py).
 - Long-form: chapter cards are purple gradients with the logo, a yellow CHAPTER label and a pink underline.

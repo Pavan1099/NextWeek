@@ -43,7 +43,7 @@ per shot; the answer or twist; a last line that loops to the hook. Change the pi
 large and bold, keyword in #FFD60A, inside the safe area; Next Week purple for tags and graphics. Source chip when a claim appears.
 
 ## Voice, render, branding
-Library Kokoro voice (calm and warm for trending; serious, e.g. am_michael, for news). Score and foley under the voice,
+Voice: THE NEXT WEEK VOICE for every slot (brand/BRAND.md 'The Next Week voice'): library Kokoro af_heart, lang en-us, speed 1.05 on every line, ~0.3 s between lines; no other voice. Score and foley under the voice,
 -14 LUFS (if mux.sh refuses ffmpeg 6, do a two-pass loudnorm with ffmpeg). Review with still.mjs contact sheets and LOOK.
 Render with `node core/render/video.mjs <project> --fps 30 --size 1080x1920`. Then playbook step 4b: fetch brand_short.py,
 logo.png, Inter-Black.otf, BRAND.md AND grade.txt, and run

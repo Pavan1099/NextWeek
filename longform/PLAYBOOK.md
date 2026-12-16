@@ -49,15 +49,15 @@ every past cycle, that is the topic: use it (record it as `topic_request`). Othe
 **Research.** Gather the facts from at least two reputable outlets each (or one official source: PRS, Sansad, PIB, Gazette,
 court order, ECI). Note dates. Get BOTH sides' stated positions in their own words.
 **Write the whole script now** (both parts, so the story holds together), per STYLE.md section 3 (fair satire rules):
-- 10-15 min total (Pavan's rule: never under 10:00, never over 15:00) = 2 parts of 5:00-7:30 each, about 140 spoken words per
-  minute → 720-1,050 words per part (aim ~900 each, ~12.5 min total). Part 1: cold open (hook, a joke, "today: 1-4") + chapters 1-3.
+- 10-15 min total (Pavan's rule: never under 10:00, never over 15:00) = 2 parts of 5:00-7:30 each, about 175 spoken words per
+  minute (the Next Week voice, brand/BRAND.md) → 900-1,200 words per part (aim ~1,050 each). Part 1: cold open (hook, a joke, "today: 1-4") + chapters 1-3.
   Part 2: chapters 4-6 + "what happens next" + a dry last line. Part 1 ends on a line that leads into Part 2's first chapter.
   After voice.py, check the real length (data/lines.json); if a part is outside 5:00-7:30 or the running total can't land in 10-15 min, edit the script and re-voice.
 - Conversational, dry, British-documentary voice; jokes are observations of sourced facts; both sides poked evenly; no invented
   quotes; allegations labelled; numbers written as spoken.
 - Title: curious and fair, under 70 characters, no clickbait lies, no party named as villain. 
 Save `longform/<cycle-id>/plan.md` (topic, title, chapter list, sources, the joke list with which side each targets) and
-`script-part1.json`, `script-part2.json` (raw-desk script.json format: voice bm_george, music desk, sources, lines).
+`script-part1.json`, `script-part2.json` (voice: the Next Week voice, Kokoro af_heart speed 1.05, per brand/BRAND.md).
 `<cycle-id>` = `<YYYY-MM-DD>-<slug>`. Add the cycle to state.json.
 
 ## Step 3. Make the part
