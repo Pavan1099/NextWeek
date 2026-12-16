@@ -96,20 +96,12 @@ Save `longform/<cycle-id>/plan.md` (topic, title, chapter list, sources, the jok
 3. `bash tools/media_push.sh final.mp4 longform/<cycle-id>/final.mp4` (this also drops the parts of the previous cycle per the rule); it must print 200 + matching size.
 4. Drive: google_drive_upload_file with that raw URL, folder 1yW0TwDvt0Iw0g8PM_g1DFiT8bdzD0MLK, new_name = sanitized title (letters,
    digits, spaces, . _ - only), new_extension mp4. Its result's `file` value is the Zapier hydrate URL.
-5. Thumbnail, in the big-channel style (every video gets one; it decides whether anyone clicks). Recipe (brand/thumbnail.py):
-   ONE huge subject (a sticker cut from the best frame), 2-4 GIANT words with one yellow highlight, a pink twist badge,
-   a yellow ring + fat arrow on the detail that matters, a purple/pink sunburst behind. Honest: no claim the video doesn't make,
-   no party names/symbols/colours, no faces.
-   - Words: the thumbnail must NOT repeat the title; it adds the number or the twist. Write 3 options in plan.md, e.g. for
-     "India's Parliament Is Getting 281 New MPs. Who Asked?": `+281|MPs` + tag `50% BIGGER?!` (used), `543 →|824` + `WHO ASKED?`,
-     `50%|BIGGER` + `WHO ASKED?`. Write the text in the caps you want (it's drawn as written; '|' = line break, 2 lines max).
-   - Frame: grab 3-4 candidates from final.mp4 at a chart/hemicycle/stamp at its FINAL value (`ffmpeg -ss <t> -i final.mp4
-     -frames:v 1 -q:v 2 th/f<t>.jpg`; zoom into counters to be sure they show the final number). Note the crop box of the
-     subject and the centre/radius of the detail to circle, in 1920x1080 frame pixels.
-   - Render all 3 options: `python3 brand/thumbnail.py th/<frame>.jpg th/vA.jpg --text "+281|MPs" --hi "+281" --tag "50% BIGGER?!"
-     --crop 330,170,1590,900 --circle 960,690,140` (also writes vA_phone.png, the 320x180 size most viewers see).
-     Put the three phone previews side by side and LOOK: pick the one whose words read instantly at phone size. Check the
-     full size too: nothing cut off, arrow/ring not covering the words or the tag, numbers right, logo crisp. Fix and re-render.
+5. Thumbnail, documentary-opinion template (brand/BRAND.md "Thumbnails"; every video gets one; it decides whether anyone clicks):
+   `python3 brand/thumbnail_doc.py th/vA.jpg --bg <story picture> --bg-crop x0,y0,x1,y1 --subject <main person> --subject-crop x0,y0,x1,y1
+   --headline "SIGN IT.|SHOW US FIRST." --hi "SHOW US FIRST."` (also writes vA_phone.png). Pictures come from the SOURCE footage/photos
+   (clean, no subtitles/tags/bug), licence recorded. Write 3 verdict headlines (3-5 words, not the title) in plan.md, render all 3,
+   put the phone previews next to the channel's last thumbnail and LOOK: pick the one that reads instantly; check eyes open,
+   nothing cropped, bottom-right clear, logo crisp.
    - Save the winner: copy to `longform/<cycle-id>/thumbnail.jpg` on shorts-videos, commit + push, and check the raw URL
      `https://raw.githubusercontent.com/Pavan1099/NextWeek/shorts-videos/longform/<cycle-id>/thumbnail.jpg` returns 200.
 6. YouTube: youtube_upload_video with video = that `file` value (NOT the Drive link); title; description = 2-3 sentence summary,

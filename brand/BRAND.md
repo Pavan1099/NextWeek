@@ -28,12 +28,20 @@ A light finishing grade is one ffmpeg filter, kept in `brand/grade.txt` (vibranc
 - Shorts: `brand_short.py` applies it.
 - Long-form: Step 5 of longform/PLAYBOOK.md applies it in the final encode of the joined video (the parts stay ungraded).
 
-## Thumbnails (long-form)
-Every long-form video gets a custom 1280x720 thumbnail from `brand/thumbnail.py`, in the big-channel style: one huge subject
-(a sticker cut from the video's strongest frame), 2-4 giant words (white, thick black outline, one word in yellow), a tilted
-hot-pink twist badge, a glowing yellow ring + fat arrow on the key detail, a purple/pink sunburst background, small logo.
-It adds to the title instead of repeating it, and must read at phone size (check the _phone.png preview). Honest to the video;
-no party names, faces or party colours. Set it on YouTube after upload (longform/PLAYBOOK.md Step 5).
+## Thumbnails (long-form) — documentary-opinion template (since 2026-12-16)
+Every long-form video gets a custom 1280x720 thumbnail from `brand/thumbnail_doc.py`, one FIXED layout (modelled on ThePrint's
+Cut The Clutter / National Interest, adapted for a channel with no host), so viewers recognise Next Week before they read:
+- **Background:** the story's strongest real picture (place, event, document), full bleed, natural colour, soft dark gradient lower-left.
+- **Subject:** the main person of the story, LARGE (head and shoulders, ~45% of the frame), in a right-hand panel with a diagonal
+  edge and a purple rule. Real faces are allowed here: licensed footage/photo only, eyes open, neutral or honest expression,
+  never mocking or misleading. Take it from the SOURCE clip or photo (no subtitles, tags or logo bug in it), not the final render.
+- **Headline:** 3-5 words that STATE OUR VERDICT (not a question, not the title repeated), Oswald Bold caps on deep-purple bars,
+  2 lines max, lower-left, the key words in sunshine yellow `#FFD60A`.
+- **Series tag:** "NEXT WEEK · OPINION" on a hot-pink strip under the headline. **Logo** top-left. **Bottom-right stays clear**
+  (YouTube's length badge sits there).
+- No sunburst, rings, arrows or emoji on long-form (those stay for Shorts). No party names, symbols or colours.
+- Must read at phone size: check `<out>_phone.png` (320x180) next to the channel's last thumbnail. Set it on YouTube after upload.
+`brand/thumbnail.py` (sunburst/sticker style) is retired for long-form.
 
 ## Everywhere else
 - A small logo bug on screen for the whole video: top-right on long-form (main.js), top-left on Shorts (brand_short.py).
