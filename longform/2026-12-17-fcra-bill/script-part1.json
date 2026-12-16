@@ -1,0 +1,534 @@
+{
+ "cycle": "2026-12-17-fcra-bill",
+ "part": 1,
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.05,
+ "note": "tts = spoken text (numbers spelled out); sub = subtitle text (digits). kind: fact | opinion | joke | bridge. gap = silence after the line (s).",
+ "lines": [
+  {
+   "id": "p1_01",
+   "sec": "S1",
+   "kind": "fact",
+   "gap": 0.5,
+   "tts": "Twenty-two thousand, four hundred and ninety-eight.",
+   "sub": "22,498."
+  },
+  {
+   "id": "p1_02",
+   "sec": "S1",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "That's how many Indian organisations have had their licence to take foreign money cancelled.",
+   "sub": "That's how many Indian organisations have had their licence to take foreign money cancelled."
+  },
+  {
+   "id": "p1_03",
+   "sec": "S1",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "About fourteen thousand still hold one.",
+   "sub": "About 14,000 still hold one."
+  },
+  {
+   "id": "p1_04",
+   "sec": "S1",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "And some of the cancelled ones built things with that money. Hostels. Clinics. Schools.",
+   "sub": "And some of the cancelled ones built things with that money. Hostels. Clinics. Schools."
+  },
+  {
+   "id": "p1_05",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "So when the licence goes, who owns the building?",
+   "sub": "So when the licence goes, who owns the building?"
+  },
+  {
+   "id": "p1_06",
+   "sec": "S1",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Parliament has a bill that answers that question. The F C R A Amendment Bill, twenty twenty-six.",
+   "sub": "Parliament has a bill that answers that question. The FCRA Amendment Bill, 2026."
+  },
+  {
+   "id": "p1_07",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.5,
+   "tts": "I think India should pass it.",
+   "sub": "I think India should pass it."
+  },
+  {
+   "id": "p1_08",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "Just not the way it's written.",
+   "sub": "Just not the way it's written."
+  },
+  {
+   "id": "p1_09",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Here's my case in one line. Foreign money in India should answer to Indian law.",
+   "sub": "Here's my case in one line. Foreign money in India should answer to Indian law."
+  },
+  {
+   "id": "p1_10",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "And a law that can take a charity's building should have to answer to a judge.",
+   "sub": "And a law that can take a charity's building should have to answer to a judge."
+  },
+  {
+   "id": "p1_11",
+   "sec": "S1",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "So: pass it, with three fixes. A hearing, a deadline, and a judge.",
+   "sub": "So: pass it, with three fixes. A hearing, a deadline, and a judge."
+  },
+  {
+   "id": "p1_12",
+   "sec": "S1",
+   "kind": "bridge",
+   "gap": 0.4,
+   "tts": "First, what the bill does. Then why policing foreign money is fair, and the gap this bill closes.",
+   "sub": "First, what the bill does. Then why policing foreign money is fair, and the gap this bill closes."
+  },
+  {
+   "id": "p1_13",
+   "sec": "S2",
+   "kind": "bridge",
+   "gap": 0.4,
+   "tts": "This bill is about what happens after the licence dies.",
+   "sub": "This bill is about what happens after the licence dies.",
+   "chapter": [
+    1,
+    "This bill is about what happens after the licence dies"
+   ]
+  },
+  {
+   "id": "p1_14",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "F C R A is the law that decides who in India can take money from abroad, and what they can do with it.",
+   "sub": "FCRA is the law that decides who in India can take money from abroad, and what they can do with it."
+  },
+  {
+   "id": "p1_15",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "An NGO needs a certificate from the Home Ministry. It lasts five years, and has to be renewed.",
+   "sub": "An NGO needs a certificate from the Home Ministry. It lasts five years, and has to be renewed."
+  },
+  {
+   "id": "p1_16",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Parties, election candidates, judges and the news media can't take this money at all.",
+   "sub": "Parties, election candidates, judges and the news media can't take this money at all."
+  },
+  {
+   "id": "p1_17",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "On the twenty-fifth of March, the government brought this amendment to the Lok Sabha.",
+   "sub": "On 25 March, the government brought this amendment to the Lok Sabha."
+  },
+  {
+   "id": "p1_18",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "In August, it went to a joint committee of thirty-one MPs, chaired by the B J P's Sanjay Jaiswal.",
+   "sub": "In August, it went to a joint committee of 31 MPs, chaired by the BJP's Sanjay Jaiswal."
+  },
+  {
+   "id": "p1_19",
+   "sec": "S2",
+   "kind": "bridge",
+   "gap": 0.3,
+   "tts": "The heart of it works in four steps.",
+   "sub": "The heart of it works in four steps."
+  },
+  {
+   "id": "p1_20",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "One. The licence ends. Cancelled, surrendered, or simply not renewed in time.",
+   "sub": "One. The licence ends. Cancelled, surrendered, or simply not renewed in time."
+  },
+  {
+   "id": "p1_21",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Two. The foreign money, and everything it paid for, moves provisionally to a new body: the Designated Authority.",
+   "sub": "Two. The foreign money, and everything it paid for, moves provisionally to a new body: the Designated Authority."
+  },
+  {
+   "id": "p1_22",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Three. If the licence comes back, the assets come back too.",
+   "sub": "Three. If the licence comes back, the assets come back too."
+  },
+  {
+   "id": "p1_23",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Four. If it doesn't come back within a period the government will set later, the assets are the state's for good.",
+   "sub": "Four. If it doesn't come back within a period the government will set later, the assets are the state's for good."
+  },
+  {
+   "id": "p1_24",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "It can hand them to a ministry, or sell them. The money goes to the Consolidated Fund of India.",
+   "sub": "It can hand them to a ministry, or sell them. The money goes to the Consolidated Fund of India."
+  },
+  {
+   "id": "p1_25",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "If a building was only partly paid for from abroad, the whole building still moves. The NGO can ask for its Indian share back.",
+   "sub": "If a building was only partly paid for from abroad, the whole building still moves. The NGO can ask for its Indian share back."
+  },
+  {
+   "id": "p1_26",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "And a place of worship stays one. The bill says its religious character must be kept.",
+   "sub": "And a place of worship stays one. The bill says its religious character must be kept."
+  },
+  {
+   "id": "p1_27",
+   "sec": "S2",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "On the ninth of December, the committee decided to ask for more time. If it gets it, the bill is unlikely to come up this Winter Session.",
+   "sub": "On 9 December, the committee decided to ask for more time. If it gets it, the bill is unlikely to come up this Winter Session."
+  },
+  {
+   "id": "p1_28",
+   "sec": "S2",
+   "kind": "bridge",
+   "gap": 0.4,
+   "tts": "That's what it does. Now, is the idea behind it fair?",
+   "sub": "That's what it does. Now, is the idea behind it fair?"
+  },
+  {
+   "id": "p1_29",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "Policing foreign money is not an attack on charity.",
+   "sub": "Policing foreign money is not an attack on charity.",
+   "chapter": [
+    2,
+    "Policing foreign money is not an attack on charity"
+   ]
+  },
+  {
+   "id": "p1_30",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "I think the idea is fair. And it's older than this government.",
+   "sub": "I think the idea is fair. And it's older than this government."
+  },
+  {
+   "id": "p1_31",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "India's first foreign contribution law came in nineteen seventy-six, during the Emergency.",
+   "sub": "India's first foreign contribution law came in 1976, during the Emergency."
+  },
+  {
+   "id": "p1_32",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "The fear then was foreign powers paying to shape Indian politics.",
+   "sub": "The fear then was foreign powers paying to shape Indian politics."
+  },
+  {
+   "id": "p1_33",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "In twenty ten, a Congress-led government replaced it with a stricter law.",
+   "sub": "In 2010, a Congress-led government replaced it with a stricter law."
+  },
+  {
+   "id": "p1_34",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "And when that bill reached the Lok Sabha, the opposition backed it.",
+   "sub": "And when that bill reached the Lok Sabha, the opposition backed it."
+  },
+  {
+   "id": "p1_35",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "The B J P's Nishikant Dubey told the House, on behalf of my party, I stand in support of this bill.",
+   "sub": "BJP MP Nishikant Dubey, 27 Aug 2010: “On behalf of my party, I stand in support of this bill.” (translated)"
+  },
+  {
+   "id": "p1_36",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "In twenty twenty, this government tightened it again.",
+   "sub": "In 2020, this government tightened it again."
+  },
+  {
+   "id": "p1_37",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "So this isn't one party's obsession. Both sides have pulled this rope tighter.",
+   "sub": "So this isn't one party's obsession. Both sides have pulled this rope tighter."
+  },
+  {
+   "id": "p1_38",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "And the Supreme Court has said it's allowed. In April twenty twenty-two, it upheld the last tightening.",
+   "sub": "And the Supreme Court has said it's allowed. In April 2022, it upheld the last tightening."
+  },
+  {
+   "id": "p1_39",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.6,
+   "tts": "Its words: receiving foreign donations cannot be an absolute, or even a vested, right.",
+   "sub": "Its words: “Receiving foreign donations cannot be an absolute or even a vested right.”"
+  },
+  {
+   "id": "p1_40",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "It also called the idea that foreign money can sway a country's politics, globally recognised.",
+   "sub": "It also called the idea that foreign money can sway a country's politics “globally recognised”."
+  },
+  {
+   "id": "p1_41",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Here's how I see it. Nobody wants a political party run on foreign cheques.",
+   "sub": "Here's how I see it. Nobody wants a political party run on foreign cheques."
+  },
+  {
+   "id": "p1_42",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "An organisation that campaigns on dams, mines or laws is in a similar business. It's trying to change what India decides.",
+   "sub": "An organisation that campaigns on dams, mines or laws is in a similar business. It's trying to change what India decides."
+  },
+  {
+   "id": "p1_43",
+   "sec": "S3",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "The committee's chairman points to protests against the Narmada dam and the Kudankulam nuclear plant.",
+   "sub": "The committee's chairman points to protests against the Narmada dam and the Kudankulam nuclear plant."
+  },
+  {
+   "id": "p1_44",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "That's his example, and it's fiercely disputed. But the principle doesn't need it.",
+   "sub": "That's his example, and it's fiercely disputed. But the principle doesn't need it."
+  },
+  {
+   "id": "p1_45",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Most foreign money isn't sinister at all. A family abroad paying for a village school. A foundation paying for vaccines.",
+   "sub": "Most foreign money isn't sinister at all. A family abroad paying for a village school. A foundation paying for vaccines."
+  },
+  {
+   "id": "p1_46",
+   "sec": "S3",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "That's exactly why the rules should be clear. So the honest ones have nothing to fear.",
+   "sub": "That's exactly why the rules should be clear. So the honest ones have nothing to fear."
+  },
+  {
+   "id": "p1_47",
+   "sec": "S3",
+   "kind": "joke",
+   "gap": 0.5,
+   "tts": "Asking where money came from isn't an insult. My bank asks for my PAN card if I deposit more than fifty thousand rupees in cash.",
+   "sub": "Asking where money came from isn't an insult. My bank asks for my PAN card if I deposit more than ₹50,000 in cash."
+  },
+  {
+   "id": "p1_48",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "The gap this bill closes is real.",
+   "sub": "The gap this bill closes is real.",
+   "chapter": [
+    3,
+    "The gap this bill closes is real"
+   ]
+  },
+  {
+   "id": "p1_49",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Look at the official register. Fourteen thousand, four hundred and forty-nine licences active.",
+   "sub": "Look at the official register. 14,449 licences active."
+  },
+  {
+   "id": "p1_50",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "Twenty-two thousand, four hundred and ninety-eight cancelled. Another fifteen thousand, two hundred and twelve deemed expired.",
+   "sub": "22,498 cancelled. Another 15,212 deemed expired."
+  },
+  {
+   "id": "p1_51",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Between twenty nineteen and twenty twenty-two, about thirteen and a half thousand groups received more than fifty-five thousand crore rupees from abroad.",
+   "sub": "Between 2019 and 2022, about 13,500 groups received over ₹55,000 crore from abroad."
+  },
+  {
+   "id": "p1_52",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "That's real money. And some of it became land, buildings and vehicles.",
+   "sub": "That's real money. And some of it became land, buildings and vehicles."
+  },
+  {
+   "id": "p1_53",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "The current law says those assets go to an authority, quote, as may be prescribed.",
+   "sub": "The current law says those assets go to an authority “as may be prescribed”."
+  },
+  {
+   "id": "p1_54",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "The government's own bill says this has led to administrative uncertainty, and scope for misuse.",
+   "sub": "The government's own bill says this has led to “administrative uncertainty and scope for misuse”."
+  },
+  {
+   "id": "p1_55",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Picture it. A licence lapses. The trustees quietly sell the hostel, and the money that came for children ends up in somebody's flat.",
+   "sub": "Picture it. A licence lapses. The trustees quietly sell the hostel, and the money that came for children ends up in somebody's flat."
+  },
+  {
+   "id": "p1_56",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "A law should stop that. This one would.",
+   "sub": "A law should stop that. This one would."
+  },
+  {
+   "id": "p1_57",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "It also puts names on responsibility. Trustees and office bearers are presumed liable, unless they show they took due care.",
+   "sub": "It also puts names on responsibility. Trustees and office bearers are presumed liable, unless they show they took due care."
+  },
+  {
+   "id": "p1_58",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "I like that. Charity shouldn't be a hiding place. Not for any group, of any faith, or none.",
+   "sub": "I like that. Charity shouldn't be a hiding place. Not for any group, of any faith, or none."
+  },
+  {
+   "id": "p1_59",
+   "sec": "S4",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "The government says the bill isn't religion-specific, and has challenged critics to find one clause that targets minorities.",
+   "sub": "The government says the bill isn't religion-specific, and has challenged critics to find one clause that targets minorities."
+  },
+  {
+   "id": "p1_60",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "So the goal is right. And the gap is real.",
+   "sub": "So the goal is right. And the gap is real."
+  },
+  {
+   "id": "p1_61",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.5,
+   "tts": "But here's my problem.",
+   "sub": "But here's my problem."
+  },
+  {
+   "id": "p1_62",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "A power strong enough to take a building from a crook is strong enough to take one from a hospital.",
+   "sub": "A power strong enough to take a building from a crook is strong enough to take one from a hospital."
+  },
+  {
+   "id": "p1_63",
+   "sec": "S4",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "And this bill hands that power to an official, on a clock that isn't even written into the bill.",
+   "sub": "And this bill hands that power to an official, on a clock that isn't even written into the bill."
+  },
+  {
+   "id": "p1_64",
+   "sec": "S4",
+   "kind": "bridge",
+   "gap": 0.6,
+   "tts": "Christmas Day, twenty twenty-one, shows how that can go wrong. That's where part two begins.",
+   "sub": "Christmas Day, 2021, shows how that can go wrong. That's where Part 2 begins."
+  }
+ ]
+}

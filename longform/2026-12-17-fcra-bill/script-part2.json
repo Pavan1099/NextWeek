@@ -1,0 +1,323 @@
+{
+ "cycle": "2026-12-17-fcra-bill",
+ "part": 2,
+ "voice": "af_heart",
+ "lang": "en-us",
+ "speed": 1.05,
+ "status": "DRAFT from the Part 1 run (17 Dec 2026). Before voicing: re-check JPC extension granted? any 17-19 Dec news; verify MoC 'order asked centres' wording (Quint quotes MoC itself asking centres not to operate FC accounts — fix attribution); second source for FATF R8 'risk-based' line (FATF MER itself); second source for Telugu bishops quote; 'Most FCRA cases are about paperwork' is opinion — keep as opinion or cut; expand to 900-1,200 words.",
+ "note": "tts = spoken text (numbers spelled out); sub = subtitle text (digits). kind: fact | opinion | joke | bridge. gap = silence after the line (s).",
+ "lines": [
+  {
+   "id": "p2_01",
+   "sec": "S5",
+   "kind": "bridge",
+   "gap": 0.4,
+   "tts": "Before the hard part, some credit where it's due.",
+   "sub": "Before the hard part, some credit where it's due.",
+   "chapter": [
+    4,
+    "Two parts of this bill are softer than its critics admit"
+   ]
+  },
+  {
+   "id": "p2_02",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "Today, breaking this law can mean up to five years in prison. The bill cuts that to one.",
+   "sub": "Today, breaking this law can mean up to 5 years in prison. The bill cuts that to 1."
+  },
+  {
+   "id": "p2_03",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "That matters. Most F C R A cases are about paperwork, not plots. A missed form shouldn't cost five years of someone's life.",
+   "sub": "That matters. Most FCRA cases are about paperwork, not plots. A missed form shouldn't cost 5 years of someone's life."
+  },
+  {
+   "id": "p2_04",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Second, no investigation under the Act could start without the central government's prior approval.",
+   "sub": "Second, no investigation under the Act could start without the central government's prior approval."
+  },
+  {
+   "id": "p2_05",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "Critics read that as Delhi taking control. I read it as a brake. A police station in any state can't open an F C R A case on a whim.",
+   "sub": "Critics read that as Delhi taking control. I read it as a brake. A police station in any state can't open an FCRA case on a whim."
+  },
+  {
+   "id": "p2_06",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "I could be wrong, but those two changes are the opposite of draconian.",
+   "sub": "I could be wrong, but those two changes are the opposite of draconian."
+  },
+  {
+   "id": "p2_07",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Even some of the bill's critics accept the goal. The Telugu Catholic Bishops' Council told the committee the bill should protect national security while preserving legitimate charitable work.",
+   "sub": "Even some of the bill's critics accept the goal. The Telugu Catholic Bishops' Council told the committee the bill should protect national security while preserving legitimate charitable work."
+  },
+  {
+   "id": "p2_08",
+   "sec": "S5",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "The D M K says it opposes the bill in its present form, but could back it with amendments.",
+   "sub": "The DMK says it opposes the bill in its present form, but could back it with amendments."
+  },
+  {
+   "id": "p2_09",
+   "sec": "S5",
+   "kind": "opinion",
+   "gap": 0.5,
+   "tts": "So the argument isn't really whether to regulate. It's about one clause.",
+   "sub": "So the argument isn't really whether to regulate. It's about one clause."
+  },
+  {
+   "id": "p2_10",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "The asset clause needs a hearing, a clock and a judge.",
+   "sub": "The asset clause needs a hearing, a clock and a judge.",
+   "chapter": [
+    5,
+    "The asset clause needs a hearing, a clock and a judge"
+   ]
+  },
+  {
+   "id": "p2_11",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Here's the test case. The Missionaries of Charity, founded by Mother Teresa, runs over two hundred and forty homes in India.",
+   "sub": "Here's the test case. The Missionaries of Charity, founded by Mother Teresa, runs over 240 homes in India."
+  },
+  {
+   "id": "p2_12",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "On Christmas Day, twenty twenty-one, the Home Ministry refused to renew its licence, citing adverse inputs.",
+   "sub": "On Christmas Day, 2021, the Home Ministry refused to renew its licence, citing “adverse inputs”."
+  },
+  {
+   "id": "p2_13",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "The charity told its own centres not to touch their foreign accounts until it was sorted out.",
+   "sub": "The charity told its own centres not to touch their foreign accounts until it was sorted out."
+  },
+  {
+   "id": "p2_14",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.5,
+   "tts": "Two weeks later, on the eighth of January, the licence was restored.",
+   "sub": "Two weeks later, on 8 January, the licence was restored."
+  },
+  {
+   "id": "p2_15",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Now run that through this bill. As I read it, the lapse alone would have started moving its foreign-funded assets to the Designated Authority.",
+   "sub": "Now run that through this bill. As I read it, the lapse alone would have started moving its foreign-funded assets to the Designated Authority."
+  },
+  {
+   "id": "p2_16",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.5,
+   "tts": "For two weeks, an official would have been the custodian of homes for the dying. On inputs nobody outside the ministry has seen.",
+   "sub": "For two weeks, an official would have been the custodian of homes for the dying. On inputs nobody outside the ministry has seen."
+  },
+  {
+   "id": "p2_17",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "And there's no hearing first. The research group P R S notes that neither the Act nor the bill gives an organisation a chance to be heard before renewal is denied.",
+   "sub": "And there's no hearing first. The research group PRS notes that neither the Act nor the bill gives an organisation a chance to be heard before renewal is denied."
+  },
+  {
+   "id": "p2_18",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Under new rules from June, a group that spends less than ten lakh rupees of foreign money in two years can be judged inactive.",
+   "sub": "Under new rules from June, a group that spends less than ₹10 lakh of foreign money in two years can be judged inactive."
+  },
+  {
+   "id": "p2_19",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "So a small rural library could lose its licence, and then its building.",
+   "sub": "So a small rural library could lose its licence, and then its building."
+  },
+  {
+   "id": "p2_20",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.4,
+   "tts": "The global watchdog F A T F rated India only partially compliant on non-profits in twenty twenty-four, because supervision wasn't targeted at the groups actually at risk.",
+   "sub": "The global watchdog FATF rated India only “partially compliant” on non-profits in 2024, because supervision wasn't targeted at the groups actually at risk."
+  },
+  {
+   "id": "p2_21",
+   "sec": "S6",
+   "kind": "bridge",
+   "gap": 0.3,
+   "tts": "Here's the strongest case against the whole bill, as its opponents make it.",
+   "sub": "Here's the strongest case against the whole bill, as its opponents make it."
+  },
+  {
+   "id": "p2_22",
+   "sec": "S6",
+   "kind": "fact",
+   "gap": 0.3,
+   "tts": "Congress MP Manish Tewari says it gives wide and unguided executive control over property.",
+   "sub": "Congress MP Manish Tewari says it gives “wide and unguided executive control over property”."
+  },
+  {
+   "id": "p2_23",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "Their argument: any power to take buildings will be used against the groups a government dislikes. So don't create it.",
+   "sub": "Their argument: any power to take buildings will be used against the groups a government dislikes. So don't create it."
+  },
+  {
+   "id": "p2_24",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "I'll concede a lot of that. The fear isn't paranoid, when a licence can be refused and restored inside two weeks.",
+   "sub": "I'll concede a lot of that. The fear isn't paranoid, when a licence can be refused and restored inside two weeks."
+  },
+  {
+   "id": "p2_25",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "But killing the bill leaves the gap exactly where it is. Thousands of cancelled licences, and nobody clearly responsible for what they built.",
+   "sub": "But killing the bill leaves the gap exactly where it is. Thousands of cancelled licences, and nobody clearly responsible for what they built."
+  },
+  {
+   "id": "p2_26",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "The government has a fair point too. If you announce a hearing first, a crook can empty the account before it's held.",
+   "sub": "The government has a fair point too. If you announce a hearing first, a crook can empty the account before it's held."
+  },
+  {
+   "id": "p2_27",
+   "sec": "S6",
+   "kind": "opinion",
+   "gap": 0.5,
+   "tts": "That's solved by a freeze, not a seizure.",
+   "sub": "That's solved by a freeze, not a seizure."
+  },
+  {
+   "id": "p2_28",
+   "sec": "S7",
+   "kind": "bridge",
+   "gap": 0.3,
+   "tts": "So here's what I think the committee should write in.",
+   "sub": "So here's what I think the committee should write in."
+  },
+  {
+   "id": "p2_29",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "One. A hearing, and written reasons, before anything moves. Until then, a freeze. No sale, no transfer.",
+   "sub": "One. A hearing, and written reasons, before anything moves. Until then, a freeze. No sale, no transfer."
+  },
+  {
+   "id": "p2_30",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Two. Put the deadline in the Act. Twelve months, say. Not a number in rules the government can change on a Tuesday.",
+   "sub": "Two. Put the deadline in the Act. 12 months, say. Not a number in rules the government can change on a Tuesday."
+  },
+  {
+   "id": "p2_31",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Three. Nothing becomes the state's for good without a judge's order.",
+   "sub": "Three. Nothing becomes the state's for good without a judge's order."
+  },
+  {
+   "id": "p2_32",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.4,
+   "tts": "And publish the data. How many cancelled groups actually hold foreign-funded buildings? Nobody has told us.",
+   "sub": "And publish the data. How many cancelled groups actually hold foreign-funded buildings? Nobody has told us."
+  },
+  {
+   "id": "p2_33",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "What would change my mind? If that data shows misuse is rare, the asset clause is a fix for a problem we don't have.",
+   "sub": "What would change my mind? If that data shows misuse is rare, the asset clause is a fix for a problem we don't have."
+  },
+  {
+   "id": "p2_34",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.5,
+   "tts": "And if the government refuses a hearing and a judge, I'd oppose the bill as it stands.",
+   "sub": "And if the government refuses a hearing and a judge, I'd oppose the bill as it stands."
+  },
+  {
+   "id": "p2_35",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.3,
+   "tts": "Remember twenty-two thousand, four hundred and ninety-eight? Some of those deserved to go. Some were mistakes.",
+   "sub": "Remember 22,498? Some of those deserved to go. Some were mistakes."
+  },
+  {
+   "id": "p2_36",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.5,
+   "tts": "A good law can tell the difference. This one, as written, can't.",
+   "sub": "A good law can tell the difference. This one, as written, can't."
+  },
+  {
+   "id": "p2_37",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.6,
+   "tts": "So yes. Watch the foreign money. Just make sure someone is watching the watchman.",
+   "sub": "So yes. Watch the foreign money. Just make sure someone is watching the watchman."
+  },
+  {
+   "id": "p2_38",
+   "sec": "S7",
+   "kind": "opinion",
+   "gap": 0.8,
+   "tts": "Now you tell me. Should an official be able to take a charity's building without a judge saying yes? I'll read the comments.",
+   "sub": "Now you tell me. Should an official be able to take a charity's building without a judge saying yes? I'll read the comments."
+  }
+ ]
+}

@@ -1,0 +1,1463 @@
+{
+ "dur": 330.357,
+ "title": [
+  8.806,
+  12.406
+ ],
+ "sections": [
+  {
+   "id": "S1",
+   "style": "caption-news",
+   "t0": 0.0,
+   "t1": 52.337
+  },
+  {
+   "id": "S2",
+   "style": "news-package",
+   "t0": 52.337,
+   "t1": 137.652
+  },
+  {
+   "id": "S3",
+   "style": "kino-montage",
+   "t0": 137.652,
+   "t1": 238.072
+  },
+  {
+   "id": "S4",
+   "style": "caption-news",
+   "t0": 238.072,
+   "t1": 330.357
+  }
+ ],
+ "lines": [
+  {
+   "id": "p1_01",
+   "wav": "p1_01",
+   "off": 0.0,
+   "dur": 2.621,
+   "t0": 0.45,
+   "t1": 3.071,
+   "sec": "S1",
+   "kind": "fact",
+   "sub": "22,498.",
+   "chunks": [
+    {
+     "t0": 0.45,
+     "t1": 3.071,
+     "text": "22,498."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p1_02",
+   "wav": "p1_02",
+   "off": 0.0,
+   "dur": 4.935,
+   "t0": 3.571,
+   "t1": 8.506,
+   "sec": "S1",
+   "kind": "fact",
+   "sub": "That's how many Indian organisations have had their licence to take foreign money cancelled.",
+   "chunks": [
+    {
+     "t0": 3.571,
+     "t1": 6.933,
+     "text": "That's how many Indian organisations have had their licence to"
+    },
+    {
+     "t0": 6.933,
+     "t1": 8.506,
+     "text": "take foreign money cancelled."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_03",
+   "wav": "p1_03",
+   "off": 0.0,
+   "dur": 2.1,
+   "t0": 12.556,
+   "t1": 14.656,
+   "sec": "S1",
+   "kind": "fact",
+   "sub": "About 14,000 still hold one.",
+   "chunks": [
+    {
+     "t0": 12.556,
+     "t1": 14.656,
+     "text": "About 14,000 still hold one."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_04",
+   "wav": "p1_04",
+   "off": 0.0,
+   "dur": 4.682,
+   "t0": 14.956,
+   "t1": 19.638,
+   "sec": "S1",
+   "kind": "fact",
+   "sub": "And some of the cancelled ones built things with that money. Hostels. Clinics. Schools.",
+   "chunks": [
+    {
+     "t0": 14.956,
+     "t1": 18.223,
+     "text": "And some of the cancelled ones built things with that money."
+    },
+    {
+     "t0": 18.223,
+     "t1": 19.638,
+     "text": "Hostels. Clinics. Schools."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_05",
+   "wav": "p1_05",
+   "off": 0.0,
+   "dur": 2.536,
+   "t0": 19.938,
+   "t1": 22.474,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "So when the licence goes, who owns the building?",
+   "chunks": [
+    {
+     "t0": 19.938,
+     "t1": 22.474,
+     "text": "So when the licence goes, who owns the building?"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_06",
+   "wav": "p1_06",
+   "off": 0.0,
+   "dur": 5.899,
+   "t0": 23.074,
+   "t1": 28.973,
+   "sec": "S1",
+   "kind": "fact",
+   "sub": "Parliament has a bill that answers that question. The FCRA Amendment Bill, 2026.",
+   "chunks": [
+    {
+     "t0": 23.074,
+     "t1": 26.733,
+     "text": "Parliament has a bill that answers that question."
+    },
+    {
+     "t0": 26.733,
+     "t1": 28.973,
+     "text": "The FCRA Amendment Bill, 2026."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_07",
+   "wav": "p1_07",
+   "off": 0.0,
+   "dur": 1.438,
+   "t0": 29.273,
+   "t1": 30.711,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "I think India should pass it.",
+   "chunks": [
+    {
+     "t0": 29.273,
+     "t1": 30.711,
+     "text": "I think India should pass it."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p1_08",
+   "wav": "p1_08",
+   "off": 0.0,
+   "dur": 1.504,
+   "t0": 31.211,
+   "t1": 32.715,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "Just not the way it's written.",
+   "chunks": [
+    {
+     "t0": 31.211,
+     "t1": 32.715,
+     "text": "Just not the way it's written."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_09",
+   "wav": "p1_09",
+   "off": 0.0,
+   "dur": 4.541,
+   "t0": 33.315,
+   "t1": 37.856,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "Here's my case in one line. Foreign money in India should answer to Indian law.",
+   "chunks": [
+    {
+     "t0": 33.315,
+     "t1": 37.856,
+     "text": "Here's my case in one line. Foreign money in India should answer to Indian law."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_10",
+   "wav": "p1_10",
+   "off": 0.0,
+   "dur": 3.975,
+   "t0": 38.156,
+   "t1": 42.131,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "And a law that can take a charity's building should have to answer to a judge.",
+   "chunks": [
+    {
+     "t0": 38.156,
+     "t1": 41.202,
+     "text": "And a law that can take a charity's building should have to"
+    },
+    {
+     "t0": 41.202,
+     "t1": 42.131,
+     "text": "answer to a judge."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_11",
+   "wav": "p1_11",
+   "off": 0.0,
+   "dur": 3.951,
+   "t0": 42.431,
+   "t1": 46.382,
+   "sec": "S1",
+   "kind": "opinion",
+   "sub": "So: pass it, with three fixes. A hearing, a deadline, and a judge.",
+   "chunks": [
+    {
+     "t0": 42.431,
+     "t1": 44.255,
+     "text": "So: pass it, with three fixes."
+    },
+    {
+     "t0": 44.255,
+     "t1": 46.382,
+     "text": "A hearing, a deadline, and a judge."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_12",
+   "wav": "p1_12",
+   "off": 0.0,
+   "dur": 5.505,
+   "t0": 46.782,
+   "t1": 52.287,
+   "sec": "S1",
+   "kind": "bridge",
+   "sub": "First, what the bill does. Then why policing foreign money is fair, and the gap this bill closes.",
+   "chunks": [
+    {
+     "t0": 46.782,
+     "t1": 50.28,
+     "text": "First, what the bill does. Then why policing foreign money is"
+    },
+    {
+     "t0": 50.28,
+     "t1": 52.287,
+     "text": "fair, and the gap this bill closes."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_13",
+   "wav": "p1_13",
+   "off": 0.0,
+   "dur": 2.9,
+   "t0": 52.687,
+   "t1": 55.587,
+   "sec": "S2",
+   "kind": "bridge",
+   "sub": "This bill is about what happens after the licence dies.",
+   "chunks": [
+    {
+     "t0": 52.687,
+     "t1": 55.587,
+     "text": "This bill is about what happens after the licence dies."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    1,
+    "This bill is about what happens after the licence dies"
+   ]
+  },
+  {
+   "id": "p1_14",
+   "wav": "p1_14",
+   "off": 0.0,
+   "dur": 5.704,
+   "t0": 55.987,
+   "t1": 61.691,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "FCRA is the law that decides who in India can take money from abroad, and what they can do with it.",
+   "chunks": [
+    {
+     "t0": 55.987,
+     "t1": 59.537,
+     "text": "FCRA is the law that decides who in India can take money from"
+    },
+    {
+     "t0": 59.537,
+     "t1": 61.691,
+     "text": "abroad, and what they can do with it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_15",
+   "wav": "p1_15",
+   "off": 0.0,
+   "dur": 5.742,
+   "t0": 61.991,
+   "t1": 67.733,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "An NGO needs a certificate from the Home Ministry. It lasts five years, and has to be renewed.",
+   "chunks": [
+    {
+     "t0": 61.991,
+     "t1": 65.078,
+     "text": "An NGO needs a certificate from the Home Ministry."
+    },
+    {
+     "t0": 65.078,
+     "t1": 67.733,
+     "text": "It lasts five years, and has to be renewed."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_16",
+   "wav": "p1_16",
+   "off": 0.0,
+   "dur": 4.926,
+   "t0": 68.033,
+   "t1": 72.959,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "Parties, election candidates, judges and the news media can't take this money at all.",
+   "chunks": [
+    {
+     "t0": 68.033,
+     "t1": 71.61,
+     "text": "Parties, election candidates, judges and the news media can't"
+    },
+    {
+     "t0": 71.61,
+     "t1": 72.959,
+     "text": "take this money at all."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_17",
+   "wav": "p1_17",
+   "off": 0.0,
+   "dur": 4.108,
+   "t0": 73.259,
+   "t1": 77.367,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "On 25 March, the government brought this amendment to the Lok Sabha.",
+   "chunks": [
+    {
+     "t0": 73.259,
+     "t1": 77.367,
+     "text": "On 25 March, the government brought this amendment to the Lok Sabha."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_18",
+   "wav": "p1_18",
+   "off": 0.0,
+   "dur": 6.315,
+   "t0": 77.667,
+   "t1": 83.982,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "In August, it went to a joint committee of 31 MPs, chaired by the BJP's Sanjay Jaiswal.",
+   "chunks": [
+    {
+     "t0": 77.667,
+     "t1": 82.146,
+     "text": "In August, it went to a joint committee of 31 MPs, chaired by"
+    },
+    {
+     "t0": 82.146,
+     "t1": 83.982,
+     "text": "the BJP's Sanjay Jaiswal."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_19",
+   "wav": "p1_19",
+   "off": 0.0,
+   "dur": 1.81,
+   "t0": 84.382,
+   "t1": 86.192,
+   "sec": "S2",
+   "kind": "bridge",
+   "sub": "The heart of it works in four steps.",
+   "chunks": [
+    {
+     "t0": 84.382,
+     "t1": 86.192,
+     "text": "The heart of it works in four steps."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_20",
+   "wav": "p1_20",
+   "off": 0.0,
+   "dur": 4.564,
+   "t0": 86.492,
+   "t1": 91.056,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "One. The licence ends. Cancelled, surrendered, or simply not renewed in time.",
+   "chunks": [
+    {
+     "t0": 86.492,
+     "t1": 91.056,
+     "text": "One. The licence ends. Cancelled, surrendered, or simply not renewed in time."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_21",
+   "wav": "p1_21",
+   "off": 0.0,
+   "dur": 6.603,
+   "t0": 91.356,
+   "t1": 97.959,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "Two. The foreign money, and everything it paid for, moves provisionally to a new body: the Designated Authority.",
+   "chunks": [
+    {
+     "t0": 91.356,
+     "t1": 94.747,
+     "text": "Two. The foreign money, and everything it paid for, moves"
+    },
+    {
+     "t0": 94.747,
+     "t1": 97.959,
+     "text": "provisionally to a new body: the Designated Authority."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_22",
+   "wav": "p1_22",
+   "off": 0.0,
+   "dur": 3.301,
+   "t0": 98.259,
+   "t1": 101.56,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "Three. If the licence comes back, the assets come back too.",
+   "chunks": [
+    {
+     "t0": 98.259,
+     "t1": 101.56,
+     "text": "Three. If the licence comes back, the assets come back too."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_23",
+   "wav": "p1_23",
+   "off": 0.0,
+   "dur": 5.566,
+   "t0": 101.86,
+   "t1": 107.426,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "Four. If it doesn't come back within a period the government will set later, the assets are the state's for good.",
+   "chunks": [
+    {
+     "t0": 101.86,
+     "t1": 104.842,
+     "text": "Four. If it doesn't come back within a period the government"
+    },
+    {
+     "t0": 104.842,
+     "t1": 107.426,
+     "text": "will set later, the assets are the state's for good."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_24",
+   "wav": "p1_24",
+   "off": 0.0,
+   "dur": 5.419,
+   "t0": 107.726,
+   "t1": 113.145,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "It can hand them to a ministry, or sell them. The money goes to the Consolidated Fund of India.",
+   "chunks": [
+    {
+     "t0": 107.726,
+     "t1": 110.32,
+     "text": "It can hand them to a ministry, or sell them."
+    },
+    {
+     "t0": 110.32,
+     "t1": 113.145,
+     "text": "The money goes to the Consolidated Fund of India."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_25",
+   "wav": "p1_25",
+   "off": 0.0,
+   "dur": 7.519,
+   "t0": 113.545,
+   "t1": 121.064,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "If a building was only partly paid for from abroad, the whole building still moves. The NGO can ask for its Indian share back.",
+   "chunks": [
+    {
+     "t0": 113.545,
+     "t1": 117.214,
+     "text": "If a building was only partly paid for from abroad, the whole"
+    },
+    {
+     "t0": 117.214,
+     "t1": 121.064,
+     "text": "building still moves. The NGO can ask for its Indian share back."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_26",
+   "wav": "p1_26",
+   "off": 0.0,
+   "dur": 4.801,
+   "t0": 121.364,
+   "t1": 126.165,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "And a place of worship stays one. The bill says its religious character must be kept.",
+   "chunks": [
+    {
+     "t0": 121.364,
+     "t1": 123.25,
+     "text": "And a place of worship stays one."
+    },
+    {
+     "t0": 123.25,
+     "t1": 126.165,
+     "text": "The bill says its religious character must be kept."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_27",
+   "wav": "p1_27",
+   "off": 0.0,
+   "dur": 7.688,
+   "t0": 126.465,
+   "t1": 134.153,
+   "sec": "S2",
+   "kind": "fact",
+   "sub": "On 9 December, the committee decided to ask for more time. If it gets it, the bill is unlikely to come up this Winter Session.",
+   "chunks": [
+    {
+     "t0": 126.465,
+     "t1": 130.032,
+     "text": "On 9 December, the committee decided to ask for more time."
+    },
+    {
+     "t0": 130.032,
+     "t1": 134.153,
+     "text": "If it gets it, the bill is unlikely to come up this Winter Session."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_28",
+   "wav": "p1_28",
+   "off": 0.0,
+   "dur": 3.049,
+   "t0": 134.553,
+   "t1": 137.602,
+   "sec": "S2",
+   "kind": "bridge",
+   "sub": "That's what it does. Now, is the idea behind it fair?",
+   "chunks": [
+    {
+     "t0": 134.553,
+     "t1": 137.602,
+     "text": "That's what it does. Now, is the idea behind it fair?"
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_29",
+   "wav": "p1_29",
+   "off": 0.0,
+   "dur": 2.937,
+   "t0": 138.002,
+   "t1": 140.939,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "Policing foreign money is not an attack on charity.",
+   "chunks": [
+    {
+     "t0": 138.002,
+     "t1": 140.939,
+     "text": "Policing foreign money is not an attack on charity."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    2,
+    "Policing foreign money is not an attack on charity"
+   ]
+  },
+  {
+   "id": "p1_30",
+   "wav": "p1_30",
+   "off": 0.0,
+   "dur": 3.23,
+   "t0": 141.339,
+   "t1": 144.569,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "I think the idea is fair. And it's older than this government.",
+   "chunks": [
+    {
+     "t0": 141.339,
+     "t1": 144.569,
+     "text": "I think the idea is fair. And it's older than this government."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_31",
+   "wav": "p1_31",
+   "off": 0.0,
+   "dur": 5.449,
+   "t0": 144.869,
+   "t1": 150.318,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "India's first foreign contribution law came in 1976, during the Emergency.",
+   "chunks": [
+    {
+     "t0": 144.869,
+     "t1": 150.318,
+     "text": "India's first foreign contribution law came in 1976, during the Emergency."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_32",
+   "wav": "p1_32",
+   "off": 0.0,
+   "dur": 3.627,
+   "t0": 150.618,
+   "t1": 154.245,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "The fear then was foreign powers paying to shape Indian politics.",
+   "chunks": [
+    {
+     "t0": 150.618,
+     "t1": 154.245,
+     "text": "The fear then was foreign powers paying to shape Indian politics."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_33",
+   "wav": "p1_33",
+   "off": 0.0,
+   "dur": 4.19,
+   "t0": 154.545,
+   "t1": 158.735,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "In 2010, a Congress-led government replaced it with a stricter law.",
+   "chunks": [
+    {
+     "t0": 154.545,
+     "t1": 158.735,
+     "text": "In 2010, a Congress-led government replaced it with a stricter law."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_34",
+   "wav": "p1_34",
+   "off": 0.0,
+   "dur": 3.354,
+   "t0": 159.035,
+   "t1": 162.389,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "And when that bill reached the Lok Sabha, the opposition backed it.",
+   "chunks": [
+    {
+     "t0": 159.035,
+     "t1": 162.389,
+     "text": "And when that bill reached the Lok Sabha, the opposition backed it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_35",
+   "wav": "p1_35",
+   "off": 0.0,
+   "dur": 6.037,
+   "t0": 162.689,
+   "t1": 168.726,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "BJP MP Nishikant Dubey, 27 Aug 2010: \u201cOn behalf of my party, I stand in support of this bill.\u201d (translated)",
+   "chunks": [
+    {
+     "t0": 162.689,
+     "t1": 164.739,
+     "text": "BJP MP Nishikant Dubey, 27 Aug 2010:"
+    },
+    {
+     "t0": 164.739,
+     "t1": 168.726,
+     "text": "\u201cOn behalf of my party, I stand in support of this bill.\u201d (translated)"
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_36",
+   "wav": "p1_36",
+   "off": 0.0,
+   "dur": 2.592,
+   "t0": 169.126,
+   "t1": 171.718,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "In 2020, this government tightened it again.",
+   "chunks": [
+    {
+     "t0": 169.126,
+     "t1": 171.718,
+     "text": "In 2020, this government tightened it again."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_37",
+   "wav": "p1_37",
+   "off": 0.0,
+   "dur": 4.307,
+   "t0": 172.018,
+   "t1": 176.325,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "So this isn't one party's obsession. Both sides have pulled this rope tighter.",
+   "chunks": [
+    {
+     "t0": 172.018,
+     "t1": 174.032,
+     "text": "So this isn't one party's obsession."
+    },
+    {
+     "t0": 174.032,
+     "t1": 176.325,
+     "text": "Both sides have pulled this rope tighter."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_38",
+   "wav": "p1_38",
+   "off": 0.0,
+   "dur": 5.534,
+   "t0": 176.725,
+   "t1": 182.259,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "And the Supreme Court has said it's allowed. In April 2022, it upheld the last tightening.",
+   "chunks": [
+    {
+     "t0": 176.725,
+     "t1": 179.461,
+     "text": "And the Supreme Court has said it's allowed."
+    },
+    {
+     "t0": 179.461,
+     "t1": 182.259,
+     "text": "In April 2022, it upheld the last tightening."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_39",
+   "wav": "p1_39",
+   "off": 0.0,
+   "dur": 5.289,
+   "t0": 182.559,
+   "t1": 187.848,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "Its words: \u201cReceiving foreign donations cannot be an absolute or even a vested right.\u201d",
+   "chunks": [
+    {
+     "t0": 182.559,
+     "t1": 186.541,
+     "text": "Its words: \u201cReceiving foreign donations cannot be an absolute or"
+    },
+    {
+     "t0": 186.541,
+     "t1": 187.848,
+     "text": "even a vested right.\u201d"
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_40",
+   "wav": "p1_40",
+   "off": 0.0,
+   "dur": 5.504,
+   "t0": 188.448,
+   "t1": 193.952,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "It also called the idea that foreign money can sway a country's politics \u201cglobally recognised\u201d.",
+   "chunks": [
+    {
+     "t0": 188.448,
+     "t1": 192.137,
+     "text": "It also called the idea that foreign money can sway a country's"
+    },
+    {
+     "t0": 192.137,
+     "t1": 193.952,
+     "text": "politics \u201cglobally recognised\u201d."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_41",
+   "wav": "p1_41",
+   "off": 0.0,
+   "dur": 4.444,
+   "t0": 194.252,
+   "t1": 198.696,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "Here's how I see it. Nobody wants a political party run on foreign cheques.",
+   "chunks": [
+    {
+     "t0": 194.252,
+     "t1": 198.696,
+     "text": "Here's how I see it. Nobody wants a political party run on foreign cheques."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_42",
+   "wav": "p1_42",
+   "off": 0.0,
+   "dur": 7.833,
+   "t0": 198.996,
+   "t1": 206.829,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "An organisation that campaigns on dams, mines or laws is in a similar business. It's trying to change what India decides.",
+   "chunks": [
+    {
+     "t0": 198.996,
+     "t1": 202.978,
+     "text": "An organisation that campaigns on dams, mines or laws is in a"
+    },
+    {
+     "t0": 202.978,
+     "t1": 206.829,
+     "text": "similar business. It's trying to change what India decides."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_43",
+   "wav": "p1_43",
+   "off": 0.0,
+   "dur": 5.525,
+   "t0": 207.129,
+   "t1": 212.654,
+   "sec": "S3",
+   "kind": "fact",
+   "sub": "The committee's chairman points to protests against the Narmada dam and the Kudankulam nuclear plant.",
+   "chunks": [
+    {
+     "t0": 207.129,
+     "t1": 210.61,
+     "text": "The committee's chairman points to protests against the Narmada"
+    },
+    {
+     "t0": 210.61,
+     "t1": 212.654,
+     "text": "dam and the Kudankulam nuclear plant."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_44",
+   "wav": "p1_44",
+   "off": 0.0,
+   "dur": 4.191,
+   "t0": 212.954,
+   "t1": 217.145,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "That's his example, and it's fiercely disputed. But the principle doesn't need it.",
+   "chunks": [
+    {
+     "t0": 212.954,
+     "t1": 215.386,
+     "text": "That's his example, and it's fiercely disputed."
+    },
+    {
+     "t0": 215.386,
+     "t1": 217.145,
+     "text": "But the principle doesn't need it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_45",
+   "wav": "p1_45",
+   "off": 0.0,
+   "dur": 7.083,
+   "t0": 217.445,
+   "t1": 224.528,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "Most foreign money isn't sinister at all. A family abroad paying for a village school. A foundation paying for vaccines.",
+   "chunks": [
+    {
+     "t0": 217.445,
+     "t1": 219.906,
+     "text": "Most foreign money isn't sinister at all."
+    },
+    {
+     "t0": 219.906,
+     "t1": 222.547,
+     "text": "A family abroad paying for a village school."
+    },
+    {
+     "t0": 222.547,
+     "t1": 224.528,
+     "text": "A foundation paying for vaccines."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_46",
+   "wav": "p1_46",
+   "off": 0.0,
+   "dur": 4.453,
+   "t0": 224.828,
+   "t1": 229.281,
+   "sec": "S3",
+   "kind": "opinion",
+   "sub": "That's exactly why the rules should be clear. So the honest ones have nothing to fear.",
+   "chunks": [
+    {
+     "t0": 224.828,
+     "t1": 227.185,
+     "text": "That's exactly why the rules should be clear."
+    },
+    {
+     "t0": 227.185,
+     "t1": 229.281,
+     "text": "So the honest ones have nothing to fear."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_47",
+   "wav": "p1_47",
+   "off": 0.0,
+   "dur": 8.341,
+   "t0": 229.581,
+   "t1": 237.922,
+   "sec": "S3",
+   "kind": "joke",
+   "sub": "Asking where money came from isn't an insult. My bank asks for my PAN card if I deposit more than \u20b950,000 in cash.",
+   "chunks": [
+    {
+     "t0": 229.581,
+     "t1": 232.903,
+     "text": "Asking where money came from isn't an insult."
+    },
+    {
+     "t0": 232.903,
+     "t1": 237.922,
+     "text": "My bank asks for my PAN card if I deposit more than \u20b950,000 in cash."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p1_48",
+   "wav": "p1_48",
+   "off": 0.0,
+   "dur": 1.883,
+   "t0": 238.422,
+   "t1": 240.305,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "The gap this bill closes is real.",
+   "chunks": [
+    {
+     "t0": 238.422,
+     "t1": 240.305,
+     "text": "The gap this bill closes is real."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    3,
+    "The gap this bill closes is real"
+   ]
+  },
+  {
+   "id": "p1_49",
+   "wav": "p1_49",
+   "off": 0.0,
+   "dur": 5.678,
+   "t0": 240.705,
+   "t1": 246.383,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "Look at the official register. 14,449 licences active.",
+   "chunks": [
+    {
+     "t0": 240.705,
+     "t1": 243.919,
+     "text": "Look at the official register."
+    },
+    {
+     "t0": 243.919,
+     "t1": 246.383,
+     "text": "14,449 licences active."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_50",
+   "wav": "p1_50",
+   "off": 0.0,
+   "dur": 7.343,
+   "t0": 246.683,
+   "t1": 254.026,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "22,498 cancelled. Another 15,212 deemed expired.",
+   "chunks": [
+    {
+     "t0": 246.683,
+     "t1": 254.026,
+     "text": "22,498 cancelled. Another 15,212 deemed expired."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_51",
+   "wav": "p1_51",
+   "off": 0.0,
+   "dur": 8.371,
+   "t0": 254.426,
+   "t1": 262.797,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "Between 2019 and 2022, about 13,500 groups received over \u20b955,000 crore from abroad.",
+   "chunks": [
+    {
+     "t0": 254.426,
+     "t1": 260.959,
+     "text": "Between 2019 and 2022, about 13,500 groups received over \u20b955,000"
+    },
+    {
+     "t0": 260.959,
+     "t1": 262.797,
+     "text": "crore from abroad."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_52",
+   "wav": "p1_52",
+   "off": 0.0,
+   "dur": 3.838,
+   "t0": 263.097,
+   "t1": 266.935,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "That's real money. And some of it became land, buildings and vehicles.",
+   "chunks": [
+    {
+     "t0": 263.097,
+     "t1": 266.935,
+     "text": "That's real money. And some of it became land, buildings and vehicles."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_53",
+   "wav": "p1_53",
+   "off": 0.0,
+   "dur": 4.602,
+   "t0": 267.235,
+   "t1": 271.837,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "The current law says those assets go to an authority \u201cas may be prescribed\u201d.",
+   "chunks": [
+    {
+     "t0": 267.235,
+     "t1": 271.837,
+     "text": "The current law says those assets go to an authority \u201cas may be prescribed\u201d."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_54",
+   "wav": "p1_54",
+   "off": 0.0,
+   "dur": 5.248,
+   "t0": 272.137,
+   "t1": 277.385,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "The government's own bill says this has led to \u201cadministrative uncertainty and scope for misuse\u201d.",
+   "chunks": [
+    {
+     "t0": 272.137,
+     "t1": 275.526,
+     "text": "The government's own bill says this has led to \u201cadministrative"
+    },
+    {
+     "t0": 275.526,
+     "t1": 277.385,
+     "text": "uncertainty and scope for misuse\u201d."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_55",
+   "wav": "p1_55",
+   "off": 0.0,
+   "dur": 7.906,
+   "t0": 277.785,
+   "t1": 285.691,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "Picture it. A licence lapses. The trustees quietly sell the hostel, and the money that came for children ends up in somebody's flat.",
+   "chunks": [
+    {
+     "t0": 277.785,
+     "t1": 279.549,
+     "text": "Picture it. A licence lapses."
+    },
+    {
+     "t0": 279.549,
+     "t1": 283.258,
+     "text": "The trustees quietly sell the hostel, and the money that came"
+    },
+    {
+     "t0": 283.258,
+     "t1": 285.691,
+     "text": "for children ends up in somebody's flat."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_56",
+   "wav": "p1_56",
+   "off": 0.0,
+   "dur": 2.121,
+   "t0": 285.991,
+   "t1": 288.112,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "A law should stop that. This one would.",
+   "chunks": [
+    {
+     "t0": 285.991,
+     "t1": 288.112,
+     "text": "A law should stop that. This one would."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_57",
+   "wav": "p1_57",
+   "off": 0.0,
+   "dur": 7.447,
+   "t0": 288.512,
+   "t1": 295.959,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "It also puts names on responsibility. Trustees and office bearers are presumed liable, unless they show they took due care.",
+   "chunks": [
+    {
+     "t0": 288.512,
+     "t1": 290.789,
+     "text": "It also puts names on responsibility."
+    },
+    {
+     "t0": 290.789,
+     "t1": 294.482,
+     "text": "Trustees and office bearers are presumed liable, unless they"
+    },
+    {
+     "t0": 294.482,
+     "t1": 295.959,
+     "text": "show they took due care."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_58",
+   "wav": "p1_58",
+   "off": 0.0,
+   "dur": 5.075,
+   "t0": 296.259,
+   "t1": 301.334,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "I like that. Charity shouldn't be a hiding place. Not for any group, of any faith, or none.",
+   "chunks": [
+    {
+     "t0": 296.259,
+     "t1": 299.022,
+     "text": "I like that. Charity shouldn't be a hiding place."
+    },
+    {
+     "t0": 299.022,
+     "t1": 301.334,
+     "text": "Not for any group, of any faith, or none."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_59",
+   "wav": "p1_59",
+   "off": 0.0,
+   "dur": 6.933,
+   "t0": 301.634,
+   "t1": 308.567,
+   "sec": "S4",
+   "kind": "fact",
+   "sub": "The government says the bill isn't religion-specific, and has challenged critics to find one clause that targets minorities.",
+   "chunks": [
+    {
+     "t0": 301.634,
+     "t1": 305.072,
+     "text": "The government says the bill isn't religion-specific, and has"
+    },
+    {
+     "t0": 305.072,
+     "t1": 308.567,
+     "text": "challenged critics to find one clause that targets minorities."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_60",
+   "wav": "p1_60",
+   "off": 0.0,
+   "dur": 2.349,
+   "t0": 308.967,
+   "t1": 311.316,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "So the goal is right. And the gap is real.",
+   "chunks": [
+    {
+     "t0": 308.967,
+     "t1": 311.316,
+     "text": "So the goal is right. And the gap is real."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p1_61",
+   "wav": "p1_61",
+   "off": 0.0,
+   "dur": 1.266,
+   "t0": 311.916,
+   "t1": 313.182,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "But here's my problem.",
+   "chunks": [
+    {
+     "t0": 311.916,
+     "t1": 313.182,
+     "text": "But here's my problem."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p1_62",
+   "wav": "p1_62",
+   "off": 0.0,
+   "dur": 4.939,
+   "t0": 313.682,
+   "t1": 318.621,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "A power strong enough to take a building from a crook is strong enough to take one from a hospital.",
+   "chunks": [
+    {
+     "t0": 313.682,
+     "t1": 316.857,
+     "text": "A power strong enough to take a building from a crook is strong"
+    },
+    {
+     "t0": 316.857,
+     "t1": 318.621,
+     "text": "enough to take one from a hospital."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p1_63",
+   "wav": "p1_63",
+   "off": 0.0,
+   "dur": 4.76,
+   "t0": 318.921,
+   "t1": 323.681,
+   "sec": "S4",
+   "kind": "opinion",
+   "sub": "And this bill hands that power to an official, on a clock that isn't even written into the bill.",
+   "chunks": [
+    {
+     "t0": 318.921,
+     "t1": 322.028,
+     "text": "And this bill hands that power to an official, on a clock that"
+    },
+    {
+     "t0": 322.028,
+     "t1": 323.681,
+     "text": "isn't even written into the bill."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p1_64",
+   "wav": "p1_64",
+   "off": 0.0,
+   "dur": 5.076,
+   "t0": 324.081,
+   "t1": 329.157,
+   "sec": "S4",
+   "kind": "bridge",
+   "sub": "Christmas Day, 2021, shows how that can go wrong. That's where Part 2 begins.",
+   "chunks": [
+    {
+     "t0": 324.081,
+     "t1": 327.354,
+     "text": "Christmas Day, 2021, shows how that can go wrong."
+    },
+    {
+     "t0": 327.354,
+     "t1": 329.157,
+     "text": "That's where Part 2 begins."
+    }
+   ],
+   "gap": 0.6
+  }
+ ]
+}

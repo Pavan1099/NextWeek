@@ -1,0 +1,9 @@
+# Part 1 source (cycle 2026-12-17-fcra-bill) — reuse for Part 2
+- Library: lemo-opuscar (clone per the long-form brief), LIB=~/lemo-opuscar, voice+music tiers.
+- Layout: ~/lf/common/{common.js,kit.js,kino.js,fcra1.js,mix.py,finish.sh,logo.png,fonts/} ; ~/lf/<cycle>-partN/{timeline.json,voice/,media/img (+index.json),sec/S*/index.html (symlinks to common + media + timeline)}.
+- Fonts (OFL) from raw.githubusercontent.com/google/fonts/main/ofl/: Oswald, InterTight, IBMPlexMono-SemiBold (PlexMono), BarlowCondensed ExtraBold/SemiBold (BarlowXB/BarlowSB), SourceSerif4-Italic (SerifItalic), Caveat, Newsreader, SpaceMono-Bold.
+- common.js = the shared layer (subtitles, tags, logo bug, chapter card, title card, purple push-through band). kit.js = caption-news / news-package / visual-investigation helpers. kino.js = kino-montage kit (tags use the shared tag design). fcra1.js = Part 1 sections S1–S4. Write fcra2.js for S5 (news-package), S6 (visual-investigation), S7 (caption-news); Part 2 has no title card (lead 0.6).
+- media index.json maps each slot to the picture actually used (tags read it, so a fallback never carries a wrong tag).
+- Build: python3 build_timeline.py <script.json> <part dir> [title_after_id] → voice (core/tts/tts.py, af_heart, en-us, 1.05) → prep.py → tools/gstill.py stills → readcheck.mjs per section → video.mjs per section (--fps 24 --workers 2) → SIL=<ids> mix.py <part dir> → CRF=20 finish.sh <part dir> <N>.
+- Commons is heavily rate-limited from the cloud workspace (429 + cirrussearch-too-busy): use cat.py (category listings) rather than search; downloads via thumb.py, serially. archive.org is fast: propix (PIB photo mirror, CC0), eparlib (Lok Sabha debates, PD), Global Lives Project (CC BY 3.0 video, check subjects).
+- Do NOT pair Missionaries of Charity photos with lines about cancelled licences or hypothetical misuse (their licence was restored in Jan 2022); they belong to the Christmas 2021 test case in Part 2.
