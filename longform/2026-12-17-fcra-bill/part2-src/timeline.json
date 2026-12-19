@@ -31,17 +31,12 @@
    "t1": 4.739,
    "sec": "S5",
    "kind": "bridge",
-   "sub": "Christmas Day, twenty twenty-one. I promised you that story, and it's coming.",
+   "sub": "Christmas Day, 2021. I promised you that story, and it's coming.",
    "chunks": [
     {
      "t0": 0.6,
-     "t1": 2.397,
-     "text": "Christmas Day, twenty twenty-one."
-    },
-    {
-     "t0": 2.397,
      "t1": 4.739,
-     "text": "I promised you that story, and it's coming."
+     "text": "Christmas Day, 2021. I promised you that story, and it's coming."
     }
    ],
    "gap": 0.3

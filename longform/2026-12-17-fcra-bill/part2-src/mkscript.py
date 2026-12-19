@@ -2,7 +2,7 @@ import json, re
 S=[]  # (id, sec, kind, gap, tts, sub, chapter)
 def L(sec,kind,tts,sub=None,gap=.3,ch=None):
     S.append(dict(id=f"p2_{len(S)+1:02d}",sec=sec,kind=kind,gap=gap,tts=tts,sub=sub or tts,**({'chapter':ch} if ch else {})))
-L('S5','bridge',"Christmas Day, twenty twenty-one. I promised you that story, and it's coming.")
+L("S5","bridge","Christmas Day, twenty twenty-one. I promised you that story, and it's coming.","Christmas Day, 2021. I promised you that story, and it's coming.")
 L('S5','bridge',"But first, some credit where it's due. Because this bill isn't all bad.",gap=.4)
 L('S5','opinion',"Two parts of it are softer than its critics admit.",ch=[4,"Two parts of this bill are softer than its critics admit"],gap=.4)
 L('S5','fact',"Today, breaking this law can mean up to five years in prison.","Today, breaking this law can mean up to 5 years in prison.")
