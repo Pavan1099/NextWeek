@@ -25,3 +25,16 @@
 Not used (checked and rejected): Kudankulam NPP.jpg (IAEA/Petr Pavlicek, "Attribution" tag but IAEA Imagebank is usually CC BY-SA → not cleared); President Clinton's address to Parliament 2000 (PD, but only the podium; off-topic); Global Lives Project Delhi 2014 (CC BY 3.0; shots dominated by a private individual).
 
 Voice: Kokoro-82M (Apache 2.0), af_heart. Score and foley synthesised in code (numpy). Fonts (OFL): Oswald, Inter Tight, IBM Plex Mono, Barlow Condensed, Source Serif 4, Space Mono.
+
+## Part 2 — additional real material (all reusable)
+| Slot | What it is | Source page | Licence | Credit |
+|---|---|---|---|---|
+| moc_house2012 | Missionaries of Charity Mother House, Kolkata, 2012 | https://commons.wikimedia.org/wiki/File:Missionaries_of_Charity_Mother_House.jpg | CC BY 2.0 | flowcomm (Flickr) |
+| moc_house2015 | Mother House, Kolkata, 2015 | https://commons.wikimedia.org/wiki/File:Mother_Teresa_House_Kolkata_India_-_panoramio.jpg | CC BY 3.0 | Hiroki Ogawa (Panoramio) |
+| moc_house2007 | Mother House, Kolkata, 2007 | https://commons.wikimedia.org/wiki/File:Mother_Teresa_House,_Kolkata_(Calcutta),_India.jpg | CC BY 2.0 | Achilli Family / Journeys (Flickr) |
+| nirmal_fac | Nirmal Hriday ("home for the sick and dying destitutes"), Kolkata, 2007 | https://commons.wikimedia.org/wiki/File:Nirmal_Hriday_facade.jpg | CC BY 2.0 | thotfulspot (Flickr) |
+| nirmal2005 | Nirmal Hriday interior, Kolkata, 2005 | https://commons.wikimedia.org/wiki/File:Nirmal_Hriday.JPG | Public domain | Mark Makowiecki |
+| lightlife2006 | Mother Teresa Light of Life Home, Delhi, 2 Mar 2006 | https://commons.wikimedia.org/wiki/File:The_First_lady_of_USA,_Ms._Laura_Bush_visits_Mother_Teresa_Light_of_Life_Home_(Jeevan_Jyothi)_for_disabled_children,_in_New_Delhi_on_March_2,_2006.jpg | GODL-India | President's Secretariat / PIB |
+| barna_village, barna_houses (video) | Barna village, Rajasthan, 2013 (illustrative; 10 s each, 1080p) | https://archive.org/details/globallivesproject_Abhay_Singh_2013_hin_Barna_IN-RJ_103000_105959 (936–946 s, 1190–1200 s) | CC BY 3.0 | Global Lives Project (prod. Amit Dubey, Gokul Krishna, Rama Barhat, Mallika Prakash, Kunwar Singh) |
+Reused from Part 1: nirmal2007, kol_courtyard, ls_chamber2, ls_chamber_wide, npb_ext, sc_building, ph_lit2010, northblock, central2010, raisina2008.
+Checked and rejected: Global Lives Delhi 2014 (dominated by a private person and children); camel-safari segments (off-topic).

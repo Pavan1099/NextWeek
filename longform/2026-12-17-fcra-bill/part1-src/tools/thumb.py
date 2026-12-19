@@ -12,5 +12,5 @@ for url in urls:
         except Exception as e:
             print("  ", getattr(e, 'code', e), url[-60:], file=sys.stderr)
             if getattr(e, 'code', 0) in (404, 400): break
-            time.sleep(8 * (a + 1))
+            time.sleep(40 * (a + 1))
 sys.exit(1)

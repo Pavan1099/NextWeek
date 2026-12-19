@@ -101,15 +101,16 @@
         "S2 ch1 what the bill does": "news-package",
         "S3 ch2 policing foreign money is fair": "kino-montage",
         "S4 ch3 the gap is real": "caption-news",
-        "S5 ch4 softer than critics admit": "news-package (planned)",
-        "S6 ch5 hearing, clock, judge + case against": "visual-investigation (planned)",
-        "S7 what next + verdict": "caption-news (planned)"
+        "S5 ch4 softer than critics admit": "news-package",
+        "S6 ch5 hearing, clock, judge + case against": "visual-investigation",
+        "S7 ch6 fix the clause + verdict": "caption-news"
       },
       "parts_done": [
-        1
+        1,
+        2
       ],
       "published_url": null,
-      "note": "Part 1 done 2026-12-17: 5:30 (330.4 s), 1920x1080 24fps HEVC CRF20 (86.0 MB), -14.0 LUFS, Kokoro af_heart 1.05 (171 wpm). Sections S1 caption-news / S2 news-package / S3 kino-montage / S4 caption-news on the shared common layer (part1-src/common: common.js, kit.js, kino.js, fcra1.js). Real material: 19 stills/documents (PIB archive via archive.org propix CC0, Commons GODL-India/CC BY/PD, NASA PD, Lok Sabha Debates 27 Aug 2010 PD) — NO moving footage: Commons was throttled all run (429 + cirrussearch-too-busy) and no licensed India clip on topic was found; Global Lives Project Delhi 2014 (CC BY 3.0) checked but dominated by a private person. Whisper not run (no ASR check). Part 2 (script-part2.json) is a DRAFT of ~690 words: expand to 900-1,200 words (5:00-7:00; total 10:30-12:30) and re-check per its status field (JPC extension granted? any 17-19 Dec news; MoC wording; FATF R8 second source; Telugu bishops second source). Planned Part 2 styles: S5 news-package, S6 visual-investigation (Christmas 2021 MoC test case: use nirmal2007 / kol_courtyard / Nirmal Hriday Commons photos), S7 caption-news (bookend on 22,498). Reuse part1-src (no title card; lead 0.6; build_timeline.py with no title id). Thumbnail options in plan.md; thumbnail subject needs a licensed person photo (e.g. Nityanand Rai GODL, Commons category listed in part1-src/README)."
+      "note": "Part 1 done 2026-12-17: 5:30 (330.4 s), 1920x1080 24fps HEVC CRF20 (86.0 MB), -14.0 LUFS, Kokoro af_heart 1.05 (171 wpm). Sections S1 caption-news / S2 news-package / S3 kino-montage / S4 caption-news on the shared common layer (part1-src/common: common.js, kit.js, kino.js, fcra1.js). Real material: 19 stills/documents (PIB archive via archive.org propix CC0, Commons GODL-India/CC BY/PD, NASA PD, Lok Sabha Debates 27 Aug 2010 PD) — NO moving footage: Commons was throttled all run (429 + cirrussearch-too-busy) and no licensed India clip on topic was found; Global Lives Project Delhi 2014 (CC BY 3.0) checked but dominated by a private person. Whisper not run (no ASR check). Part 2 (script-part2.json) is a DRAFT of ~690 words: expand to 900-1,200 words (5:00-7:00; total 10:30-12:30) and re-check per its status field (JPC extension granted? any 17-19 Dec news; MoC wording; FATF R8 second source; Telugu bishops second source). Planned Part 2 styles: S5 news-package, S6 visual-investigation (Christmas 2021 MoC test case: use nirmal2007 / kol_courtyard / Nirmal Hriday Commons photos), S7 caption-news (bookend on 22,498). Reuse part1-src (no title card; lead 0.6; build_timeline.py with no title id). Thumbnail options in plan.md; thumbnail subject needs a licensed person photo (e.g. Nityanand Rai GODL, Commons category listed in part1-src/README). Part 2 done 2026-12-20: 5:34 (334.3 s), 1920x1080 24fps HEVC CRF20 (84.0 MB), -14.0 LUFS, Kokoro af_heart 1.05 (177 wpm, 984 words). Sections S5 news-package / S6 visual-investigation / S7 caption-news on the unchanged common layer (part2-src/common, fcra2.js). Re-checked 20 Dec: JPC extension sought (not yet granted); MoC licence restored 7 Jan 2022 (corrected from 8 Jan); Telugu bishops and MoC-centres lines cut as unverified; added PRS District Judge appeal + no appeal on non-renewal. Real material: 16 photos (GODL-India, PIB CC0, CC BY 2.0/3.0, PD) + 2 Barna village video shots (Global Lives Project CC BY 3.0). Commons still throttled (429) but downloads succeeded with long backoff. Thumbnail: thumbnail.jpg = PASS IT.|WITH A JUDGE. over Parliament House 2010 (GODL) with MoS Home Nityanand Rai (GODL-India, PIB, May 2026). Description in description.txt."
     }
   ]
 }

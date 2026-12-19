@@ -1,0 +1,1409 @@
+{
+ "dur": 334.326,
+ "title": null,
+ "sections": [
+  {
+   "id": "S5",
+   "style": "news-package",
+   "t0": 0.0,
+   "t1": 74.048
+  },
+  {
+   "id": "S6",
+   "style": "visual-investigation",
+   "t0": 74.048,
+   "t1": 257.498
+  },
+  {
+   "id": "S7",
+   "style": "caption-news",
+   "t0": 257.498,
+   "t1": 334.326
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "wav": "p2_01",
+   "off": 0.0,
+   "dur": 4.139,
+   "t0": 0.6,
+   "t1": 4.739,
+   "sec": "S5",
+   "kind": "bridge",
+   "sub": "Christmas Day, twenty twenty-one. I promised you that story, and it's coming.",
+   "chunks": [
+    {
+     "t0": 0.6,
+     "t1": 2.397,
+     "text": "Christmas Day, twenty twenty-one."
+    },
+    {
+     "t0": 2.397,
+     "t1": 4.739,
+     "text": "I promised you that story, and it's coming."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_02",
+   "wav": "p2_02",
+   "off": 0.0,
+   "dur": 3.588,
+   "t0": 5.039,
+   "t1": 8.627,
+   "sec": "S5",
+   "kind": "bridge",
+   "sub": "But first, some credit where it's due. Because this bill isn't all bad.",
+   "chunks": [
+    {
+     "t0": 5.039,
+     "t1": 6.987,
+     "text": "But first, some credit where it's due."
+    },
+    {
+     "t0": 6.987,
+     "t1": 8.627,
+     "text": "Because this bill isn't all bad."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_03",
+   "wav": "p2_03",
+   "off": 0.0,
+   "dur": 2.626,
+   "t0": 9.027,
+   "t1": 11.653,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Two parts of it are softer than its critics admit.",
+   "chunks": [
+    {
+     "t0": 9.027,
+     "t1": 11.653,
+     "text": "Two parts of it are softer than its critics admit."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    4,
+    "Two parts of this bill are softer than its critics admit"
+   ]
+  },
+  {
+   "id": "p2_04",
+   "wav": "p2_04",
+   "off": 0.0,
+   "dur": 3.106,
+   "t0": 12.053,
+   "t1": 15.159,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Today, breaking this law can mean up to 5 years in prison.",
+   "chunks": [
+    {
+     "t0": 12.053,
+     "t1": 15.159,
+     "text": "Today, breaking this law can mean up to 5 years in prison."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_05",
+   "wav": "p2_05",
+   "off": 0.0,
+   "dur": 1.3,
+   "t0": 15.459,
+   "t1": 16.759,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "The bill cuts that to 1.",
+   "chunks": [
+    {
+     "t0": 15.459,
+     "t1": 16.759,
+     "text": "The bill cuts that to 1."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_06",
+   "wav": "p2_06",
+   "off": 0.0,
+   "dur": 6.041,
+   "t0": 17.259,
+   "t1": 23.3,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "That matters. In my view, a missed form or a late return shouldn't cost anyone 5 years of their life.",
+   "chunks": [
+    {
+     "t0": 17.259,
+     "t1": 20.642,
+     "text": "That matters. In my view, a missed form or a late return"
+    },
+    {
+     "t0": 20.642,
+     "t1": 23.3,
+     "text": "shouldn't cost anyone 5 years of their life."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_07",
+   "wav": "p2_07",
+   "off": 0.0,
+   "dur": 5.45,
+   "t0": 23.7,
+   "t1": 29.15,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Second. No investigation under the Act could even start without the central government's prior approval.",
+   "chunks": [
+    {
+     "t0": 23.7,
+     "t1": 27.033,
+     "text": "Second. No investigation under the Act could even start without"
+    },
+    {
+     "t0": 27.033,
+     "t1": 29.15,
+     "text": "the central government's prior approval."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_08",
+   "wav": "p2_08",
+   "off": 0.0,
+   "dur": 3.57,
+   "t0": 29.45,
+   "t1": 33.02,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Critics read that as Delhi taking control. I read it as a brake.",
+   "chunks": [
+    {
+     "t0": 29.45,
+     "t1": 31.83,
+     "text": "Critics read that as Delhi taking control."
+    },
+    {
+     "t0": 31.83,
+     "t1": 33.02,
+     "text": "I read it as a brake."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_09",
+   "wav": "p2_09",
+   "off": 0.0,
+   "dur": 8.096,
+   "t0": 33.32,
+   "t1": 41.416,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "It means a police station in any state can't open an FCRA case on a whim, against a charity local politicians don't like.",
+   "chunks": [
+    {
+     "t0": 33.32,
+     "t1": 37.503,
+     "text": "It means a police station in any state can't open an FCRA case"
+    },
+    {
+     "t0": 37.503,
+     "t1": 41.416,
+     "text": "on a whim, against a charity local politicians don't like."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_10",
+   "wav": "p2_10",
+   "off": 0.0,
+   "dur": 5.856,
+   "t0": 41.716,
+   "t1": 47.572,
+   "sec": "S5",
+   "kind": "joke",
+   "sub": "Yes, it also means Delhi decides. A brake is only as good as the hand on it. But it's still a brake.",
+   "chunks": [
+    {
+     "t0": 41.716,
+     "t1": 43.688,
+     "text": "Yes, it also means Delhi decides."
+    },
+    {
+     "t0": 43.688,
+     "t1": 46.198,
+     "text": "A brake is only as good as the hand on it."
+    },
+    {
+     "t0": 46.198,
+     "t1": 47.572,
+     "text": "But it's still a brake."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_11",
+   "wav": "p2_11",
+   "off": 0.0,
+   "dur": 2.429,
+   "t0": 47.972,
+   "t1": 50.401,
+   "sec": "S5",
+   "kind": "bridge",
+   "sub": "And not all of the bill's critics are saying scrap it.",
+   "chunks": [
+    {
+     "t0": 47.972,
+     "t1": 50.401,
+     "text": "And not all of the bill's critics are saying scrap it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_12",
+   "wav": "p2_12",
+   "off": 0.0,
+   "dur": 6.293,
+   "t0": 50.701,
+   "t1": 56.994,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "The DMK opposes the bill in its present form, but says it could support it if its amendments are accepted.",
+   "chunks": [
+    {
+     "t0": 50.701,
+     "t1": 54.477,
+     "text": "The DMK opposes the bill in its present form, but says it could"
+    },
+    {
+     "t0": 54.477,
+     "t1": 56.994,
+     "text": "support it if its amendments are accepted."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_13",
+   "wav": "p2_13",
+   "off": 0.0,
+   "dur": 6.981,
+   "t0": 57.294,
+   "t1": 64.275,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Legal experts who presented to the committee reportedly urged it to separate genuine NGOs from delinquent ones.",
+   "chunks": [
+    {
+     "t0": 57.294,
+     "t1": 61.356,
+     "text": "Legal experts who presented to the committee reportedly urged it"
+    },
+    {
+     "t0": 61.356,
+     "t1": 64.275,
+     "text": "to separate genuine NGOs from delinquent ones."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_14",
+   "wav": "p2_14",
+   "off": 0.0,
+   "dur": 4.095,
+   "t0": 64.575,
+   "t1": 68.67,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "That's my argument too. Separate them. Don't treat them all like suspects.",
+   "chunks": [
+    {
+     "t0": 64.575,
+     "t1": 66.707,
+     "text": "That's my argument too. Separate them."
+    },
+    {
+     "t0": 66.707,
+     "t1": 68.67,
+     "text": "Don't treat them all like suspects."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_15",
+   "wav": "p2_15",
+   "off": 0.0,
+   "dur": 4.928,
+   "t0": 68.97,
+   "t1": 73.898,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "So the real fight isn't over whether to regulate foreign money. It's over one clause.",
+   "chunks": [
+    {
+     "t0": 68.97,
+     "t1": 72.666,
+     "text": "So the real fight isn't over whether to regulate foreign money."
+    },
+    {
+     "t0": 72.666,
+     "t1": 73.898,
+     "text": "It's over one clause."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_16",
+   "wav": "p2_16",
+   "off": 0.0,
+   "dur": 4.573,
+   "t0": 74.398,
+   "t1": 78.971,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "And that clause needs three things it doesn't have. A hearing, a clock, and a judge.",
+   "chunks": [
+    {
+     "t0": 74.398,
+     "t1": 77.208,
+     "text": "And that clause needs three things it doesn't have."
+    },
+    {
+     "t0": 77.208,
+     "t1": 78.971,
+     "text": "A hearing, a clock, and a judge."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    5,
+    "The asset clause needs a hearing, a clock and a judge"
+   ]
+  },
+  {
+   "id": "p2_17",
+   "wav": "p2_17",
+   "off": 0.0,
+   "dur": 1.717,
+   "t0": 79.371,
+   "t1": 81.088,
+   "sec": "S6",
+   "kind": "bridge",
+   "sub": "Here's why. Back to Christmas.",
+   "chunks": [
+    {
+     "t0": 79.371,
+     "t1": 81.088,
+     "text": "Here's why. Back to Christmas."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_18",
+   "wav": "p2_18",
+   "off": 0.0,
+   "dur": 6.585,
+   "t0": 81.388,
+   "t1": 87.973,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "The Missionaries of Charity, the order Mother Teresa founded, runs more than 240 homes across India.",
+   "chunks": [
+    {
+     "t0": 81.388,
+     "t1": 85.445,
+     "text": "The Missionaries of Charity, the order Mother Teresa founded,"
+    },
+    {
+     "t0": 85.445,
+     "t1": 87.973,
+     "text": "runs more than 240 homes across India."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_19",
+   "wav": "p2_19",
+   "off": 0.0,
+   "dur": 3.279,
+   "t0": 88.273,
+   "t1": 91.552,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Homes for the destitute, for orphans, for people with AIDS.",
+   "chunks": [
+    {
+     "t0": 88.273,
+     "t1": 91.552,
+     "text": "Homes for the destitute, for orphans, for people with AIDS."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_20",
+   "wav": "p2_20",
+   "off": 0.0,
+   "dur": 5.798,
+   "t0": 91.952,
+   "t1": 97.75,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "On Christmas Day, 2021, the Home Ministry refused to renew its foreign-funding licence.",
+   "chunks": [
+    {
+     "t0": 91.952,
+     "t1": 96.132,
+     "text": "On Christmas Day, 2021, the Home Ministry refused to renew its"
+    },
+    {
+     "t0": 96.132,
+     "t1": 97.75,
+     "text": "foreign-funding licence."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_21",
+   "wav": "p2_21",
+   "off": 0.0,
+   "dur": 2.816,
+   "t0": 98.05,
+   "t1": 100.866,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "The reason it gave: \u201csome adverse inputs were noticed\u201d.",
+   "chunks": [
+    {
+     "t0": 98.05,
+     "t1": 100.866,
+     "text": "The reason it gave: \u201csome adverse inputs were noticed\u201d."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_22",
+   "wav": "p2_22",
+   "off": 0.0,
+   "dur": 3.444,
+   "t0": 101.166,
+   "t1": 104.61,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "What inputs? As far as I can find, they were never made public.",
+   "chunks": [
+    {
+     "t0": 101.166,
+     "t1": 104.61,
+     "text": "What inputs? As far as I can find, they were never made public."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_23",
+   "wav": "p2_23",
+   "off": 0.0,
+   "dur": 4.157,
+   "t0": 105.01,
+   "t1": 109.167,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "13 days later, on 7 January, the licence was restored.",
+   "chunks": [
+    {
+     "t0": 105.01,
+     "t1": 109.167,
+     "text": "13 days later, on 7 January, the licence was restored."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_24",
+   "wav": "p2_24",
+   "off": 0.0,
+   "dur": 5.344,
+   "t0": 109.667,
+   "t1": 115.011,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "So either the inputs were wrong, or they stopped mattering in 13 days. Neither is reassuring.",
+   "chunks": [
+    {
+     "t0": 109.667,
+     "t1": 113.385,
+     "text": "So either the inputs were wrong, or they stopped mattering in 13"
+    },
+    {
+     "t0": 113.385,
+     "t1": 115.011,
+     "text": "days. Neither is reassuring."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_25",
+   "wav": "p2_25",
+   "off": 0.0,
+   "dur": 5.266,
+   "t0": 115.411,
+   "t1": 120.677,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Now run that through this bill. As I read it, a refused renewal means the licence ceases.",
+   "chunks": [
+    {
+     "t0": 115.411,
+     "t1": 117.266,
+     "text": "Now run that through this bill."
+    },
+    {
+     "t0": 117.266,
+     "t1": 120.677,
+     "text": "As I read it, a refused renewal means the licence ceases."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_26",
+   "wav": "p2_26",
+   "off": 0.0,
+   "dur": 6.879,
+   "t0": 120.977,
+   "t1": 127.856,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "And a licence that ceases sends the foreign money, and the assets bought with it, provisionally to the Designated Authority.",
+   "chunks": [
+    {
+     "t0": 120.977,
+     "t1": 124.221,
+     "text": "And a licence that ceases sends the foreign money, and the"
+    },
+    {
+     "t0": 124.221,
+     "t1": 127.856,
+     "text": "assets bought with it, provisionally to the Designated Authority."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_27",
+   "wav": "p2_27",
+   "off": 0.0,
+   "dur": 7.514,
+   "t0": 128.156,
+   "t1": 135.67,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "For those 13 days, an official would have been the custodian of homes for the dying. On inputs nobody outside the ministry saw.",
+   "chunks": [
+    {
+     "t0": 128.156,
+     "t1": 131.913,
+     "text": "For those 13 days, an official would have been the custodian of"
+    },
+    {
+     "t0": 131.913,
+     "t1": 135.67,
+     "text": "homes for the dying. On inputs nobody outside the ministry saw."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_28",
+   "wav": "p2_28",
+   "off": 0.0,
+   "dur": 6.976,
+   "t0": 136.27,
+   "t1": 143.246,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "To be fair, the charity got its licence back, and this is a what-if. But you judge a law by its worst week, not its best.",
+   "chunks": [
+    {
+     "t0": 136.27,
+     "t1": 139.7,
+     "text": "To be fair, the charity got its licence back, and this is a"
+    },
+    {
+     "t0": 139.7,
+     "t1": 143.246,
+     "text": "what-if. But you judge a law by its worst week, not its best."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_29",
+   "wav": "p2_29",
+   "off": 0.0,
+   "dur": 8.051,
+   "t0": 143.646,
+   "t1": 151.697,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "And there'd be no hearing first. The research group PRS notes the organisation won't get a chance to be heard before renewal is denied.",
+   "chunks": [
+    {
+     "t0": 143.646,
+     "t1": 145.583,
+     "text": "And there'd be no hearing first."
+    },
+    {
+     "t0": 145.583,
+     "t1": 149.457,
+     "text": "The research group PRS notes the organisation won't get a chance"
+    },
+    {
+     "t0": 149.457,
+     "t1": 151.697,
+     "text": "to be heard before renewal is denied."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_30",
+   "wav": "p2_30",
+   "off": 0.0,
+   "dur": 5.837,
+   "t0": 151.997,
+   "t1": 157.834,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "There is an appeal, to a District Judge within 90 days, against the Designated Authority's orders.",
+   "chunks": [
+    {
+     "t0": 151.997,
+     "t1": 155.788,
+     "text": "There is an appeal, to a District Judge within 90 days, against"
+    },
+    {
+     "t0": 155.788,
+     "t1": 157.834,
+     "text": "the Designated Authority's orders."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_31",
+   "wav": "p2_31",
+   "off": 0.0,
+   "dur": 5.126,
+   "t0": 158.134,
+   "t1": 163.26,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "But PRS also notes the bill gives no way to appeal a refused renewal itself.",
+   "chunks": [
+    {
+     "t0": 158.134,
+     "t1": 163.26,
+     "text": "But PRS also notes the bill gives no way to appeal a refused renewal itself."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_32",
+   "wav": "p2_32",
+   "off": 0.0,
+   "dur": 4.639,
+   "t0": 163.56,
+   "t1": 168.199,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "So the judge arrives after the building has already moved. I want the judge before.",
+   "chunks": [
+    {
+     "t0": 163.56,
+     "t1": 166.841,
+     "text": "So the judge arrives after the building has already moved."
+    },
+    {
+     "t0": 166.841,
+     "t1": 168.199,
+     "text": "I want the judge before."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_33",
+   "wav": "p2_33",
+   "off": 0.0,
+   "dur": 5.516,
+   "t0": 168.699,
+   "t1": 174.215,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "If a building was bought partly with foreign money, the whole building vests. Not just the foreign share.",
+   "chunks": [
+    {
+     "t0": 168.699,
+     "t1": 171.934,
+     "text": "If a building was bought partly with foreign money, the whole"
+    },
+    {
+     "t0": 171.934,
+     "t1": 174.215,
+     "text": "building vests. Not just the foreign share."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_34",
+   "wav": "p2_34",
+   "off": 0.0,
+   "dur": 8.765,
+   "t0": 174.515,
+   "t1": 183.28,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "And under rules notified in June, a group that uses less than \u20b910 lakh of foreign money over 2 years can fail the activity test.",
+   "chunks": [
+    {
+     "t0": 174.515,
+     "t1": 178.725,
+     "text": "And under rules notified in June, a group that uses less than"
+    },
+    {
+     "t0": 178.725,
+     "t1": 183.28,
+     "text": "\u20b910 lakh of foreign money over 2 years can fail the activity test."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_35",
+   "wav": "p2_35",
+   "off": 0.0,
+   "dur": 7.024,
+   "t0": 183.58,
+   "t1": 190.604,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Picture a small village library with a modest grant from abroad. \u20b910 lakh over 2 years is more than it will ever spend.",
+   "chunks": [
+    {
+     "t0": 183.58,
+     "t1": 187.39,
+     "text": "Picture a small village library with a modest grant from abroad."
+    },
+    {
+     "t0": 187.39,
+     "t1": 190.604,
+     "text": "\u20b910 lakh over 2 years is more than it will ever spend."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_36",
+   "wav": "p2_36",
+   "off": 0.0,
+   "dur": 2.626,
+   "t0": 190.904,
+   "t1": 193.53,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "It could lose its licence. And then, its building.",
+   "chunks": [
+    {
+     "t0": 190.904,
+     "t1": 193.53,
+     "text": "It could lose its licence. And then, its building."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_37",
+   "wav": "p2_37",
+   "off": 0.0,
+   "dur": 7.252,
+   "t0": 194.03,
+   "t1": 201.282,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Even the global watchdog, the FATF, rated India only \u201cpartially compliant\u201d on non-profits in 2024.",
+   "chunks": [
+    {
+     "t0": 194.03,
+     "t1": 198.74,
+     "text": "Even the global watchdog, the FATF, rated India only \u201cpartially"
+    },
+    {
+     "t0": 198.74,
+     "t1": 201.282,
+     "text": "compliant\u201d on non-profits in 2024."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_38",
+   "wav": "p2_38",
+   "off": 0.0,
+   "dur": 5.683,
+   "t0": 201.582,
+   "t1": 207.265,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Its advice was a risk-based approach. Watch the risky groups hardest, not every group the same.",
+   "chunks": [
+    {
+     "t0": 201.582,
+     "t1": 203.819,
+     "text": "Its advice was a risk-based approach."
+    },
+    {
+     "t0": 203.819,
+     "t1": 207.265,
+     "text": "Watch the risky groups hardest, not every group the same."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_39",
+   "wav": "p2_39",
+   "off": 0.0,
+   "dur": 4.069,
+   "t0": 207.665,
+   "t1": 211.734,
+   "sec": "S6",
+   "kind": "bridge",
+   "sub": "Now, the strongest case against the whole bill, the way its opponents make it.",
+   "chunks": [
+    {
+     "t0": 207.665,
+     "t1": 210.783,
+     "text": "Now, the strongest case against the whole bill, the way its"
+    },
+    {
+     "t0": 210.783,
+     "t1": 211.734,
+     "text": "opponents make it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_40",
+   "wav": "p2_40",
+   "off": 0.0,
+   "dur": 5.989,
+   "t0": 212.034,
+   "t1": 218.023,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Congress MP Manish Tewari says it gives \u201cwide and unguided executive control over property\u201d.",
+   "chunks": [
+    {
+     "t0": 212.034,
+     "t1": 215.851,
+     "text": "Congress MP Manish Tewari says it gives \u201cwide and unguided"
+    },
+    {
+     "t0": 215.851,
+     "t1": 218.023,
+     "text": "executive control over property\u201d."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_41",
+   "wav": "p2_41",
+   "off": 0.0,
+   "dur": 6.048,
+   "t0": 218.323,
+   "t1": 224.371,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Christian groups told the committee it would drastically curb their social work, according to PTI's sources.",
+   "chunks": [
+    {
+     "t0": 218.323,
+     "t1": 221.771,
+     "text": "Christian groups told the committee it would drastically curb"
+    },
+    {
+     "t0": 221.771,
+     "t1": 224.371,
+     "text": "their social work, according to PTI's sources."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_42",
+   "wav": "p2_42",
+   "off": 0.0,
+   "dur": 7.29,
+   "t0": 224.671,
+   "t1": 231.961,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Their argument is simple. Any power to take buildings will end up used against the groups a government dislikes. So don't create it.",
+   "chunks": [
+    {
+     "t0": 224.671,
+     "t1": 228.148,
+     "text": "Their argument is simple. Any power to take buildings will end"
+    },
+    {
+     "t0": 228.148,
+     "t1": 230.896,
+     "text": "up used against the groups a government dislikes."
+    },
+    {
+     "t0": 230.896,
+     "t1": 231.961,
+     "text": "So don't create it."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_43",
+   "wav": "p2_43",
+   "off": 0.0,
+   "dur": 6.83,
+   "t0": 232.361,
+   "t1": 239.191,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "I'll concede a lot of that. When a licence can be refused and restored inside two weeks, that fear isn't paranoia.",
+   "chunks": [
+    {
+     "t0": 232.361,
+     "t1": 236.048,
+     "text": "I'll concede a lot of that. When a licence can be refused and"
+    },
+    {
+     "t0": 236.048,
+     "t1": 239.191,
+     "text": "restored inside two weeks, that fear isn't paranoia."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_44",
+   "wav": "p2_44",
+   "off": 0.0,
+   "dur": 8.635,
+   "t0": 239.491,
+   "t1": 248.126,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "But killing the bill leaves the gap exactly where it is. 22,000 cancelled licences, and no clear answer on what happens to what they built.",
+   "chunks": [
+    {
+     "t0": 239.491,
+     "t1": 243.021,
+     "text": "But killing the bill leaves the gap exactly where it is."
+    },
+    {
+     "t0": 243.021,
+     "t1": 246.928,
+     "text": "22,000 cancelled licences, and no clear answer on what happens"
+    },
+    {
+     "t0": 246.928,
+     "t1": 248.126,
+     "text": "to what they built."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_45",
+   "wav": "p2_45",
+   "off": 0.0,
+   "dur": 6.255,
+   "t0": 248.426,
+   "t1": 254.681,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "And the government has a fair point too. Announce a hearing first, and a crook can empty the account before it's held.",
+   "chunks": [
+    {
+     "t0": 248.426,
+     "t1": 250.564,
+     "text": "And the government has a fair point too."
+    },
+    {
+     "t0": 250.564,
+     "t1": 254.681,
+     "text": "Announce a hearing first, and a crook can empty the account before it's held."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_46",
+   "wav": "p2_46",
+   "off": 0.0,
+   "dur": 2.267,
+   "t0": 254.981,
+   "t1": 257.248,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "That's solved by a freeze. Not a seizure.",
+   "chunks": [
+    {
+     "t0": 254.981,
+     "t1": 257.248,
+     "text": "That's solved by a freeze. Not a seizure."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_47",
+   "wav": "p2_47",
+   "off": 0.0,
+   "dur": 2.095,
+   "t0": 257.848,
+   "t1": 259.943,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "So fix the clause, then pass the bill.",
+   "chunks": [
+    {
+     "t0": 257.848,
+     "t1": 259.943,
+     "text": "So fix the clause, then pass the bill."
+    }
+   ],
+   "gap": 0.4,
+   "chapter": [
+    6,
+    "Fix the clause, then pass the bill"
+   ]
+  },
+  {
+   "id": "p2_48",
+   "wav": "p2_48",
+   "off": 0.0,
+   "dur": 4.247,
+   "t0": 260.343,
+   "t1": 264.59,
+   "sec": "S7",
+   "kind": "fact",
+   "sub": "The committee has asked the Speaker for more time. So it has room to write this in.",
+   "chunks": [
+    {
+     "t0": 260.343,
+     "t1": 262.933,
+     "text": "The committee has asked the Speaker for more time."
+    },
+    {
+     "t0": 262.933,
+     "t1": 264.59,
+     "text": "So it has room to write this in."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_49",
+   "wav": "p2_49",
+   "off": 0.0,
+   "dur": 6.244,
+   "t0": 264.89,
+   "t1": 271.134,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "One. A hearing, with written reasons, before anything moves. Until then, a freeze. No sale, no transfer.",
+   "chunks": [
+    {
+     "t0": 264.89,
+     "t1": 268.527,
+     "text": "One. A hearing, with written reasons, before anything moves."
+    },
+    {
+     "t0": 268.527,
+     "t1": 271.134,
+     "text": "Until then, a freeze. No sale, no transfer."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_50",
+   "wav": "p2_50",
+   "off": 0.0,
+   "dur": 6.248,
+   "t0": 271.434,
+   "t1": 277.682,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Two. Put the deadline in the Act itself. 12 months, say. Not a number in rules that can change on a Tuesday.",
+   "chunks": [
+    {
+     "t0": 271.434,
+     "t1": 273.77,
+     "text": "Two. Put the deadline in the Act itself."
+    },
+    {
+     "t0": 273.77,
+     "t1": 277.682,
+     "text": "12 months, say. Not a number in rules that can change on a Tuesday."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_51",
+   "wav": "p2_51",
+   "off": 0.0,
+   "dur": 3.611,
+   "t0": 277.982,
+   "t1": 281.593,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Three. Nothing becomes the state's for good without a judge's order.",
+   "chunks": [
+    {
+     "t0": 277.982,
+     "t1": 281.593,
+     "text": "Three. Nothing becomes the state's for good without a judge's order."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_52",
+   "wav": "p2_52",
+   "off": 0.0,
+   "dur": 6.218,
+   "t0": 281.993,
+   "t1": 288.211,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "And publish the data. How many cancelled groups actually hold foreign-funded buildings? Nobody has told us.",
+   "chunks": [
+    {
+     "t0": 281.993,
+     "t1": 285.571,
+     "text": "And publish the data. How many cancelled groups actually hold"
+    },
+    {
+     "t0": 285.571,
+     "t1": 288.211,
+     "text": "foreign-funded buildings? Nobody has told us."
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "id": "p2_53",
+   "wav": "p2_53",
+   "off": 0.0,
+   "dur": 6.758,
+   "t0": 288.611,
+   "t1": 295.369,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "What would change my mind? If that data shows misuse is rare, the asset clause is a fix for a problem we don't have.",
+   "chunks": [
+    {
+     "t0": 288.611,
+     "t1": 292.196,
+     "text": "What would change my mind? If that data shows misuse is rare,"
+    },
+    {
+     "t0": 292.196,
+     "t1": 295.369,
+     "text": "the asset clause is a fix for a problem we don't have."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_54",
+   "wav": "p2_54",
+   "off": 0.0,
+   "dur": 4.702,
+   "t0": 295.669,
+   "t1": 300.371,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "And if the government refuses a hearing and a judge, I'd oppose this bill as it stands.",
+   "chunks": [
+    {
+     "t0": 295.669,
+     "t1": 299.113,
+     "text": "And if the government refuses a hearing and a judge, I'd oppose"
+    },
+    {
+     "t0": 299.113,
+     "t1": 300.371,
+     "text": "this bill as it stands."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_55",
+   "wav": "p2_55",
+   "off": 0.0,
+   "dur": 7.556,
+   "t0": 300.971,
+   "t1": 308.527,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Remember 22,498? Some of those licences deserved to go. Some, I'd bet, were mistakes.",
+   "chunks": [
+    {
+     "t0": 300.971,
+     "t1": 305.918,
+     "text": "Remember 22,498? Some of those licences deserved to go."
+    },
+    {
+     "t0": 305.918,
+     "t1": 308.527,
+     "text": "Some, I'd bet, were mistakes."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_56",
+   "wav": "p2_56",
+   "off": 0.0,
+   "dur": 3.449,
+   "t0": 308.827,
+   "t1": 312.276,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "A good law can tell the two apart. This one, as written, can't.",
+   "chunks": [
+    {
+     "t0": 308.827,
+     "t1": 310.718,
+     "text": "A good law can tell the two apart."
+    },
+    {
+     "t0": 310.718,
+     "t1": 312.276,
+     "text": "This one, as written, can't."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_57",
+   "wav": "p2_57",
+   "off": 0.0,
+   "dur": 7.467,
+   "t0": 312.876,
+   "t1": 320.343,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "My verdict, in one sentence. India is right to police foreign money, and wrong to let an official take a building without a judge.",
+   "chunks": [
+    {
+     "t0": 312.876,
+     "t1": 316.407,
+     "text": "My verdict, in one sentence. India is right to police foreign"
+    },
+    {
+     "t0": 316.407,
+     "t1": 320.343,
+     "text": "money, and wrong to let an official take a building without a judge."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_58",
+   "wav": "p2_58",
+   "off": 0.0,
+   "dur": 4.692,
+   "t0": 320.843,
+   "t1": 325.535,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "So, yes. Watch the foreign money. Just make sure someone is watching the watchman.",
+   "chunks": [
+    {
+     "t0": 320.843,
+     "t1": 322.755,
+     "text": "So, yes. Watch the foreign money."
+    },
+    {
+     "t0": 322.755,
+     "t1": 325.535,
+     "text": "Just make sure someone is watching the watchman."
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "id": "p2_59",
+   "wav": "p2_59",
+   "off": 0.0,
+   "dur": 6.691,
+   "t0": 326.235,
+   "t1": 332.926,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Now you tell me. Should an official be able to take a charity's building without a judge saying yes? I'll read the comments.",
+   "chunks": [
+    {
+     "t0": 326.235,
+     "t1": 329.69,
+     "text": "Now you tell me. Should an official be able to take a charity's"
+    },
+    {
+     "t0": 329.69,
+     "t1": 331.665,
+     "text": "building without a judge saying yes?"
+    },
+    {
+     "t0": 331.665,
+     "t1": 332.926,
+     "text": "I'll read the comments."
+    }
+   ],
+   "gap": 0.8
+  }
+ ]
+}

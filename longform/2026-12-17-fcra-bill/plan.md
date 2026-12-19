@@ -40,3 +40,9 @@ Whole video: 4 styles (caption-news, news-package, kino-montage, visual-investig
 3. `POLICE IT.|DON'T SEIZE IT.` hi `DON'T SEIZE IT.`
 
 ## Facts → FACTS.md (project folder); sources → description.
+
+## Part 2 (made 20 Dec 2026)
+- Script re-checked and finalised (984 words, 59 lines, 5:34 voiced): opening picks up Part 1's "Christmas Day 2021" (match cut on the same Nirmal Hriday photo + date block). Added: the District Judge appeal (PRS summary) and PRS's "no appeal against non-renewal" (brief), so the "judge" argument is fair; "judge a law by its worst week"; a one-sentence verdict before the sign-off. Cut as unverifiable this run: Telugu bishops' quote, MoC "asked centres" quote. Corrected: licence restored 7 Jan 2022 (not 8 Jan).
+- Line kinds: 33 opinion, 20 fact, 5 bridge, 1 joke.
+- Styles as planned: S5 news-package, S6 visual-investigation, S7 caption-news (whole video: caption-news, news-package, kino-montage, visual-investigation). TREATMENT-part2.md has the shot list.
+- Real material in Part 2: 16 photos (GODL-India, PIB CC0, CC BY 2.0/3.0, PD) + 2 video shots of Barna village (Global Lives Project, CC BY 3.0) — see SOURCES.md.
