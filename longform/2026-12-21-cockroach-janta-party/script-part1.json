@@ -1,0 +1,528 @@
+{
+ "part": 1,
+ "lead": 0.45,
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 1.05
+ },
+ "lines": [
+  {
+   "id": "p1_01",
+   "sec": "S1",
+   "kind": "fact",
+   "tts": "On the fifteenth of May, in the Supreme Court of India, one word got said out loud.",
+   "sub": "On 15 May, in the Supreme Court of India, one word got said out loud.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_02",
+   "sec": "S1",
+   "kind": "fact",
+   "tts": "Cockroaches.",
+   "sub": "Cockroaches.",
+   "gap": 1.4
+  },
+  {
+   "id": "p1_03",
+   "sec": "S1",
+   "kind": "fact",
+   "tts": "Reports said the Chief Justice had used it about young people who can't find work.",
+   "sub": "Reports said the Chief Justice had used it about young people who can't find work.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_04",
+   "sec": "S1",
+   "kind": "fact",
+   "tts": "The next day, he said he'd been misquoted. He meant people with fake degrees.",
+   "sub": "The next day, he said he'd been misquoted. He meant people with fake degrees.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_05",
+   "sec": "S1",
+   "kind": "joke",
+   "tts": "Too late. The internet had already heard what it heard.",
+   "sub": "Too late. The internet had already heard what it heard.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_06",
+   "sec": "S1",
+   "kind": "fact",
+   "tts": "The day after the remark, somebody founded a party and named it after the insult.",
+   "sub": "The day after the remark, somebody founded a party and named it after the insult.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_07",
+   "sec": "S1",
+   "kind": "fact",
+   "tts": "Within a week, its Instagram page had more followers than the BJP's. And more than Congress's.",
+   "sub": "Within a week, its Instagram page had more followers than the BJP's. And more than Congress's.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_08",
+   "sec": "S1",
+   "kind": "fact",
+   "tts": "Seven months on, it has been called Pakistani, blocked, taken to court, split, and put on airport watch lists.",
+   "sub": "Seven months on, it has been called Pakistani, blocked, taken to court, split, and put on airport watch lists.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_09",
+   "sec": "S1",
+   "kind": "opinion",
+   "tts": "So what is the Cockroach Janta Party? A joke, a threat, or a party?",
+   "sub": "So what is the Cockroach Janta Party? A joke, a threat, or a party?",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_10",
+   "sec": "S1",
+   "kind": "opinion",
+   "tts": "Here's what I think. It isn't a threat, and the government should stop treating it like one.",
+   "sub": "Here's what I think. It isn't a threat, and the government should stop treating it like one.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_11",
+   "sec": "S1",
+   "kind": "opinion",
+   "tts": "The Pakistan claim fell apart. The courts keep handing it wins. And lookout circulars over a protest are a sledgehammer.",
+   "sub": "The Pakistan claim fell apart. The courts keep handing it wins. And lookout circulars over a protest are a sledgehammer.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_12",
+   "sec": "S1",
+   "kind": "opinion",
+   "tts": "But I also think a group that marches thousands of people on Parliament owes us more than memes.",
+   "sub": "But I also think a group that marches thousands of people on Parliament owes us more than memes.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_13",
+   "sec": "S1",
+   "kind": "opinion",
+   "tts": "It should tell us who pays for it. And it should own what happens at its marches.",
+   "sub": "It should tell us who pays for it. And it should own what happens at its marches.",
+   "gap": 0.6
+  },
+  {
+   "id": "p1_14",
+   "sec": "S1",
+   "kind": "bridge",
+   "tts": "Let me show you how I got there. Starting with how a joke became a movement in about a week.",
+   "sub": "Let me show you how I got there. Starting with how a joke became a movement in about a week.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_15",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "The founder is Abhijeet Dipke, a communications graduate of Boston University.",
+   "sub": "The founder is Abhijeet Dipke, a communications graduate of Boston University.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 1,
+    "title": "A joke became a movement in a week"
+   }
+  },
+  {
+   "id": "p1_16",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "He's also a former volunteer on the Aam Aadmi Party's social media team. Remember that. It comes back.",
+   "sub": "He's also a former volunteer on the Aam Aadmi Party's social media team. Remember that. It comes back.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_17",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "He launched the party on the sixteenth of May. No office. A website, a manifesto, and a slogan.",
+   "sub": "He launched the party on 16 May. No office. A website, a manifesto, and a slogan.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_18",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "The slogan was: Voice of the Lazy and Unemployed.",
+   "sub": "The slogan was: \"Voice of the Lazy & Unemployed.\"",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_19",
+   "sec": "S2",
+   "kind": "joke",
+   "tts": "It may be the only party slogan in India that somebody else wrote for them.",
+   "sub": "It may be the only party slogan in India that somebody else wrote for them.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_20",
+   "sec": "S2",
+   "kind": "opinion",
+   "tts": "On its own, that's a good joke. What turned it into a movement was an exam.",
+   "sub": "On its own, that's a good joke. What turned it into a movement was an exam.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_21",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "The NEET medical entrance exam had leaked. It was cancelled, handed to the CBI, and held again on the twenty-first of June.",
+   "sub": "The NEET medical entrance exam had leaked. It was cancelled, handed to the CBI, and held again on 21 June.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_22",
+   "sec": "S2",
+   "kind": "opinion",
+   "tts": "If you've ever watched a cousin study for that exam for two years, you know why young people were angry.",
+   "sub": "If you've ever watched a cousin study for that exam for two years, you know why young people were angry.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_23",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "On the twentieth of July, thousands of them tried to march on Parliament.",
+   "sub": "On 20 July, thousands of them tried to march on Parliament.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_24",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "Police used tear gas and sticks. Delhi Police said a hundred and eighteen of its personnel were hurt, and sixty protesters.",
+   "sub": "Police used tear gas and sticks. Delhi Police said 118 of its personnel were hurt, and 60 protesters.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_25",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "Five days later, Education Minister Dharmendra Pradhan resigned.",
+   "sub": "Five days later, Education Minister Dharmendra Pradhan resigned.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_26",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "He said he was going so that anti-national forces couldn't exploit the situation.",
+   "sub": "He said he was going so that \"anti-national forces\" couldn't exploit the situation.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_27",
+   "sec": "S2",
+   "kind": "opinion",
+   "tts": "Look at what both sides did there. The minister went, but on his way out he called his critics anti-national.",
+   "sub": "Look at what both sides did there. The minister went, but on his way out he called his critics anti-national.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_28",
+   "sec": "S2",
+   "kind": "opinion",
+   "tts": "And the movement took his resignation as a trophy. That's the pattern of this whole story.",
+   "sub": "And the movement took his resignation as a trophy. That's the pattern of this whole story.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_29",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "Since then, it has gone after the Chief Election Commissioner, Gyanesh Kumar, over the revision of voter rolls.",
+   "sub": "Since then, it has gone after the Chief Election Commissioner, Gyanesh Kumar, over the revision of voter rolls.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_30",
+   "sec": "S2",
+   "kind": "fact",
+   "tts": "And it says it will never register as a political party. Dipke calls it an independent pressure group.",
+   "sub": "And it says it will never register as a political party. Dipke calls it an independent pressure group.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_31",
+   "sec": "S2",
+   "kind": "bridge",
+   "tts": "So that's the movement. Now the accusations. Starting with the loudest one.",
+   "sub": "So that's the movement. Now the accusations. Starting with the loudest one.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_32",
+   "sec": "S3",
+   "kind": "fact",
+   "tts": "On the twenty-first of May, a graphic went round on X.",
+   "sub": "On 21 May, a graphic went round on X.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 2,
+    "title": "The Pakistan claim fell apart in a day"
+   }
+  },
+  {
+   "id": "p1_33",
+   "sec": "S3",
+   "kind": "fact",
+   "tts": "It said forty-nine percent of the party's followers were in Pakistan. And only nine percent in India.",
+   "sub": "It said 49% of the party's followers were in Pakistan. And only 9% in India.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_34",
+   "sec": "S3",
+   "kind": "fact",
+   "tts": "Union Minister Sukanta Majumdar repeated those numbers.",
+   "sub": "Union Minister Sukanta Majumdar repeated those numbers.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_35",
+   "sec": "S3",
+   "kind": "fact",
+   "tts": "Union Minister Kiren Rijiju posted: no need to seek validation from the anti-India gang.",
+   "sub": "Union Minister Kiren Rijiju posted: \"No need to seek validation from the anti India gang.\"",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_36",
+   "sec": "S3",
+   "kind": "opinion",
+   "tts": "That's a heavy charge. Two ministers, a hostile neighbour, and millions of young people.",
+   "sub": "That's a heavy charge. Two ministers, a hostile neighbour, and millions of young people.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_37",
+   "sec": "S3",
+   "kind": "opinion",
+   "tts": "So the obvious question is: where did the forty-nine percent come from?",
+   "sub": "So the obvious question is: where did the 49% come from?",
+   "gap": 0.6
+  },
+  {
+   "id": "p1_38",
+   "sec": "S3",
+   "kind": "fact",
+   "tts": "No report I could find names a source for it. Not one.",
+   "sub": "No report I could find names a source for it. Not one.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_39",
+   "sec": "S3",
+   "kind": "fact",
+   "tts": "Dipke then shared a screen recording of the page's own audience data.",
+   "sub": "Dipke then shared a screen recording of the page's own audience data.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_40",
+   "sec": "S3",
+   "kind": "fact",
+   "tts": "India: ninety-four point seven percent. The United States was next, at one percent.",
+   "sub": "India: 94.7%. The United States was next, at 1%.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_41",
+   "sec": "S3",
+   "kind": "fact",
+   "tts": "Pakistan wasn't in the top five at all. The fact-checking site Alt News called the Pakistan claim false.",
+   "sub": "Pakistan wasn't in the top five at all. The fact-checking site Alt News called the Pakistan claim false.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_42",
+   "sec": "S3",
+   "kind": "opinion",
+   "tts": "Now, I want to be fair here. That data came from the founder. It isn't an independent audit.",
+   "sub": "Now, I want to be fair here. That data came from the founder. It isn't an independent audit.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_43",
+   "sec": "S3",
+   "kind": "opinion",
+   "tts": "But here's my problem. One side showed its numbers. The other side showed a picture with no source.",
+   "sub": "But here's my problem. One side showed its numbers. The other side showed a picture with no source.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_44",
+   "sec": "S3",
+   "kind": "opinion",
+   "tts": "If you're a minister calling millions of young Indians a Pakistani project, you need more than a forward.",
+   "sub": "If you're a minister calling millions of young Indians a Pakistani project, you need more than a forward.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_45",
+   "sec": "S3",
+   "kind": "opinion",
+   "tts": "And I think that graphic told us something. Not about the followers. About how the state had decided to see them.",
+   "sub": "And I think that graphic told us something. Not about the followers. About how the state had decided to see them.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_46",
+   "sec": "S3",
+   "kind": "opinion",
+   "tts": "Not as critics to answer. As a threat to manage.",
+   "sub": "Not as critics to answer. As a threat to manage.",
+   "gap": 0.6
+  },
+  {
+   "id": "p1_47",
+   "sec": "S3",
+   "kind": "bridge",
+   "tts": "And the first serious attempt to manage them went to court.",
+   "sub": "And the first serious attempt to manage them went to court.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_48",
+   "sec": "S4",
+   "kind": "fact",
+   "tts": "Around the twenty-first of May, the party's X account was withheld in India, on a government order.",
+   "sub": "Around 21 May, the party's X account was withheld in India, on a government order.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 3,
+    "title": "The courts keep handing the joke its wins"
+   }
+  },
+  {
+   "id": "p1_49",
+   "sec": "S4",
+   "kind": "fact",
+   "tts": "Dipke went to the Delhi High Court.",
+   "sub": "Dipke went to the Delhi High Court.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_50",
+   "sec": "S4",
+   "kind": "fact",
+   "tts": "Solicitor General Tushar Mehta argued the posts could lead to chaos among students and parents during the NEET exam.",
+   "sub": "Solicitor General Tushar Mehta argued the posts \"can lead to chaos among students and parents during the NEET exam\".",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_51",
+   "sec": "S4",
+   "kind": "opinion",
+   "tts": "Think about that for a second. The exam had leaked. The chaos was already there.",
+   "sub": "Think about that for a second. The exam had leaked. The chaos was already there.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_52",
+   "sec": "S4",
+   "kind": "opinion",
+   "tts": "Blocking the people complaining about a leak doesn't fix the leak.",
+   "sub": "Blocking the people complaining about a leak doesn't fix the leak.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_53",
+   "sec": "S4",
+   "kind": "fact",
+   "tts": "On the seventh of July, with the re-exam over, the Centre told the court it had no objection to unblocking.",
+   "sub": "On 7 July, with the re-exam over, the Centre told the court it had no objection to unblocking.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_54",
+   "sec": "S4",
+   "kind": "fact",
+   "tts": "Justice Swarana Kanta Sharma ordered the account restored.",
+   "sub": "Justice Swarana Kanta Sharma ordered the account restored.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_55",
+   "sec": "S4",
+   "kind": "fact",
+   "tts": "Back in May, petitioners had also asked the Supreme Court for a CBI probe into the party.",
+   "sub": "Back in May, petitioners had also asked the Supreme Court for a CBI probe into the party.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_56",
+   "sec": "S4",
+   "kind": "fact",
+   "tts": "The Chief Justice refused to hear it urgently. Don't take it sentimentally, he told the lawyer.",
+   "sub": "The Chief Justice refused to hear it urgently. \"Don't take it sentimentally,\" he told the lawyer.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_57",
+   "sec": "S4",
+   "kind": "joke",
+   "tts": "So the judge whose remark started all this told the other side to lighten up.",
+   "sub": "So the judge whose remark started all this told the other side to lighten up.",
+   "gap": 0.6
+  },
+  {
+   "id": "p1_58",
+   "sec": "S4",
+   "kind": "opinion",
+   "tts": "In the two tests we can actually check, the case against the party didn't hold.",
+   "sub": "In the two tests we can actually check, the case against the party didn't hold.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_59",
+   "sec": "S4",
+   "kind": "opinion",
+   "tts": "And every loss made it bigger. A block becomes a headline. A petition becomes a meme.",
+   "sub": "And every loss made it bigger. A block becomes a headline. A petition becomes a meme.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_60",
+   "sec": "S4",
+   "kind": "opinion",
+   "tts": "Which is why what happened next worries me more than anything so far.",
+   "sub": "Which is why what happened next worries me more than anything so far.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_61",
+   "sec": "S4",
+   "kind": "fact",
+   "tts": "In November, lookout circulars were issued against three of the party's leaders, at the request of Mumbai Police.",
+   "sub": "In November, lookout circulars were issued against three of the party's leaders, at the request of Mumbai Police.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_62",
+   "sec": "S4",
+   "kind": "fact",
+   "tts": "One of them, the journalist Saurav Das, was stopped at Delhi airport on his way to London.",
+   "sub": "One of them, the journalist Saurav Das, was stopped at Delhi airport on his way to London.",
+   "gap": 0.3
+  },
+  {
+   "id": "p1_63",
+   "sec": "S4",
+   "kind": "bridge",
+   "tts": "A lookout circular is meant for people who might flee the country. So what were these three accused of? That's next.",
+   "sub": "A lookout circular is meant for people who might flee the country. So what were these three accused of? That's next.",
+   "gap": 0.6
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "part": 2,
+ "lead": 0.6,
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 1.05
+ },
+ "lines": [
+  {
+   "id": "p2_01",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "Here's the case behind those lookout circulars.",
+   "sub": "Here's the case behind those lookout circulars.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 4,
+    "title": "A lookout circular for a protest is a sledgehammer"
+   }
+  },
+  {
+   "id": "p2_02",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "On the second of October, Gandhi Jayanti, the party called a protest at Shivaji Park in Mumbai.",
+   "sub": "On 2 October, Gandhi Jayanti, the party called a protest at Shivaji Park in Mumbai.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_03",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "Police had refused permission. Shivaji Park is a designated silence zone, and there was no permission letter from the city corporation.",
+   "sub": "Police had refused permission. Shivaji Park is a designated silence zone, and there was no permission letter from the city corporation.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_04",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "The protest went ahead anyway. The demand: the Chief Election Commissioner should resign.",
+   "sub": "The protest went ahead anyway. The demand: the Chief Election Commissioner should resign.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_05",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "The next day, police registered an FIR for unlawful assembly and disobeying a lawful order.",
+   "sub": "The next day, police registered an FIR for unlawful assembly and disobeying a lawful order.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_06",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "It named the organisers and four to five hundred unidentified people. Nobody was arrested.",
+   "sub": "It named the organisers and 400 to 500 unidentified people. Nobody was arrested.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_07",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "So far, that's normal. You hold a rally the police refused, you get an FIR. I have no problem with that.",
+   "sub": "So far, that's normal. You hold a rally the police refused, you get an FIR. I have no problem with that.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_08",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "Then, about seven weeks later, came the lookout circulars.",
+   "sub": "Then, about seven weeks later, came the lookout circulars.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_09",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "On the twenty-third of November, Saurav Das was stopped at Delhi airport as he tried to fly to London.",
+   "sub": "On 23 November, Saurav Das was stopped at Delhi airport as he tried to fly to London.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_10",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "On the sixteenth of December, Dipke was questioned at Shivaji Park police station for nearly two hours.",
+   "sub": "On 16 December, Dipke was questioned at Shivaji Park police station for nearly two hours.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_11",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "Two hours of questions for a rally. Fine. But a lookout circular, for an offence where nobody was even arrested?",
+   "sub": "Two hours of questions for a rally. Fine. But a lookout circular, for an offence where nobody was even arrested?",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_12",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "There's a second thread. The Centre says Das was sent a notice over discrepancies in his passport.",
+   "sub": "There's a second thread. The Centre says Das was sent a notice over discrepancies in his passport.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_13",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "The passport office told the Delhi High Court that police found no record of his birth in Puducherry, the birthplace on his passport.",
+   "sub": "The passport office told the Delhi High Court that police found no record of his birth in Puducherry, the birthplace on his passport.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_14",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "It also said his passport remains valid, and no order has been passed.",
+   "sub": "It also said his passport remains valid, and no order has been passed.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_15",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "Das called the lookout circular clearly an afterthought. His lawyer says he will answer the notice.",
+   "sub": "Das called the lookout circular \"clearly an afterthought\". His lawyer says he will answer the notice.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_16",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "My view: the passport questions are fair questions. They should be answered, in the passport process, with a hearing.",
+   "sub": "My view: the passport questions are fair questions. They should be answered, in the passport process, with a hearing.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_17",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "But that is a separate case. It doesn't turn a protest into a reason to watch the airports.",
+   "sub": "But that is a separate case. It doesn't turn a protest into a reason to watch the airports.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_18",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Now let me give you the best case against everything I've said. And it's a real case.",
+   "sub": "Now let me give you the best case against everything I've said. And it's a real case.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 5,
+    "title": "The case against us: it isn't a joke any more"
+   }
+  },
+  {
+   "id": "p2_19",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "Start with the march. Delhi Police say a hundred and eighteen of their people were injured that day.",
+   "sub": "Start with the march. Delhi Police say 118 of their people were injured that day.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_20",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "In Mumbai, the party held a rally that the police had refused.",
+   "sub": "In Mumbai, the party held a rally that the police had refused.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_21",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "ThePrint found that six of the twelve people in its core team had links to the Aam Aadmi Party.",
+   "sub": "ThePrint found that 6 of the 12 people in its core team had links to the Aam Aadmi Party.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_22",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "Co-convenor Ashutosh Ranka appears in AAP's own donor filing, for twenty-one thousand, one hundred rupees.",
+   "sub": "Co-convenor Ashutosh Ranka appears in AAP's own donor filing, for ₹21,100.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_23",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "A former supporter, Manish Brahmbhatt, broke away in September and accused it of becoming a handpicked team aligned with AAP.",
+   "sub": "A former supporter, Manish Brahmbhatt, broke away in September and accused it of becoming a handpicked team aligned with AAP.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_24",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "And because it refuses to register as a party, it doesn't file the disclosures a party files.",
+   "sub": "And because it refuses to register as a party, it doesn't file the disclosures a party files.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_25",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Put that together and you get the other side's argument. This isn't satire. It's politics with a mask on.",
+   "sub": "Put that together and you get the other side's argument. This isn't satire. It's politics with a mask on.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_26",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "And some of that, I accept. The AAP links are a fair question. Voters should know them.",
+   "sub": "And some of that, I accept. The AAP links are a fair question. Voters should know them.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_27",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "The injuries were real. So were the videos of police beating protesters that day.",
+   "sub": "The injuries were real. So were the videos of police beating protesters that day.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_28",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "But here's the thing. Every one of those problems already has a normal answer.",
+   "sub": "But here's the thing. Every one of those problems already has a normal answer.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_29",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "An FIR for a refused rally. A court case for violence. A question at a press conference about AAP.",
+   "sub": "An FIR for a refused rally. A court case for violence. A question at a press conference about AAP.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_30",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "None of them needs the word Pakistan. And none of them needs a lookout circular.",
+   "sub": "None of them needs the word Pakistan. And none of them needs a lookout circular.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_31",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "So what should happen next? Two lists.",
+   "sub": "So what should happen next? Two lists.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 6,
+    "title": "What should happen next"
+   }
+  },
+  {
+   "id": "p2_32",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "For the government: withdraw the lookout circulars, unless police can show a court a real flight risk.",
+   "sub": "For the government: withdraw the lookout circulars, unless police can show a court a real flight risk.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_33",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Ministers who said Pakistan should show their data, or take it back.",
+   "sub": "Ministers who said Pakistan should show their data, or take it back.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_34",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "And let the passport case run its course, with a hearing, in the open.",
+   "sub": "And let the passport case run its course, with a hearing, in the open.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_35",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "For the Cockroach Janta Party: publish who funds you, and what you spend.",
+   "sub": "For the Cockroach Janta Party: publish who funds you, and what you spend.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_36",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Say plainly who on your team came from which party.",
+   "sub": "Say plainly who on your team came from which party.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_37",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Put marshals at your marches. And answer your FIR in court, not on Instagram.",
+   "sub": "Put marshals at your marches. And answer your FIR in court, not on Instagram.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_38",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "What would change my mind? An official finding of foreign money behind it. Or of its leaders organising violence.",
+   "sub": "What would change my mind? An official finding of foreign money behind it. Or of its leaders organising violence.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_39",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "I haven't seen either. If one turns up, I'll say so, right here.",
+   "sub": "I haven't seen either. If one turns up, I'll say so, right here.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_40",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "A cockroach survives being stepped on. That's the whole point of the name.",
+   "sub": "A cockroach survives being stepped on. That's the whole point of the name.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_41",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "So stop stepping on it. Make it answer questions instead.",
+   "sub": "So stop stepping on it. Make it answer questions instead.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_42",
+   "sec": "S7",
+   "kind": "bridge",
+   "tts": "Here's my question for you. Should a pressure group with twenty million followers have to open its books like a party? Tell me in the comments.",
+   "sub": "Here's my question for you. Should a pressure group with 20 million followers have to open its books like a party? Tell me in the comments.",
+   "gap": 0.6
+  }
+ ]
+}

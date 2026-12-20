@@ -1,0 +1,8 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head><body>
+<script type="module">
+import { loadTimeline, boot, TL } from './common.js';
+import { drawSection } from './fcra1.js';
+const tl = await loadTimeline(); const sec = tl.sections.find(s => s.id === 'S1');
+window.SEC = sec; window.DUR = +(sec.t1 - sec.t0).toFixed(4);
+boot(drawSection); window.READY = true;
+</script></body></html>
