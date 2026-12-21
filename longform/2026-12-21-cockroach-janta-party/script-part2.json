@@ -12,8 +12,8 @@
    "id": "p2_01",
    "sec": "S5",
    "kind": "fact",
-   "tts": "Here's the case behind those lookout circulars.",
-   "sub": "Here's the case behind those lookout circulars.",
+   "tts": "So what were those three accused of? Holding a protest.",
+   "sub": "So what were those three accused of? Holding a protest.",
    "gap": 0.3,
    "chapter": {
     "n": 4,
@@ -24,136 +24,160 @@
    "id": "p2_02",
    "sec": "S5",
    "kind": "fact",
-   "tts": "On the second of October, Gandhi Jayanti, the party called a protest at Shivaji Park in Mumbai.",
-   "sub": "On 2 October, Gandhi Jayanti, the party called a protest at Shivaji Park in Mumbai.",
+   "tts": "On the second of October, Gandhi Jayanti, the party called a rally at Shivaji Park in Mumbai.",
+   "sub": "On 2 October, Gandhi Jayanti, the party called a rally at Shivaji Park in Mumbai.",
    "gap": 0.3
   },
   {
    "id": "p2_03",
    "sec": "S5",
    "kind": "fact",
-   "tts": "Police had refused permission. Shivaji Park is a designated silence zone, and there was no permission letter from the city corporation.",
-   "sub": "Police had refused permission. Shivaji Park is a designated silence zone, and there was no permission letter from the city corporation.",
+   "tts": "Police had said no. It's a silence zone, and the city hadn't given its permission.",
+   "sub": "Police had said no. It's a silence zone, and the city hadn't given its permission.",
    "gap": 0.3
   },
   {
    "id": "p2_04",
    "sec": "S5",
    "kind": "fact",
-   "tts": "The protest went ahead anyway. The demand: the Chief Election Commissioner should resign.",
-   "sub": "The protest went ahead anyway. The demand: the Chief Election Commissioner should resign.",
+   "tts": "They held it anyway. The next day, police registered an F I R.",
+   "sub": "They held it anyway. The next day, police registered an FIR.",
    "gap": 0.3
   },
   {
    "id": "p2_05",
    "sec": "S5",
    "kind": "fact",
-   "tts": "The next day, police registered an FIR for unlawful assembly and disobeying a lawful order.",
-   "sub": "The next day, police registered an FIR for unlawful assembly and disobeying a lawful order.",
+   "tts": "The charges? Unlawful assembly, and disobeying a lawful order.",
+   "sub": "The charges? Unlawful assembly, and disobeying a lawful order.",
    "gap": 0.3
   },
   {
    "id": "p2_06",
    "sec": "S5",
-   "kind": "fact",
-   "tts": "It named the organisers and four to five hundred unidentified people. Nobody was arrested.",
-   "sub": "It named the organisers and 400 to 500 unidentified people. Nobody was arrested.",
+   "kind": "opinion",
+   "tts": "And so far, I think that's fair. You hold a rally the police refused, you get an F I R. That's the deal.",
+   "sub": "And so far, I think that's fair. You hold a rally the police refused, you get an FIR. That's the deal.",
    "gap": 0.3
   },
   {
    "id": "p2_07",
    "sec": "S5",
-   "kind": "opinion",
-   "tts": "So far, that's normal. You hold a rally the police refused, you get an FIR. I have no problem with that.",
-   "sub": "So far, that's normal. You hold a rally the police refused, you get an FIR. I have no problem with that.",
+   "kind": "fact",
+   "tts": "The most you can get for joining an unlawful assembly is six months.",
+   "sub": "The most you can get for joining an unlawful assembly is 6 months.",
    "gap": 0.3
   },
   {
    "id": "p2_08",
    "sec": "S5",
    "kind": "fact",
-   "tts": "Then, about seven weeks later, came the lookout circulars.",
-   "sub": "Then, about seven weeks later, came the lookout circulars.",
+   "tts": "But seven weeks later, their names went out to the airports.",
+   "sub": "But 7 weeks later, their names went out to the airports.",
    "gap": 0.3
   },
   {
    "id": "p2_09",
    "sec": "S5",
    "kind": "fact",
-   "tts": "On the twenty-third of November, Saurav Das was stopped at Delhi airport as he tried to fly to London.",
-   "sub": "On 23 November, Saurav Das was stopped at Delhi airport as he tried to fly to London.",
+   "tts": "A senior police officer told reporters there was concern they might leave the country.",
+   "sub": "A senior police officer told reporters there was concern they might leave the country.",
    "gap": 0.3
   },
   {
    "id": "p2_10",
    "sec": "S5",
-   "kind": "fact",
-   "tts": "On the sixteenth of December, Dipke was questioned at Shivaji Park police station for nearly two hours.",
-   "sub": "On 16 December, Dipke was questioned at Shivaji Park police station for nearly two hours.",
-   "gap": 0.3
+   "kind": "joke",
+   "tts": "Leave the country? From where the government sits, the whole problem is that they won't go away.",
+   "sub": "Leave the country? From where the government sits, the whole problem is that they won't go away.",
+   "gap": 0.45
   },
   {
    "id": "p2_11",
    "sec": "S5",
-   "kind": "opinion",
-   "tts": "Two hours of questions for a rally. Fine. But a lookout circular, for an offence where nobody was even arrested?",
-   "sub": "Two hours of questions for a rally. Fine. But a lookout circular, for an offence where nobody was even arrested?",
+   "kind": "fact",
+   "tts": "Now, judges have told us what a lookout circular is for.",
+   "sub": "Now, judges have told us what a lookout circular is for.",
    "gap": 0.3
   },
   {
    "id": "p2_12",
    "sec": "S5",
    "kind": "fact",
-   "tts": "There's a second thread. The Centre says Das was sent a notice over discrepancies in his passport.",
-   "sub": "There's a second thread. The Centre says Das was sent a notice over discrepancies in his passport.",
+   "tts": "In twenty twenty-four, the Jammu and Kashmir High Court said it's for someone who is, quote, deliberately evading summons or arrest.",
+   "sub": "In 2024, the Jammu & Kashmir High Court said it's for someone who is \"deliberately evading summons/arrest\".",
    "gap": 0.3
   },
   {
    "id": "p2_13",
    "sec": "S5",
    "kind": "fact",
-   "tts": "The passport office told the Delhi High Court that police found no record of his birth in Puducherry, the birthplace on his passport.",
-   "sub": "The passport office told the Delhi High Court that police found no record of his birth in Puducherry, the birthplace on his passport.",
+   "tts": "And this April, the Delhi High Court called it a measure of last resort.",
+   "sub": "And this April, the Delhi High Court called it a measure of last resort.",
    "gap": 0.3
   },
   {
    "id": "p2_14",
    "sec": "S5",
-   "kind": "fact",
-   "tts": "It also said his passport remains valid, and no order has been passed.",
-   "sub": "It also said his passport remains valid, and no order has been passed.",
+   "kind": "opinion",
+   "tts": "So let's test that. Did Abhijeet Dipke evade a summons?",
+   "sub": "So let's test that. Did Abhijeet Dipke evade a summons?",
    "gap": 0.3
   },
   {
    "id": "p2_15",
    "sec": "S5",
    "kind": "fact",
-   "tts": "Das called the lookout circular clearly an afterthought. His lawyer says he will answer the notice.",
-   "sub": "Das called the lookout circular \"clearly an afterthought\". His lawyer says he will answer the notice.",
+   "tts": "On the sixteenth of December, Mumbai Police summoned him. He turned up, and answered questions for nearly two hours.",
+   "sub": "On 16 December, Mumbai Police summoned him. He turned up, and answered questions for nearly 2 hours.",
    "gap": 0.3
   },
   {
    "id": "p2_16",
    "sec": "S5",
-   "kind": "opinion",
-   "tts": "My view: the passport questions are fair questions. They should be answered, in the passport process, with a hearing.",
-   "sub": "My view: the passport questions are fair questions. They should be answered, in the passport process, with a hearing.",
-   "gap": 0.3
+   "kind": "joke",
+   "tts": "That's not a man on the run. That's a man with an appointment.",
+   "sub": "That's not a man on the run. That's a man with an appointment.",
+   "gap": 0.45
   },
   {
    "id": "p2_17",
    "sec": "S5",
-   "kind": "opinion",
-   "tts": "But that is a separate case. It doesn't turn a protest into a reason to watch the airports.",
-   "sub": "But that is a separate case. It doesn't turn a protest into a reason to watch the airports.",
-   "gap": 0.6
+   "kind": "fact",
+   "tts": "And Saurav Das? He was stopped at Delhi airport on his way to an event at Oxford.",
+   "sub": "And Saurav Das? He was stopped at Delhi airport on his way to an event at Oxford.",
+   "gap": 0.3
   },
   {
    "id": "p2_18",
-   "sec": "S6",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "To be fair, there's a second thread. The passport office says it found no record of his birth in Puducherry, the birthplace on his passport.",
+   "sub": "To be fair, there's a second thread. The passport office says it found no record of his birth in Puducherry, the birthplace on his passport.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_19",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "It also says the passport is still valid, and nothing has been decided. Das disputes the inquiry. The court hears it next on the twenty-second of January.",
+   "sub": "It also says the passport is still valid, and nothing has been decided. Das disputes the inquiry. The court hears it next on 22 January.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_20",
+   "sec": "S5",
    "kind": "opinion",
-   "tts": "Now let me give you the best case against everything I've said. And it's a real case.",
-   "sub": "Now let me give you the best case against everything I've said. And it's a real case.",
+   "tts": "That's a fair question, and he should answer it. But a question about a birthplace doesn't turn a rally into an escape plan.",
+   "sub": "That's a fair question, and he should answer it. But a question about a birthplace doesn't turn a rally into an escape plan.",
+   "gap": 0.5
+  },
+  {
+   "id": "p2_21",
+   "sec": "S6",
+   "kind": "bridge",
+   "tts": "Now, the best case against everything I've said. And it's stronger than I'd like.",
+   "sub": "Now, the best case against everything I've said. And it's stronger than I'd like.",
    "gap": 0.3,
    "chapter": {
     "n": 5,
@@ -161,179 +185,251 @@
    }
   },
   {
-   "id": "p2_19",
-   "sec": "S6",
-   "kind": "fact",
-   "tts": "Start with the march. Delhi Police say a hundred and eighteen of their people were injured that day.",
-   "sub": "Start with the march. Delhi Police say 118 of their people were injured that day.",
-   "gap": 0.3
-  },
-  {
-   "id": "p2_20",
-   "sec": "S6",
-   "kind": "fact",
-   "tts": "In Mumbai, the party held a rally that the police had refused.",
-   "sub": "In Mumbai, the party held a rally that the police had refused.",
-   "gap": 0.3
-  },
-  {
-   "id": "p2_21",
-   "sec": "S6",
-   "kind": "fact",
-   "tts": "ThePrint found that six of the twelve people in its core team had links to the Aam Aadmi Party.",
-   "sub": "ThePrint found that 6 of the 12 people in its core team had links to the Aam Aadmi Party.",
-   "gap": 0.3
-  },
-  {
    "id": "p2_22",
    "sec": "S6",
    "kind": "fact",
-   "tts": "Co-convenor Ashutosh Ranka appears in AAP's own donor filing, for twenty-one thousand, one hundred rupees.",
-   "sub": "Co-convenor Ashutosh Ranka appears in AAP's own donor filing, for ₹21,100.",
+   "tts": "Start with money. On the fifth of November, Union Minister Jitendra Singh said there is, quote, enough evidence that the party is funded by anti-India N G Os.",
+   "sub": "Start with money. On 5 November, Union Minister Jitendra Singh said there is \"enough evidence\" the party is funded by \"anti-India NGOs\".",
    "gap": 0.3
   },
   {
    "id": "p2_23",
    "sec": "S6",
    "kind": "fact",
-   "tts": "A former supporter, Manish Brahmbhatt, broke away in September and accused it of becoming a handpicked team aligned with AAP.",
-   "sub": "A former supporter, Manish Brahmbhatt, broke away in September and accused it of becoming a handpicked team aligned with AAP.",
+   "tts": "He said Dipke gets funds from donors in America. And that co-convenor Ashutosh Ranka was paid by Pakistani politicians.",
+   "sub": "He said Dipke gets funds from donors in America. And that co-convenor Ashutosh Ranka was paid by Pakistani politicians.",
    "gap": 0.3
   },
   {
    "id": "p2_24",
    "sec": "S6",
-   "kind": "fact",
-   "tts": "And because it refuses to register as a party, it doesn't file the disclosures a party files.",
-   "sub": "And because it refuses to register as a party, it doesn't file the disclosures a party files.",
+   "kind": "opinion",
+   "tts": "That is a serious charge. If it's true, then I'm wrong, and so is most of this video.",
+   "sub": "That is a serious charge. If it's true, then I'm wrong, and so is most of this video.",
    "gap": 0.3
   },
   {
    "id": "p2_25",
    "sec": "S6",
-   "kind": "opinion",
-   "tts": "Put that together and you get the other side's argument. This isn't satire. It's politics with a mask on.",
-   "sub": "Put that together and you get the other side's argument. This isn't satire. It's politics with a mask on.",
+   "kind": "fact",
+   "tts": "The party denies it. Das called it baseless, and said no evidence has been provided.",
+   "sub": "The party denies it. Das called it \"baseless\", and said \"no evidence\" has been provided.",
    "gap": 0.3
   },
   {
    "id": "p2_26",
    "sec": "S6",
-   "kind": "opinion",
-   "tts": "And some of that, I accept. The AAP links are a fair question. Voters should know them.",
-   "sub": "And some of that, I accept. The AAP links are a fair question. Voters should know them.",
+   "kind": "fact",
+   "tts": "Then, the streets. Remember July? Delhi Police counted a hundred and eighteen of their own injured.",
+   "sub": "Then, the streets. Remember July? Delhi Police counted 118 of their own injured.",
    "gap": 0.3
   },
   {
    "id": "p2_27",
    "sec": "S6",
-   "kind": "opinion",
-   "tts": "The injuries were real. So were the videos of police beating protesters that day.",
-   "sub": "The injuries were real. So were the videos of police beating protesters that day.",
+   "kind": "fact",
+   "tts": "In October, the leaders signed bonds in Delhi, promising to keep the peace. Three days later, Das and Ranka were back at Jantar Mantar, where protests are no longer allowed.",
+   "sub": "In October, the leaders signed bonds in Delhi, promising to keep the peace. 3 days later, Das and Ranka were back at Jantar Mantar, where protests are no longer allowed.",
    "gap": 0.3
   },
   {
    "id": "p2_28",
    "sec": "S6",
-   "kind": "opinion",
-   "tts": "But here's the thing. Every one of those problems already has a normal answer.",
-   "sub": "But here's the thing. Every one of those problems already has a normal answer.",
+   "kind": "fact",
+   "tts": "A magistrate said they had shown no respect for law. They spent seven days in Tihar jail.",
+   "sub": "A magistrate said they had shown \"no respect for law\". They spent 7 days in Tihar jail.",
    "gap": 0.3
   },
   {
    "id": "p2_29",
    "sec": "S6",
    "kind": "opinion",
-   "tts": "An FIR for a refused rally. A court case for violence. A question at a press conference about AAP.",
-   "sub": "An FIR for a refused rally. A court case for violence. A question at a press conference about AAP.",
+   "tts": "So when I said the courts keep handing it wins? October was not a win.",
+   "sub": "So when I said the courts keep handing it wins? October was not a win.",
    "gap": 0.3
   },
   {
    "id": "p2_30",
    "sec": "S6",
-   "kind": "opinion",
-   "tts": "None of them needs the word Pakistan. And none of them needs a lookout circular.",
-   "sub": "None of them needs the word Pakistan. And none of them needs a lookout circular.",
-   "gap": 0.6
+   "kind": "fact",
+   "tts": "And then, the politics. The Print found six of its twelve core members had links to the Aam Aadmi Party. Ranka is even on that party's donor list.",
+   "sub": "And then, the politics. ThePrint found 6 of its 12 core members had links to the Aam Aadmi Party. Ranka is even on that party's donor list.",
+   "gap": 0.3
   },
   {
    "id": "p2_31",
-   "sec": "S7",
+   "sec": "S6",
    "kind": "opinion",
-   "tts": "So what should happen next? Two lists.",
-   "sub": "So what should happen next? Two lists.",
-   "gap": 0.3,
-   "chapter": {
-    "n": 6,
-    "title": "What should happen next"
-   }
+   "tts": "Put it together, and the other side says: this isn't satire. It's a political operation in a costume.",
+   "sub": "Put it together, and the other side says: this isn't satire. It's a political operation in a costume.",
+   "gap": 0.45
   },
   {
    "id": "p2_32",
-   "sec": "S7",
+   "sec": "S6",
    "kind": "opinion",
-   "tts": "For the government: withdraw the lookout circulars, unless police can show a court a real flight risk.",
-   "sub": "For the government: withdraw the lookout circulars, unless police can show a court a real flight risk.",
+   "tts": "I accept a lot of that. The A A P question is fair. Broken promises have a price.",
+   "sub": "I accept a lot of that. The AAP question is fair. Broken promises have a price.",
    "gap": 0.3
   },
   {
    "id": "p2_33",
-   "sec": "S7",
+   "sec": "S6",
    "kind": "opinion",
-   "tts": "Ministers who said Pakistan should show their data, or take it back.",
-   "sub": "Ministers who said Pakistan should show their data, or take it back.",
+   "tts": "But look at the heaviest charge again. It's been almost seven weeks since the minister spoke.",
+   "sub": "But look at the heaviest charge again. It's been almost 7 weeks since the minister spoke.",
    "gap": 0.3
   },
   {
    "id": "p2_34",
-   "sec": "S7",
-   "kind": "opinion",
-   "tts": "And let the passport case run its course, with a hearing, in the open.",
-   "sub": "And let the passport case run its course, with a hearing, in the open.",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "I went looking for the evidence. I couldn't find one document, one case, or one finding made public.",
+   "sub": "I went looking for the evidence. I couldn't find one document, one case, or one finding made public.",
    "gap": 0.3
   },
   {
    "id": "p2_35",
-   "sec": "S7",
+   "sec": "S6",
    "kind": "opinion",
-   "tts": "For the Cockroach Janta Party: publish who funds you, and what you spend.",
-   "sub": "For the Cockroach Janta Party: publish who funds you, and what you spend.",
-   "gap": 0.3
+   "tts": "If Pakistani politicians really are paying an Indian activist, that isn't a line for reporters. That's a prosecution.",
+   "sub": "If Pakistani politicians really are paying an Indian activist, that isn't a line for reporters. That's a prosecution.",
+   "gap": 0.45
   },
   {
    "id": "p2_36",
-   "sec": "S7",
-   "kind": "opinion",
-   "tts": "Say plainly who on your team came from which party.",
-   "sub": "Say plainly who on your team came from which party.",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "And that magistrate? By two news reports, an assistant commissioner of Delhi Police. Not a judge.",
+   "sub": "And that magistrate? By two news reports, an assistant commissioner of Delhi Police. Not a judge.",
    "gap": 0.3
   },
   {
    "id": "p2_37",
-   "sec": "S7",
+   "sec": "S6",
    "kind": "opinion",
-   "tts": "Put marshals at your marches. And answer your FIR in court, not on Instagram.",
-   "sub": "Put marshals at your marches. And answer your FIR in court, not on Instagram.",
+   "tts": "So the police arrested them, the police asked for more custody, and a police officer said yes.",
+   "sub": "So the police arrested them, the police asked for more custody, and a police officer said yes.",
    "gap": 0.3
   },
   {
    "id": "p2_38",
-   "sec": "S7",
+   "sec": "S6",
    "kind": "opinion",
-   "tts": "What would change my mind? An official finding of foreign money behind it. Or of its leaders organising violence.",
-   "sub": "What would change my mind? An official finding of foreign money behind it. Or of its leaders organising violence.",
-   "gap": 0.3
+   "tts": "Whatever you think of this party, that should bother you.",
+   "sub": "Whatever you think of this party, that should bother you.",
+   "gap": 0.5
   },
   {
    "id": "p2_39",
    "sec": "S7",
    "kind": "opinion",
-   "tts": "I haven't seen either. If one turns up, I'll say so, right here.",
-   "sub": "I haven't seen either. If one turns up, I'll say so, right here.",
-   "gap": 0.6
+   "tts": "So here's what I'd do. Two lists. One for the government.",
+   "sub": "So here's what I'd do. Two lists. One for the government.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 6,
+    "title": "Drop the circulars. Open the books."
+   }
   },
   {
    "id": "p2_40",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Withdraw the lookout circulars, unless you can show a court a real flight risk.",
+   "sub": "Withdraw the lookout circulars, unless you can show a court a real flight risk.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_41",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Minister, publish the evidence, or take it back.",
+   "sub": "Minister, publish the evidence, or take it back.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_42",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "And let the passport case run its course. With a hearing, in the open.",
+   "sub": "And let the passport case run its course. With a hearing, in the open.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_43",
+   "sec": "S7",
+   "kind": "joke",
+   "tts": "Now one for the cockroaches. This is where I lose the other half of the comments.",
+   "sub": "Now one for the cockroaches. This is where I lose the other half of the comments.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_44",
+   "sec": "S7",
+   "kind": "fact",
+   "tts": "In August, Dipke said the party would raise money from the public, and be, quote, very transparent about it.",
+   "sub": "In August, Dipke said the party would raise money from the public, and be \"very transparent about it\".",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_45",
+   "sec": "S7",
+   "kind": "fact",
+   "tts": "In October, reporters asked about the money. He asked what that had to do with the Election Commission.",
+   "sub": "In October, reporters asked about the money. He asked what that had to do with the Election Commission.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_46",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Everything. You can't demand that everybody else opens their books, and then keep yours in a drawer.",
+   "sub": "Everything. You can't demand that everybody else opens their books, and then keep yours in a drawer.",
+   "gap": 0.45
+  },
+  {
+   "id": "p2_47",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "So publish them. Who gave, how much, and what it was spent on. Say which party your people came from.",
+   "sub": "So publish them. Who gave, how much, and what it was spent on. Say which party your people came from.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_48",
+   "sec": "S7",
+   "kind": "joke",
+   "tts": "Every housing society in India manages it once a year. Usually with shouting.",
+   "sub": "Every housing society in India manages it once a year. Usually with shouting.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_49",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "And if the police refuse you a ground, take them to the High Court. You've won there before.",
+   "sub": "And if the police refuse you a ground, take them to the High Court. You've won there before.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_50",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "What would change my mind? A court finding foreign money. Or proof that its leaders planned violence.",
+   "sub": "What would change my mind? A court finding foreign money. Or proof that its leaders planned violence.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_51",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "I could be wrong. If that proof turns up, I'll say so, right here.",
+   "sub": "I could be wrong. If that proof turns up, I'll say so, right here.",
+   "gap": 0.5
+  },
+  {
+   "id": "p2_52",
    "sec": "S7",
    "kind": "opinion",
    "tts": "A cockroach survives being stepped on. That's the whole point of the name.",
@@ -341,20 +437,20 @@
    "gap": 0.3
   },
   {
-   "id": "p2_41",
+   "id": "p2_53",
    "sec": "S7",
    "kind": "opinion",
-   "tts": "So stop stepping on it. Make it answer questions instead.",
-   "sub": "So stop stepping on it. Make it answer questions instead.",
+   "tts": "So stop stepping. Switch on the light. On the party, and on the case against it.",
+   "sub": "So stop stepping. Switch on the light. On the party, and on the case against it.",
    "gap": 0.6
   },
   {
-   "id": "p2_42",
+   "id": "p2_54",
    "sec": "S7",
    "kind": "bridge",
-   "tts": "Here's my question for you. Should a pressure group with twenty million followers have to open its books like a party? Tell me in the comments.",
-   "sub": "Here's my question for you. Should a pressure group with 20 million followers have to open its books like a party? Tell me in the comments.",
-   "gap": 0.6
+   "tts": "Here's my question. Should a pressure group with twenty million followers have to open its books, like a party does? Or is that just a politer way to squash it? Tell me in the comments.",
+   "sub": "Here's my question. Should a pressure group with 20 million followers have to open its books, like a party does? Or is that just a politer way to squash it? Tell me in the comments.",
+   "gap": 0.8
   }
  ]
 }

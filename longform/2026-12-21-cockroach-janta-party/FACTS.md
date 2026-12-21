@@ -39,3 +39,27 @@ Every claim used on screen or in the voice. Opened and read in this run (21 Dec 
 - Dipke "funding for Boston": only an RTI activist's letter (FPJ, 2 Aug) questioning his retired father's finances; no inquiry announced, no finding; the father is a private individual. Left out.
 - Ranka "connections to Pakistan": no report found linking Ranka personally to Pakistan; the only Pakistan claim on record is the follower-graphic (F14-F18). Left out. Ranka's AAP past is used (F22-F23).
 - MEA "no information to share" (Wikipedia only): unverified second source, dropped.
+
+# Part 2 — opened and read 22 Dec 2026 (re-check of F25-F29 plus new facts)
+| # | Claim (as used) | Supporting wording | Source(s) | Status |
+|---|---|---|---|---|
+| G1 | FIR 3 Oct: BNS 189 (unlawful assembly) and 223 (disobedience); names the leaders + 400-500 unnamed | FPJ/ANI: FIR lodged 3 Oct, BNS 189 and 223, "between 400 and 500 unnamed attendees"; Pioneer adds Maharashtra Police Act 37, 135 | freepressjournal.in 26 Nov; dailypioneer.com 26 Nov | 2 src |
+| G2 | Maximum for membership of an unlawful assembly: six months | BNS 189(2): "imprisonment of either description for a term which may extend to six months" | advocatekhoj.com (bare Act text) | statute |
+| G3 | Lookout circulars about seven weeks later | "seven weeks after the protest" | Deccan Herald/PTI 16 Dec; National Herald 16 Dec | 2 src |
+| G4 | Police reason: concern they might leave the country | "issued amid concerns that they might leave the country" (senior officer); "might attempt to leave the country" | Daily Pioneer 26 Nov; Chenab Times 15 Dec | 2 src |
+| G5 | J&K High Court 2024 on LOCs | "It is to be issued in cases where the accused is deliberately evading summons/arrest" — Aman Gehlot v. ACB, 2024 LiveLaw (JKL) 7 | livelaw.in 13 Jan 2024 | report of the judgment |
+| G6 | Delhi High Court, April 2026: LOC a last-resort measure | "Delhi High Court holds an LOC is a last-resort measure" — Ritu Singal v. Bureau of Immigration, 2026 SCC OnLine Del 4825, 17 Apr 2026 | scconline.com 15 Oct 2026 | report of the judgment |
+| G7 | 16 Dec: Dipke answered a summons, questioned nearly two hours | "questioned for nearly two hours", "in response to a summons" | Deccan Herald/PTI; National Herald 16 Dec | 2 src |
+| G8 | Das stopped at Delhi airport on the way to an Oxford event | ANI: stopped at IGI from boarding a London-bound flight for an Oxford event; NewsDrum: Oxford Union event | webindia123/ANI 18 Dec; newsdrum.in 26 Nov | 2 src |
+| G9 | Passport office: no birth record in Puducherry; passport valid; no final decision; Das disputes; next hearing 22 Jan 2027 | ANI 18 Dec; Open Press 18 Dec: "continues to remain valid", "yet to take a final decision"; court "posted the matter ... January 22, 2027" | as named + Hans India (F29) | 2 src |
+| G10 | 5 Nov: Jitendra Singh's charge | "There is enough evidence to show that they are being funded by unauthorised sources, by anti-India NGOs"; "Abhijeet Dipke has been receiving funds from US-based donors, Ashutosh Ranka, paid by Pakistani politicians" | The Week 5 Nov; The Federal 5 Nov; The News Mill/ANI | 2+ src, labelled allegation |
+| G11 | Response | Das: "baseless"; "So far, no evidence or justification has been provided." | The Week 7 Nov | quoted |
+| G12 | No public evidence found | Outlook 5 Nov: "no public findings establishing illegal foreign funding were cited"; our searches 22 Dec found no case, document or finding | outlookindia.com 5 Nov | stated as our search |
+| G13 | 10 Oct peace bonds; 13 Oct Das and Ranka back at Jantar Mantar (de-notified as a protest site); seven days in Tihar; "no respect for law" | NewsX 21 Oct; The Wire 21 Oct ("in Tihar jail since October 14"); LawBeat 20 Oct quoting the order: "it shows no respect for law" | as named; Millennium Post; Gujarat Samachar | 2+ src |
+| G14 | The Special Executive Magistrate is an ACP-rank Delhi Police officer | NewsX: signed by SEM Ritu Raj, an ACP-rank Delhi Police officer; Newslaundry: "The SEM is an ACP-rank officer with the Delhi Police" (lawyer) | newsx.com 21 Oct; newslaundry.com 20 Oct | 2 src, said as "by two news reports" |
+| G15 | Police sought more custody | The Wire: Delhi Police sought further custody; extended by two days on 19 Oct | thewire.in 21 Oct; Millennium Post | 2 src |
+| G16 | August: "we will be very transparent about it" | "The CJP will do crowdfunding going forward where we will be asking money from people ... we will be very transparent about it" | Business Today 3 Aug; Bombay Samachar 3 Aug | 2 src |
+| G17 | October: asked about funding, he asked what it had to do with the Election Commission | IANS: asked "what disclosing the funding would have to do with alleged irregularities in the Election Commission" (press meet, Mumbai, 1 Oct); NewsBytes 2 Oct | morungexpress.com/IANS 18 Oct; newsbytesapp.com 2 Oct | 2 src, paraphrase labelled |
+| G18 | Ranka on AAP's 2025-26 donor list, ₹21,100 | AAP filing with the ECI | Outlook 29 Sep; Free Press Journal 29 Sep | 2 src |
+
+Cut from the Part 2 draft: "Nobody was arrested" (only true as of 3 Oct for that FIR; the leaders were detained in Delhi in October), and "the videos of police beating protesters" (single source).

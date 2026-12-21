@@ -50,3 +50,9 @@ Subject: Abhijeet Dipke (CC BY 4.0, LetsUpp Marathi via Commons) — check licen
 
 ## Sources (outlet + date) — see FACTS.md for wording
 Tribune 17 May; Bar & Bench 16 May; The Quint 17 & 25 May; Statesman 20 May; Business Today 21 May, 25 May, 7 Jul, 25 Jul; Alt News 22 May; Deccan Herald 23-24 May, 16 Dec; The Federal 24 May; LiveLaw 7 Jul; Scroll 25 May; ThePrint 20 Jul, 13 Aug, 25 Jul; Al Jazeera/Reuters 21 Jul; News On AIR 25 Jul; Outlook 29 Sep; Deccan Chronicle/PTI 4 Sep, 3 Oct; Siasat/PTI 27 Sep, 16 Dec; Free Press Journal 14 Oct; Telangana Today/PTI 24 Nov; Varthabharati 27 Nov; Hans India 16-18 Dec; Wikipedia (Cockroach Janta Party, 14 Dec copy) for orientation only.
+
+## Part 2 update (22 Dec 2026)
+- New since the plan: the minister's foreign-funding charge (5 Nov), the October bonds/custody in Delhi, Dipke's shrug on disclosure (1 Oct), two High Court standards for lookout circulars. Chapter 5 was rebuilt around them (the case against us got stronger, and the video says so: "October was not a win"), and chapter 6 now turns on Dipke's own August promise to be "very transparent".
+- Chapter 6 card: "Drop the circulars. Open the books."
+- Styles as planned: S5 visual-investigation, S6 kino-montage, S7 caption-news.
+- Thumbnail (final): SHOW US PROOF. / OPEN THE BOOKS. over the CJP banner at the Bengaluru protest (CC0), subject Jitendra Singh (GODL-India, 2018), the minister whose charge the video answers. Rejected: "Stop swatting. Start arguing." (repeats the title), "Not a threat. Still owes answers." (smaller type at phone size).

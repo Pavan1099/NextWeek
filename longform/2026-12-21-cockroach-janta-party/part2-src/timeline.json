@@ -1,0 +1,1314 @@
+{
+ "dur": 302.831,
+ "title": null,
+ "sections": [
+  {
+   "id": "S5",
+   "style": "visual-investigation",
+   "t0": 0.0,
+   "t1": 105.155
+  },
+  {
+   "id": "S6",
+   "style": "kino-montage",
+   "t0": 105.155,
+   "t1": 219.101
+  },
+  {
+   "id": "S7",
+   "style": "caption-news",
+   "t0": 219.101,
+   "t1": 302.831
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "wav": "p2_01",
+   "off": 0.0,
+   "dur": 2.918,
+   "t0": 0.6,
+   "t1": 3.518,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "So what were those three accused of? Holding a protest.",
+   "chunks": [
+    {
+     "t0": 0.6,
+     "t1": 2.545,
+     "text": "So what were those three accused of?"
+    },
+    {
+     "t0": 2.545,
+     "t1": 3.518,
+     "text": "Holding a protest."
+    }
+   ],
+   "gap": 0.3,
+   "chapter": {
+    "n": 4,
+    "title": "A lookout circular for a protest is a sledgehammer"
+   }
+  },
+  {
+   "id": "p2_02",
+   "wav": "p2_02",
+   "off": 0.0,
+   "dur": 5.424,
+   "t0": 3.818,
+   "t1": 9.242,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "On 2 October, Gandhi Jayanti, the party called a rally at Shivaji Park in Mumbai.",
+   "chunks": [
+    {
+     "t0": 3.818,
+     "t1": 7.683,
+     "text": "On 2 October, Gandhi Jayanti, the party called a rally at"
+    },
+    {
+     "t0": 7.683,
+     "t1": 9.242,
+     "text": "Shivaji Park in Mumbai."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_03",
+   "wav": "p2_03",
+   "off": 0.0,
+   "dur": 4.45,
+   "t0": 9.542,
+   "t1": 13.992,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Police had said no. It's a silence zone, and the city hadn't given its permission.",
+   "chunks": [
+    {
+     "t0": 9.542,
+     "t1": 12.838,
+     "text": "Police had said no. It's a silence zone, and the city hadn't"
+    },
+    {
+     "t0": 12.838,
+     "t1": 13.992,
+     "text": "given its permission."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_04",
+   "wav": "p2_04",
+   "off": 0.0,
+   "dur": 3.96,
+   "t0": 14.292,
+   "t1": 18.252,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "They held it anyway. The next day, police registered an FIR.",
+   "chunks": [
+    {
+     "t0": 14.292,
+     "t1": 18.252,
+     "text": "They held it anyway. The next day, police registered an FIR."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_05",
+   "wav": "p2_05",
+   "off": 0.0,
+   "dur": 3.977,
+   "t0": 18.552,
+   "t1": 22.529,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "The charges? Unlawful assembly, and disobeying a lawful order.",
+   "chunks": [
+    {
+     "t0": 18.552,
+     "t1": 22.529,
+     "text": "The charges? Unlawful assembly, and disobeying a lawful order."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_06",
+   "wav": "p2_06",
+   "off": 0.0,
+   "dur": 6.091,
+   "t0": 22.829,
+   "t1": 28.92,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "And so far, I think that's fair. You hold a rally the police refused, you get an FIR. That's the deal.",
+   "chunks": [
+    {
+     "t0": 22.829,
+     "t1": 24.759,
+     "text": "And so far, I think that's fair."
+    },
+    {
+     "t0": 24.759,
+     "t1": 28.92,
+     "text": "You hold a rally the police refused, you get an FIR. That's the deal."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_07",
+   "wav": "p2_07",
+   "off": 0.0,
+   "dur": 3.669,
+   "t0": 29.22,
+   "t1": 32.889,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "The most you can get for joining an unlawful assembly is 6 months.",
+   "chunks": [
+    {
+     "t0": 29.22,
+     "t1": 32.889,
+     "text": "The most you can get for joining an unlawful assembly is 6 months."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_08",
+   "wav": "p2_08",
+   "off": 0.0,
+   "dur": 3.067,
+   "t0": 33.189,
+   "t1": 36.256,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "But 7 weeks later, their names went out to the airports.",
+   "chunks": [
+    {
+     "t0": 33.189,
+     "t1": 36.256,
+     "text": "But 7 weeks later, their names went out to the airports."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_09",
+   "wav": "p2_09",
+   "off": 0.0,
+   "dur": 4.756,
+   "t0": 36.556,
+   "t1": 41.312,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "A senior police officer told reporters there was concern they might leave the country.",
+   "chunks": [
+    {
+     "t0": 36.556,
+     "t1": 39.969,
+     "text": "A senior police officer told reporters there was concern they"
+    },
+    {
+     "t0": 39.969,
+     "t1": 41.312,
+     "text": "might leave the country."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_10",
+   "wav": "p2_10",
+   "off": 0.0,
+   "dur": 4.754,
+   "t0": 41.612,
+   "t1": 46.366,
+   "sec": "S5",
+   "kind": "joke",
+   "sub": "Leave the country? From where the government sits, the whole problem is that they won't go away.",
+   "chunks": [
+    {
+     "t0": 41.612,
+     "t1": 44.615,
+     "text": "Leave the country? From where the government sits, the whole"
+    },
+    {
+     "t0": 44.615,
+     "t1": 46.366,
+     "text": "problem is that they won't go away."
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "p2_11",
+   "wav": "p2_11",
+   "off": 0.0,
+   "dur": 3.228,
+   "t0": 46.816,
+   "t1": 50.044,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Now, judges have told us what a lookout circular is for.",
+   "chunks": [
+    {
+     "t0": 46.816,
+     "t1": 50.044,
+     "text": "Now, judges have told us what a lookout circular is for."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_12",
+   "wav": "p2_12",
+   "off": 0.0,
+   "dur": 7.506,
+   "t0": 50.344,
+   "t1": 57.85,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "In 2024, the Jammu & Kashmir High Court said it's for someone who is \"deliberately evading summons/arrest\".",
+   "chunks": [
+    {
+     "t0": 50.344,
+     "t1": 54.663,
+     "text": "In 2024, the Jammu & Kashmir High Court said it's for someone"
+    },
+    {
+     "t0": 54.663,
+     "t1": 57.85,
+     "text": "who is \"deliberately evading summons/arrest\"."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_13",
+   "wav": "p2_13",
+   "off": 0.0,
+   "dur": 3.826,
+   "t0": 58.15,
+   "t1": 61.976,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "And this April, the Delhi High Court called it a measure of last resort.",
+   "chunks": [
+    {
+     "t0": 58.15,
+     "t1": 61.976,
+     "text": "And this April, the Delhi High Court called it a measure of last resort."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_14",
+   "wav": "p2_14",
+   "off": 0.0,
+   "dur": 3.138,
+   "t0": 62.276,
+   "t1": 65.414,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "So let's test that. Did Abhijeet Dipke evade a summons?",
+   "chunks": [
+    {
+     "t0": 62.276,
+     "t1": 65.414,
+     "text": "So let's test that. Did Abhijeet Dipke evade a summons?"
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_15",
+   "wav": "p2_15",
+   "off": 0.0,
+   "dur": 6.483,
+   "t0": 65.714,
+   "t1": 72.197,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "On 16 December, Mumbai Police summoned him. He turned up, and answered questions for nearly 2 hours.",
+   "chunks": [
+    {
+     "t0": 65.714,
+     "t1": 68.53,
+     "text": "On 16 December, Mumbai Police summoned him."
+    },
+    {
+     "t0": 68.53,
+     "t1": 72.197,
+     "text": "He turned up, and answered questions for nearly 2 hours."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_16",
+   "wav": "p2_16",
+   "off": 0.0,
+   "dur": 3.174,
+   "t0": 72.497,
+   "t1": 75.671,
+   "sec": "S5",
+   "kind": "joke",
+   "sub": "That's not a man on the run. That's a man with an appointment.",
+   "chunks": [
+    {
+     "t0": 72.497,
+     "t1": 75.671,
+     "text": "That's not a man on the run. That's a man with an appointment."
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "p2_17",
+   "wav": "p2_17",
+   "off": 0.0,
+   "dur": 4.584,
+   "t0": 76.121,
+   "t1": 80.705,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "And Saurav Das? He was stopped at Delhi airport on his way to an event at Oxford.",
+   "chunks": [
+    {
+     "t0": 76.121,
+     "t1": 79.788,
+     "text": "And Saurav Das? He was stopped at Delhi airport on his way to an"
+    },
+    {
+     "t0": 79.788,
+     "t1": 80.705,
+     "text": "event at Oxford."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_18",
+   "wav": "p2_18",
+   "off": 0.0,
+   "dur": 7.645,
+   "t0": 81.005,
+   "t1": 88.65,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "To be fair, there's a second thread. The passport office says it found no record of his birth in Puducherry, the birthplace on his passport.",
+   "chunks": [
+    {
+     "t0": 81.005,
+     "t1": 82.999,
+     "text": "To be fair, there's a second thread."
+    },
+    {
+     "t0": 82.999,
+     "t1": 86.268,
+     "text": "The passport office says it found no record of his birth in"
+    },
+    {
+     "t0": 86.268,
+     "t1": 88.65,
+     "text": "Puducherry, the birthplace on his passport."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_19",
+   "wav": "p2_19",
+   "off": 0.0,
+   "dur": 9.149,
+   "t0": 88.95,
+   "t1": 98.099,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "It also says the passport is still valid, and nothing has been decided. Das disputes the inquiry. The court hears it next on 22 January.",
+   "chunks": [
+    {
+     "t0": 88.95,
+     "t1": 93.183,
+     "text": "It also says the passport is still valid, and nothing has been"
+    },
+    {
+     "t0": 93.183,
+     "t1": 95.505,
+     "text": "decided. Das disputes the inquiry."
+    },
+    {
+     "t0": 95.505,
+     "t1": 98.099,
+     "text": "The court hears it next on 22 January."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_20",
+   "wav": "p2_20",
+   "off": 0.0,
+   "dur": 6.606,
+   "t0": 98.399,
+   "t1": 105.005,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "That's a fair question, and he should answer it. But a question about a birthplace doesn't turn a rally into an escape plan.",
+   "chunks": [
+    {
+     "t0": 98.399,
+     "t1": 100.977,
+     "text": "That's a fair question, and he should answer it."
+    },
+    {
+     "t0": 100.977,
+     "t1": 105.005,
+     "text": "But a question about a birthplace doesn't turn a rally into an escape plan."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_21",
+   "wav": "p2_21",
+   "off": 0.0,
+   "dur": 4.105,
+   "t0": 105.505,
+   "t1": 109.61,
+   "sec": "S6",
+   "kind": "bridge",
+   "sub": "Now, the best case against everything I've said. And it's stronger than I'd like.",
+   "chunks": [
+    {
+     "t0": 105.505,
+     "t1": 107.968,
+     "text": "Now, the best case against everything I've said."
+    },
+    {
+     "t0": 107.968,
+     "t1": 109.61,
+     "text": "And it's stronger than I'd like."
+    }
+   ],
+   "gap": 0.3,
+   "chapter": {
+    "n": 5,
+    "title": "The case against us: it isn't a joke any more"
+   }
+  },
+  {
+   "id": "p2_22",
+   "wav": "p2_22",
+   "off": 0.0,
+   "dur": 10.262,
+   "t0": 109.91,
+   "t1": 120.172,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Start with money. On 5 November, Union Minister Jitendra Singh said there is \"enough evidence\" the party is funded by \"anti-India NGOs\".",
+   "chunks": [
+    {
+     "t0": 109.91,
+     "t1": 114.658,
+     "text": "Start with money. On 5 November, Union Minister Jitendra Singh"
+    },
+    {
+     "t0": 114.658,
+     "t1": 118.794,
+     "text": "said there is \"enough evidence\" the party is funded by"
+    },
+    {
+     "t0": 118.794,
+     "t1": 120.172,
+     "text": "\"anti-India NGOs\"."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_23",
+   "wav": "p2_23",
+   "off": 0.0,
+   "dur": 7.831,
+   "t0": 120.472,
+   "t1": 128.303,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "He said Dipke gets funds from donors in America. And that co-convenor Ashutosh Ranka was paid by Pakistani politicians.",
+   "chunks": [
+    {
+     "t0": 120.472,
+     "t1": 123.657,
+     "text": "He said Dipke gets funds from donors in America."
+    },
+    {
+     "t0": 123.657,
+     "t1": 128.303,
+     "text": "And that co-convenor Ashutosh Ranka was paid by Pakistani politicians."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_24",
+   "wav": "p2_24",
+   "off": 0.0,
+   "dur": 4.837,
+   "t0": 128.603,
+   "t1": 133.44,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "That is a serious charge. If it's true, then I'm wrong, and so is most of this video.",
+   "chunks": [
+    {
+     "t0": 128.603,
+     "t1": 132.173,
+     "text": "That is a serious charge. If it's true, then I'm wrong, and so"
+    },
+    {
+     "t0": 132.173,
+     "t1": 133.44,
+     "text": "is most of this video."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_25",
+   "wav": "p2_25",
+   "off": 0.0,
+   "dur": 5.026,
+   "t0": 133.74,
+   "t1": 138.766,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "The party denies it. Das called it \"baseless\", and said \"no evidence\" has been provided.",
+   "chunks": [
+    {
+     "t0": 133.74,
+     "t1": 137.148,
+     "text": "The party denies it. Das called it \"baseless\", and said \"no"
+    },
+    {
+     "t0": 137.148,
+     "t1": 138.766,
+     "text": "evidence\" has been provided."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_26",
+   "wav": "p2_26",
+   "off": 0.0,
+   "dur": 5.379,
+   "t0": 139.066,
+   "t1": 144.445,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Then, the streets. Remember July? Delhi Police counted 118 of their own injured.",
+   "chunks": [
+    {
+     "t0": 139.066,
+     "t1": 141.313,
+     "text": "Then, the streets. Remember July?"
+    },
+    {
+     "t0": 141.313,
+     "t1": 144.445,
+     "text": "Delhi Police counted 118 of their own injured."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_27",
+   "wav": "p2_27",
+   "off": 0.0,
+   "dur": 10.142,
+   "t0": 144.745,
+   "t1": 154.887,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "In October, the leaders signed bonds in Delhi, promising to keep the peace. 3 days later, Das and Ranka were back at Jantar Mantar, where protests are no longer allowed.",
+   "chunks": [
+    {
+     "t0": 144.745,
+     "t1": 148.632,
+     "text": "In October, the leaders signed bonds in Delhi, promising to keep"
+    },
+    {
+     "t0": 148.632,
+     "t1": 152.154,
+     "text": "the peace. 3 days later, Das and Ranka were back at Jantar"
+    },
+    {
+     "t0": 152.154,
+     "t1": 154.887,
+     "text": "Mantar, where protests are no longer allowed."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_28",
+   "wav": "p2_28",
+   "off": 0.0,
+   "dur": 5.039,
+   "t0": 155.187,
+   "t1": 160.226,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "A magistrate said they had shown \"no respect for law\". They spent 7 days in Tihar jail.",
+   "chunks": [
+    {
+     "t0": 155.187,
+     "t1": 158.351,
+     "text": "A magistrate said they had shown \"no respect for law\"."
+    },
+    {
+     "t0": 158.351,
+     "t1": 160.226,
+     "text": "They spent 7 days in Tihar jail."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_29",
+   "wav": "p2_29",
+   "off": 0.0,
+   "dur": 3.991,
+   "t0": 160.526,
+   "t1": 164.517,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "So when I said the courts keep handing it wins? October was not a win.",
+   "chunks": [
+    {
+     "t0": 160.526,
+     "t1": 163.245,
+     "text": "So when I said the courts keep handing it wins?"
+    },
+    {
+     "t0": 163.245,
+     "t1": 164.517,
+     "text": "October was not a win."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_30",
+   "wav": "p2_30",
+   "off": 0.0,
+   "dur": 9.083,
+   "t0": 164.817,
+   "t1": 173.9,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "And then, the politics. ThePrint found 6 of its 12 core members had links to the Aam Aadmi Party. Ranka is even on that party's donor list.",
+   "chunks": [
+    {
+     "t0": 164.817,
+     "t1": 168.994,
+     "text": "And then, the politics. ThePrint found 6 of its 12 core members"
+    },
+    {
+     "t0": 168.994,
+     "t1": 171.182,
+     "text": "had links to the Aam Aadmi Party."
+    },
+    {
+     "t0": 171.182,
+     "t1": 173.9,
+     "text": "Ranka is even on that party's donor list."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_31",
+   "wav": "p2_31",
+   "off": 0.0,
+   "dur": 5.758,
+   "t0": 174.2,
+   "t1": 179.958,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Put it together, and the other side says: this isn't satire. It's a political operation in a costume.",
+   "chunks": [
+    {
+     "t0": 174.2,
+     "t1": 176.561,
+     "text": "Put it together, and the other side says:"
+    },
+    {
+     "t0": 176.561,
+     "t1": 179.958,
+     "text": "this isn't satire. It's a political operation in a costume."
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "p2_32",
+   "wav": "p2_32",
+   "off": 0.0,
+   "dur": 5.044,
+   "t0": 180.408,
+   "t1": 185.452,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "I accept a lot of that. The AAP question is fair. Broken promises have a price.",
+   "chunks": [
+    {
+     "t0": 180.408,
+     "t1": 183.577,
+     "text": "I accept a lot of that. The AAP question is fair."
+    },
+    {
+     "t0": 183.577,
+     "t1": 185.452,
+     "text": "Broken promises have a price."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_33",
+   "wav": "p2_33",
+   "off": 0.0,
+   "dur": 4.502,
+   "t0": 185.752,
+   "t1": 190.254,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "But look at the heaviest charge again. It's been almost 7 weeks since the minister spoke.",
+   "chunks": [
+    {
+     "t0": 185.752,
+     "t1": 187.696,
+     "text": "But look at the heaviest charge again."
+    },
+    {
+     "t0": 187.696,
+     "t1": 190.254,
+     "text": "It's been almost 7 weeks since the minister spoke."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_34",
+   "wav": "p2_34",
+   "off": 0.0,
+   "dur": 5.893,
+   "t0": 190.554,
+   "t1": 196.447,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "I went looking for the evidence. I couldn't find one document, one case, or one finding made public.",
+   "chunks": [
+    {
+     "t0": 190.554,
+     "t1": 192.459,
+     "text": "I went looking for the evidence."
+    },
+    {
+     "t0": 192.459,
+     "t1": 196.447,
+     "text": "I couldn't find one document, one case, or one finding made public."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_35",
+   "wav": "p2_35",
+   "off": 0.0,
+   "dur": 7.284,
+   "t0": 196.747,
+   "t1": 204.031,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "If Pakistani politicians really are paying an Indian activist, that isn't a line for reporters. That's a prosecution.",
+   "chunks": [
+    {
+     "t0": 196.747,
+     "t1": 200.674,
+     "text": "If Pakistani politicians really are paying an Indian activist,"
+    },
+    {
+     "t0": 200.674,
+     "t1": 202.701,
+     "text": "that isn't a line for reporters."
+    },
+    {
+     "t0": 202.701,
+     "t1": 204.031,
+     "text": "That's a prosecution."
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "p2_36",
+   "wav": "p2_36",
+   "off": 0.0,
+   "dur": 5.856,
+   "t0": 204.481,
+   "t1": 210.337,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "And that magistrate? By two news reports, an assistant commissioner of Delhi Police. Not a judge.",
+   "chunks": [
+    {
+     "t0": 204.481,
+     "t1": 207.775,
+     "text": "And that magistrate? By two news reports, an assistant"
+    },
+    {
+     "t0": 207.775,
+     "t1": 210.337,
+     "text": "commissioner of Delhi Police. Not a judge."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_37",
+   "wav": "p2_37",
+   "off": 0.0,
+   "dur": 5.493,
+   "t0": 210.637,
+   "t1": 216.13,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "So the police arrested them, the police asked for more custody, and a police officer said yes.",
+   "chunks": [
+    {
+     "t0": 210.637,
+     "t1": 214.358,
+     "text": "So the police arrested them, the police asked for more custody,"
+    },
+    {
+     "t0": 214.358,
+     "t1": 216.13,
+     "text": "and a police officer said yes."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_38",
+   "wav": "p2_38",
+   "off": 0.0,
+   "dur": 2.521,
+   "t0": 216.43,
+   "t1": 218.951,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Whatever you think of this party, that should bother you.",
+   "chunks": [
+    {
+     "t0": 216.43,
+     "t1": 218.951,
+     "text": "Whatever you think of this party, that should bother you."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_39",
+   "wav": "p2_39",
+   "off": 0.0,
+   "dur": 2.918,
+   "t0": 219.451,
+   "t1": 222.369,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "So here's what I'd do. Two lists. One for the government.",
+   "chunks": [
+    {
+     "t0": 219.451,
+     "t1": 221.171,
+     "text": "So here's what I'd do. Two lists."
+    },
+    {
+     "t0": 221.171,
+     "t1": 222.369,
+     "text": "One for the government."
+    }
+   ],
+   "gap": 0.3,
+   "chapter": {
+    "n": 6,
+    "title": "Drop the circulars. Open the books."
+   }
+  },
+  {
+   "id": "p2_40",
+   "wav": "p2_40",
+   "off": 0.0,
+   "dur": 4.239,
+   "t0": 222.669,
+   "t1": 226.908,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Withdraw the lookout circulars, unless you can show a court a real flight risk.",
+   "chunks": [
+    {
+     "t0": 222.669,
+     "t1": 226.908,
+     "text": "Withdraw the lookout circulars, unless you can show a court a real flight risk."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_41",
+   "wav": "p2_41",
+   "off": 0.0,
+   "dur": 2.534,
+   "t0": 227.208,
+   "t1": 229.742,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Minister, publish the evidence, or take it back.",
+   "chunks": [
+    {
+     "t0": 227.208,
+     "t1": 229.742,
+     "text": "Minister, publish the evidence, or take it back."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_42",
+   "wav": "p2_42",
+   "off": 0.0,
+   "dur": 3.707,
+   "t0": 230.042,
+   "t1": 233.749,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "And let the passport case run its course. With a hearing, in the open.",
+   "chunks": [
+    {
+     "t0": 230.042,
+     "t1": 232.245,
+     "text": "And let the passport case run its course."
+    },
+    {
+     "t0": 232.245,
+     "t1": 233.749,
+     "text": "With a hearing, in the open."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_43",
+   "wav": "p2_43",
+   "off": 0.0,
+   "dur": 4.264,
+   "t0": 234.049,
+   "t1": 238.313,
+   "sec": "S7",
+   "kind": "joke",
+   "sub": "Now one for the cockroaches. This is where I lose the other half of the comments.",
+   "chunks": [
+    {
+     "t0": 234.049,
+     "t1": 237.46,
+     "text": "Now one for the cockroaches. This is where I lose the other half"
+    },
+    {
+     "t0": 237.46,
+     "t1": 238.313,
+     "text": "of the comments."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_44",
+   "wav": "p2_44",
+   "off": 0.0,
+   "dur": 5.88,
+   "t0": 238.613,
+   "t1": 244.493,
+   "sec": "S7",
+   "kind": "fact",
+   "sub": "In August, Dipke said the party would raise money from the public, and be \"very transparent about it\".",
+   "chunks": [
+    {
+     "t0": 238.613,
+     "t1": 241.99,
+     "text": "In August, Dipke said the party would raise money from the"
+    },
+    {
+     "t0": 241.99,
+     "t1": 244.493,
+     "text": "public, and be \"very transparent about it\"."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_45",
+   "wav": "p2_45",
+   "off": 0.0,
+   "dur": 5.382,
+   "t0": 244.793,
+   "t1": 250.175,
+   "sec": "S7",
+   "kind": "fact",
+   "sub": "In October, reporters asked about the money. He asked what that had to do with the Election Commission.",
+   "chunks": [
+    {
+     "t0": 244.793,
+     "t1": 247.115,
+     "text": "In October, reporters asked about the money."
+    },
+    {
+     "t0": 247.115,
+     "t1": 250.175,
+     "text": "He asked what that had to do with the Election Commission."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_46",
+   "wav": "p2_46",
+   "off": 0.0,
+   "dur": 5.32,
+   "t0": 250.475,
+   "t1": 255.795,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Everything. You can't demand that everybody else opens their books, and then keep yours in a drawer.",
+   "chunks": [
+    {
+     "t0": 250.475,
+     "t1": 253.699,
+     "text": "Everything. You can't demand that everybody else opens their"
+    },
+    {
+     "t0": 253.699,
+     "t1": 255.795,
+     "text": "books, and then keep yours in a drawer."
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "id": "p2_47",
+   "wav": "p2_47",
+   "off": 0.0,
+   "dur": 5.569,
+   "t0": 256.245,
+   "t1": 261.814,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "So publish them. Who gave, how much, and what it was spent on. Say which party your people came from.",
+   "chunks": [
+    {
+     "t0": 256.245,
+     "t1": 259.698,
+     "text": "So publish them. Who gave, how much, and what it was spent on."
+    },
+    {
+     "t0": 259.698,
+     "t1": 261.814,
+     "text": "Say which party your people came from."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_48",
+   "wav": "p2_48",
+   "off": 0.0,
+   "dur": 4.668,
+   "t0": 262.114,
+   "t1": 266.782,
+   "sec": "S7",
+   "kind": "joke",
+   "sub": "Every housing society in India manages it once a year. Usually with shouting.",
+   "chunks": [
+    {
+     "t0": 262.114,
+     "t1": 265.431,
+     "text": "Every housing society in India manages it once a year."
+    },
+    {
+     "t0": 265.431,
+     "t1": 266.782,
+     "text": "Usually with shouting."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_49",
+   "wav": "p2_49",
+   "off": 0.0,
+   "dur": 4.764,
+   "t0": 267.082,
+   "t1": 271.846,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "And if the police refuse you a ground, take them to the High Court. You've won there before.",
+   "chunks": [
+    {
+     "t0": 267.082,
+     "t1": 270.223,
+     "text": "And if the police refuse you a ground, take them to the High"
+    },
+    {
+     "t0": 270.223,
+     "t1": 271.846,
+     "text": "Court. You've won there before."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_50",
+   "wav": "p2_50",
+   "off": 0.0,
+   "dur": 5.718,
+   "t0": 272.146,
+   "t1": 277.864,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "What would change my mind? A court finding foreign money. Or proof that its leaders planned violence.",
+   "chunks": [
+    {
+     "t0": 272.146,
+     "t1": 275.405,
+     "text": "What would change my mind? A court finding foreign money."
+    },
+    {
+     "t0": 275.405,
+     "t1": 277.864,
+     "text": "Or proof that its leaders planned violence."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_51",
+   "wav": "p2_51",
+   "off": 0.0,
+   "dur": 3.416,
+   "t0": 278.164,
+   "t1": 281.58,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "I could be wrong. If that proof turns up, I'll say so, right here.",
+   "chunks": [
+    {
+     "t0": 278.164,
+     "t1": 281.58,
+     "text": "I could be wrong. If that proof turns up, I'll say so, right here."
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "id": "p2_52",
+   "wav": "p2_52",
+   "off": 0.0,
+   "dur": 3.814,
+   "t0": 282.08,
+   "t1": 285.894,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "A cockroach survives being stepped on. That's the whole point of the name.",
+   "chunks": [
+    {
+     "t0": 282.08,
+     "t1": 284.065,
+     "text": "A cockroach survives being stepped on."
+    },
+    {
+     "t0": 284.065,
+     "t1": 285.894,
+     "text": "That's the whole point of the name."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_53",
+   "wav": "p2_53",
+   "off": 0.0,
+   "dur": 4.434,
+   "t0": 286.194,
+   "t1": 290.628,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "So stop stepping. Switch on the light. On the party, and on the case against it.",
+   "chunks": [
+    {
+     "t0": 286.194,
+     "t1": 288.327,
+     "text": "So stop stepping. Switch on the light."
+    },
+    {
+     "t0": 288.327,
+     "t1": 290.628,
+     "text": "On the party, and on the case against it."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_54",
+   "wav": "p2_54",
+   "off": 0.0,
+   "dur": 10.203,
+   "t0": 291.228,
+   "t1": 301.431,
+   "sec": "S7",
+   "kind": "bridge",
+   "sub": "Here's my question. Should a pressure group with 20 million followers have to open its books, like a party does? Or is that just a politer way to squash it? Tell me in the comments.",
+   "chunks": [
+    {
+     "t0": 291.228,
+     "t1": 294.61,
+     "text": "Here's my question. Should a pressure group with 20 million"
+    },
+    {
+     "t0": 294.61,
+     "t1": 297.591,
+     "text": "followers have to open its books, like a party does?"
+    },
+    {
+     "t0": 297.591,
+     "t1": 300.055,
+     "text": "Or is that just a politer way to squash it?"
+    },
+    {
+     "t0": 300.055,
+     "t1": 301.431,
+     "text": "Tell me in the comments."
+    }
+   ],
+   "gap": 0.8
+  }
+ ]
+}

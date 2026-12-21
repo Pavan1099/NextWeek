@@ -1,0 +1,2 @@
+pass_ord	File:Ordinary Passport India 2021.jpg	960
+pass_pd	File:Indian Passport.jpg	960

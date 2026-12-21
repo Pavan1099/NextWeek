@@ -1,0 +1,9 @@
+cp_view	File:Central Park, Connaught Place (view from Parikarma restaurant).jpg	1920
+cp_flag	File:National Flag of India at Central Park.jpg	1920
+dpol_square	File:Police in a square (6105592908).jpg	1920
+oxu	File:Oxford Union Library.jpg	1920
+passport	File:Passports Front.jpg	1920
+mpol_van	File:Mumbai Police VAJRA Van.JPG	1920
+mpol_patrol	File:MumbaiPolice on Patroling.JPG	1920
+airport	File:Travelator - Terminal 3 Interior - Indira Gandhi International Airport - New Delhi 2016-08-08 9236.JPG	1920
+roach	File:Periplaneta americana performing a high-speed inversion on a ramp (side view) - Journal.pone.0038003.s002.ogv	0
