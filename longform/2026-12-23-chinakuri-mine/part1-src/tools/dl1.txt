@@ -1,0 +1,22 @@
+pm_vc	File:Video conference chaired by Prime Minister Narendra Modi on the 2026 Asansol mine tragedy.png	0
+jharia_pit	File:Open pit mine in Jharia.jpg	1920
+jharia_view	File:View inside an open pit mine in Jharia.jpg	1920
+dhanbad_mine	File:Coal mine in Dhanbad, India.jpg	960
+open_mines	File:Open (visible) Coal Mines.jpg	1920
+raniganj1867	File:Raniganj Coalfield 1867.jpg	1920
+raniganj_temple	File:Temple in Coal mine, Raniganj India.jpg	1920
+swarup	File:The Secretary, Ministry of Coal, Shri Anil Swarup and the Chairman, CIL, Shri Sutirtha Bhattacharya exchanging the signed documents of an MoU between the Ministry of Coal and Coal India Limited, in New Delhi.jpg	1920
+reddy2025	File:G. Kishan Reddy in 2025.jpg	500
+reddy_guwahati	File:The Union Minister of Coal & Mines, Shri G. Kishan Reddy attends the inauguration of 2nd North East Geology & Mining Ministers’ Conclave at Guwahati, in Assam on June 27, 2025.jpg	1920
+mock_6133	File:Mock-up Coal Mine - Birla Industrial & Technological Museum - Kolkata 2010-06-18 6133.JPG	1920
+mock_6136	File:Mock-up Coal Mine - Birla Industrial & Technological Museum - Kolkata 2010-06-18 6136.JPG	1920
+mock_6140	File:Mock-up Coal Mine - Birla Industrial & Technological Museum - Kolkata 2010-06-18 6140.JPG	1920
+mock_6143	File:Mock-up Coal Mine - Birla Industrial & Technological Museum - Kolkata 2010-06-18 6143.JPG	1920
+mock_6159	File:Mock-up Coal Mine - Birla Industrial & Technological Museum - Kolkata 2010-06-18 6159.JPG	1920
+mock_6137	File:Mock-up Coal Mine - Birla Industrial & Technological Museum - Kolkata 2010-06-18 6137.JPG	1920
+mock_switch	File:Flameproof Switchgear - Mock-up Coal Mine - Birla Industrial & Technological Museum - Kolkata 2010-06-18 6162.JPG	1920
+mock_wagon	File:Mine Wagon - Mock-up Coal Mine - Birla Industrial & Technological Museum - Kolkata 2010-06-18 6142.JPG	1920
+coal_train	File:WAG7 and WAG9 twin with heavy coal train.jpg	1920
+rs_chamber	File:New Rajya Sabha chamber in the New Parliament building.jpg	0
+sing_belt	File:Singareni CoalPickingBelt 1928.jpeg	0
+sing_pit	File:Singareni StruttPit 1928.jpeg	0

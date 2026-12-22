@@ -1,0 +1,432 @@
+{
+ "part": 2,
+ "lead": 0.6,
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 1.05
+ },
+ "lines": [
+  {
+   "id": "p2_01",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "On the twenty-second of December, the coal minister told the Rajya Sabha what the families will get.",
+   "sub": "On 22 December, the coal minister told the Rajya Sabha what the families will get.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 4,
+    "title": "One blast, two prices for a life"
+   }
+  },
+  {
+   "id": "p2_02",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "Life insurance for a permanent Coal India worker: one to one and a half crore rupees.",
+   "sub": "Life insurance for a permanent Coal India worker: ₹1 to 1.5 crore.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_03",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "For a contract worker: forty lakh.",
+   "sub": "For a contract worker: ₹40 lakh.",
+   "gap": 0.9
+  },
+  {
+   "id": "p2_04",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "An earlier answer in Parliament, reported by The Wire, put it another way.",
+   "sub": "An earlier answer in Parliament, reported by The Wire, put it another way.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_05",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "About one crore twenty-seven lakh for a Coal India employee's family. Sixty-five lakh for a contract miner's.",
+   "sub": "About ₹1.27 crore for a Coal India employee's family. ₹65 lakh for a contract miner's.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_06",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "Same mine. Same gas. Same blast. Roughly half the price.",
+   "sub": "Same mine. Same gas. Same blast. Roughly half the price.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_07",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "To be fair, this time the Centre and the state have added ninety-nine lakh rupees for every family.",
+   "sub": "To be fair, this time the Centre and the state have added ₹99 lakh for every family.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_08",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "That's real money, and I'm glad they did it. But look at why they did it.",
+   "sub": "That's real money, and I'm glad they did it. But look at why they did it.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_09",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "Forty-two bodies made the national news. A miner crushed alone in a roof fall next March won't.",
+   "sub": "Forty-two bodies made the national news. A miner crushed alone in a roof fall next March won't.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_10",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "His family gets the contract rate. No headline, no top-up.",
+   "sub": "His family gets the contract rate. No headline, no top-up.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_11",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "And contract workers are most of the people dying. More than half of coal mine deaths, every year since twenty twenty-three.",
+   "sub": "And contract workers are most of the people dying. More than half of coal mine deaths, every year since 2023.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_12",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "At Chinakuri, the unions say every man trapped was a contract worker.",
+   "sub": "At Chinakuri, the unions say every man trapped was a contract worker.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_13",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "Families have clashed with police over the slow recovery. Some, after identifying their dead by DNA, refused to take the bodies home.",
+   "sub": "Families have clashed with police over the slow recovery. Some, after identifying their dead by DNA, refused to take the bodies home.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_14",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "They wanted the job for one family member that they say they'd been promised. They sat outside Asansol District Hospital to ask for it.",
+   "sub": "They wanted the job for one family member that they say they'd been promised. They sat outside Asansol District Hospital to ask for it.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_15",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "Think about what that means. You have to bargain over your father's body to get what a permanent worker's family gets by right.",
+   "sub": "Think about what that means. You have to bargain over your father's body to get what a permanent worker's family gets by right.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_16",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "Here's why this matters beyond fairness. Prices change behaviour.",
+   "sub": "Here's why this matters beyond fairness. Prices change behaviour.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_17",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "If the cheapest life underground is the contract worker's, then the cheapest way to run a dangerous mine is with contract workers.",
+   "sub": "If the cheapest life underground is the contract worker's, then the cheapest way to run a dangerous mine is with contract workers.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_18",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "I'm not saying anyone planned that. I'm saying the rules reward it.",
+   "sub": "I'm not saying anyone planned that. I'm saying the rules reward it.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_19",
+   "sec": "S5",
+   "kind": "bridge",
+   "tts": "Now, I promised you the strongest case against me. Here it is.",
+   "sub": "Now, I promised you the strongest case against me. Here it is.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_20",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "India still imports coal, and the government wants that to stop.",
+   "sub": "India still imports coal, and the government wants that to stop.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 5,
+    "title": "The case against us: India needs this coal"
+   }
+  },
+  {
+   "id": "p2_21",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "When Coal India offered those twenty closed mines, the minister said the target was to minimise imports of thermal coal.",
+   "sub": "When Coal India offered those 20 closed mines, the minister said the target was \"to minimize the import of thermal coal\".",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_22",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "The ministry said those mines held about three hundred and eighty million tonnes of coal.",
+   "sub": "The ministry said those mines held about 380 million tonnes of coal.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_23",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Coal India had given up on them. A private firm with lower costs might make them work.",
+   "sub": "Coal India had given up on them. A private firm with lower costs might make them work.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_24",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "And in a town like Kulti, a reopened mine is the difference between work and leaving home.",
+   "sub": "And in a town like Kulti, a reopened mine is the difference between work and leaving home.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_25",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Then there's the bigger point. State ownership never made a mine safe.",
+   "sub": "Then there's the bigger point. State ownership never made a mine safe.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_26",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "Chasnala, near Dhanbad, nineteen seventy-five. Water burst in after an explosion. Three hundred and seventy-five men died.",
+   "sub": "Chasnala, near Dhanbad, 1975. Water burst in after an explosion. 375 men died.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_27",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "Gaslitand, nineteen ninety-five, a mine of the state-owned Bharat Coking Coal. More than sixty dead.",
+   "sub": "Gaslitand, 1995, a mine of the state-owned Bharat Coking Coal. More than 60 dead.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_28",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "Bhatdih, two thousand six. Same company. Fifty dead.",
+   "sub": "Bhatdih, 2006. Same company. 50 dead.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_29",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "So if you think the answer is to throw the private operators out and nationalise everything again, history doesn't back you.",
+   "sub": "So if you think the answer is to throw the private operators out and nationalise everything again, history doesn't back you.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_30",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "I accept all of that. Ownership isn't what kills miners. Gas, bad air, and nobody checking. That's what kills miners.",
+   "sub": "I accept all of that. Ownership isn't what kills miners. Gas, bad air, and nobody checking. That's what kills miners.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_31",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "If Coal India had run Chinakuri itself, it could have blown up too. I could be wrong about the cause, as well.",
+   "sub": "If Coal India had run Chinakuri itself, it could have blown up too. I could be wrong about the cause, as well.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_32",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "Methane is the suspected cause. It's not confirmed. The inquiry hasn't reported.",
+   "sub": "Methane is the suspected cause. It's not confirmed. The inquiry hasn't reported.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_33",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "But here's my problem with the case against me. It defends the idea. It doesn't defend the way it was done.",
+   "sub": "But here's my problem with the case against me. It defends the idea. It doesn't defend the way it was done.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_34",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "This model put three parties around one hole in the ground.",
+   "sub": "This model put three parties around one hole in the ground.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_35",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "An owner who says safety is someone else's job. An operator who keeps ninety-two percent of the money. And a regulator inspecting less.",
+   "sub": "An owner who says safety is someone else's job. An operator who keeps 92% of the money. And a regulator inspecting less.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_36",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Three parties. And when it went wrong, each could point at the other two.",
+   "sub": "Three parties. And when it went wrong, each could point at the other two.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_37",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "What would change my mind? If the inquiry finds the operator did everything by the book, and the blast couldn't have been caught.",
+   "sub": "What would change my mind? If the inquiry finds the operator did everything by the book, and the blast couldn't have been caught.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_38",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Or if the data show these handed-over mines are no more dangerous than Coal India's own. If that's what we learn, I'll say so, right here.",
+   "sub": "Or if the data show these handed-over mines are no more dangerous than Coal India's own. If that's what we learn, I'll say so, right here.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_39",
+   "sec": "S6",
+   "kind": "bridge",
+   "tts": "Until then, here's what I think should happen.",
+   "sub": "Until then, here's what I think should happen.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_40",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "First, publish the committee's report in full, the day it's finished. Not a summary. The report.",
+   "sub": "First, publish the committee's report in full, the day it's finished. Not a summary. The report.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 6,
+    "title": "Keep the model. Make someone own the risk"
+   }
+  },
+  {
+   "id": "p2_41",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Second, until it's out, no more handovers of underground gassy mines.",
+   "sub": "Second, until it's out, no more handovers of underground gassy mines.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_42",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Third, write it into every contract. Coal India stays the owner in law, and its own officer signs off the gas check before every shift.",
+   "sub": "Third, write it into every contract. Coal India stays the owner in law, and its own officer signs off the gas check before every shift.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_43",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Fourth, the gas readings from these mines go straight to the regulator. Live. Not a register someone fills in later.",
+   "sub": "Fourth, the gas readings from these mines go straight to the regulator. Live. Not a register someone fills in later.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_44",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Fifth, one insurance floor for everyone who goes underground. Whoever signs the pay slip.",
+   "sub": "Fifth, one insurance floor for everyone who goes underground. Whoever signs the pay slip.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_45",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "And sixth, fill the inspectors' posts, and publish every inspection, mine by mine. Let the rest of us read them.",
+   "sub": "And sixth, fill the inspectors' posts, and publish every inspection, mine by mine. Let the rest of us read them.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_46",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "None of that bans anybody. None of it stops a single tonne of coal. It just puts a name next to the risk.",
+   "sub": "None of that bans anybody. None of it stops a single tonne of coal. It just puts a name next to the risk.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_47",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Here's my verdict. Chinakuri wasn't bad luck.",
+   "sub": "Here's my verdict. Chinakuri wasn't bad luck.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_48",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "It was a deal that let everyone believe the danger belonged to somebody else.",
+   "sub": "It was a deal that let everyone believe the danger belonged to somebody else.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_49",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Keep the deal if you want. But somebody has to own it.",
+   "sub": "Keep the deal if you want. But somebody has to own it.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_50",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Sixty-one men went down for the second shift that Sunday. Every one of them was somebody's responsibility.",
+   "sub": "61 men went down for the second shift that Sunday. Every one of them was somebody's responsibility.",
+   "gap": 0.9
+  },
+  {
+   "id": "p2_51",
+   "sec": "S7",
+   "kind": "bridge",
+   "tts": "So here's my question. Should Coal India be legally responsible for deaths in a mine it has handed to a private company? Yes or no, and why? Tell me in the comments.",
+   "sub": "So here's my question. Should Coal India be legally responsible for deaths in a mine it has handed to a private company? Yes or no, and why? Tell me in the comments.",
+   "gap": 0.6
+  }
+ ]
+}
