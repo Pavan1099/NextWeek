@@ -1,161 +1,162 @@
 {
- "cycles": [
-  {
-   "id": "2026-12-06-delimitation",
-   "topic": "Delimitation package: Constitution (132nd Amendment) Bill, Delimitation (Second) Bill, UT Laws (Amendment) Second Bill — Lok Sabha 543 to 824, women's reservation",
-   "topic_request": null,
-   "title": "India's Parliament Is Getting 281 New MPs. Who Asked?",
-   "started": "2026-12-06",
-   "parts_done": [
-    1,
-    2
-   ],
-   "published_url": "https://www.youtube.com/watch?v=uakS5TwzNbM",
-   "note": "Published 2026-12-06: 11:37 (part1 4:52 + part2 6:45), final.mp4 90.8 MB graded."
-  },
-  {
-   "id": "2026-12-07-india-bloc-rift",
-   "topic": "Cracks in the INDIA bloc after the delimitation vote (DMK backing, Modi praising DMK, NCP(SP)/RJD cross-voting, disputed vote records, Omar vs Rashid/Owaisi), focus on the Rahul Gandhi factor",
-   "topic_request": "Cracks in the Opposition Bloc (INDIA Alliance) ... Modi praised DMK ... Omar Abdullah accused Engineer Rashid and Owaisi ... mainly focus on rahul gandhi factor as alliance leader (long-topic.txt, read 2026-12-07)",
-   "title": "One Vote Split India's Opposition. Who Leads It Now?",
-   "started": "2026-12-07",
-   "parts_done": [
-    1,
-    2
-   ],
-   "published_url": "https://www.youtube.com/watch?v=0qN64oNhsro",
-   "note": "Part 1 done 2026-12-07: 7:09 (429.4 s), rendered CRF18 then re-encoded slow/animation CRF22 (84.2 MB; CRF20 was 110.6 MB). Part 2 (script-part2.json, ~790 words, ch4 Rahul Gandhi factor + ch5 what happens next) must be 5:00-7:30; total target ~13 min. New kit components are in raw-desk/example kit.js. Part 2 done 2026-12-08: 5:28 (328.4 s), CRF18 render re-encoded slow/animation CRF20 (89.9 MB). Line 36 reattributed to Congress (K C Venugopal / bloc leaders, Quint+DH 4 Dec). Published 2026-12-08: 12:37.8 (part1 7:09 + part2 5:28), final.mp4 90.8 MB graded, two-pass slow/animation at 791 kbps. Thumbnail set (363|YES + WHOSE MPs?)."
-  },
-  {
-   "id": "2026-12-09-winter-session",
-   "topic": "Winter Session 2026 cut to seven working days days after the House grew to 824; Parliament's calendar, shrinking sittings, short sessions under every government, Monsoon Session productivity, FCRA Amendment Bill",
-   "topic_request": null,
-   "title": "India's Parliament Just Got Bigger. Its Winter Session Didn't.",
-   "started": "2026-12-09",
-   "parts_done": [
-    1,
-    2
-   ],
-   "published_url": "https://www.youtube.com/watch?v=Ys3XH1J42XI",
-   "note": "Part 1 done 2026-12-09: 6:05 (364.6 s), CRF18 render re-encoded slow/animation CRF20 (96.3 MB = 91.8 MiB). Part 2 (script-part2.json, ~780 words: ch4 how the time was used, ch5 FCRA bill + what next + recap) must be 5:00-7:30; total target ~11.5 min. New kit components (monthGrid, book, gauge) are in raw-desk/example kit.js. Thumbnail options in plan.md. Part 2 done 2026-12-10: 5:33 (333.3 s), CRF18 render re-encoded slow/animation CRF20 (90.5 MB). Script updated for 9 Dec news: FCRA JPC chairman says the committee will seek an extension (PTI/ETV Bharat + NewzNow); new kit component building(). Published 2026-12-10: 11:38 (part1 6:05 + part2 5:33), final.mp4 90.7 MB graded, two-pass slow/animation at 872 kbps (first pass-2 attempt failed on MB-tree frame mismatch; fixed with -fps_mode cfr -r 30 in both passes). Thumbnail set (7|DAYS + 824 MPs!)."
-  },
-  {
-   "id": "2026-12-11-ganga-treaty",
-   "topic": "The 1996 India-Bangladesh Ganga Water Treaty (Farakka) reaches its 30-year end date on 12 Dec 2026 with no renewal talks: formula, history, letters vs 'urgency', both sides' cases, politics at home (Bihar, West Bengal), what happens after lapse",
-   "topic_request": null,
-   "title": "India and Bangladesh's 30-Year River Deal Runs Out. Now What?",
-   "started": "2026-12-11",
-   "parts_done": [
-    1,
-    2
-   ],
-   "published_url": "https://www.youtube.com/watch?v=io_Drt4Quhk",
-   "note": "Part 1 done 2026-12-11: 6:25 (384.8 s), CRF18 render (165 MB) re-encoded slow/animation CRF22 (77.3 MB; CRF20 was 101.4 MB). Part 2 (script-part2.json) is a DRAFT of ~600 words: expand to 720-1,000 words (5:00-7:30) and update for news of 11-13 Dec (did it lapse? interim deal?); verify 'more than fifty other rivers' and 'its ally governs Patna'. Total target ~12-13 min. New kit components (river, barrage, envelope, bucket, flowTube, tap, salt, tree) are in raw-desk/example kit.js; the schematic riverMap helper is in part1-src/shots.js. Thumbnail options in plan.md. Part 2 done 2026-12-12: 5:28 (328.0 s), CRF18 render (150.6 MB) re-encoded slow/animation CRF20 (93.3 MB). Script expanded to ~800 words and updated for 11-12 Dec news (end date reached with no successor, extension or talks date; Jha 11 Dec post; 54 shared rivers verified; 'its ally governs Patna' corrected to 'same alliance governs New Delhi, Kolkata and Patna'). 2026-12-12 publish FAILED: final.mp4 (11:52.8, 1920x1080 30fps, 90.6 MB, graded two-pass slow/animation at 851 kbps) is on the media branch and in Drive; thumbnail.jpg committed (4 LETTERS|0 DATES + DEAL EXPIRED); Zapier youtube_upload_video returned 'This action has been throttled without retry' 3 times over ~10 min. Next run: Step 5 from upload (description chapters 0:00 Intro, 1:07, 2:42, 4:17, 6:24, 9:08, 11:08 Recap). Published 2026-12-13 (retry run): YouTube upload succeeded first try from the existing Drive copy (re-checked final.mp4: 1920x1080 30fps, 849 kbps video, audio 160 kbps, 11:52.8; ANI 12 Dec confirms expiry without renewal). Thumbnail set (4 LETTERS|0 DATES + DEAL EXPIRED)."
-  },
-  {
-   "id": "2026-12-14-israel-new-government",
-   "topic": "Netanyahu ousted: Gadi Eisenkot's minority government wins a 58-50 Knesset confidence vote (10 Dec 2026); how it happened, the coalition and its draft-exemption deal, the Oct 7 state commission, Gaza/Iran/US, Netanyahu's next move, why India should care",
-   "topic_request": "Netanyahu Ousted! What Changes for Israel, Palestine & the Middle East? (long-topic.txt planning brief, modified 11 Dec 2026, read 2026-12-14)",
-   "title": "Netanyahu Is Out. What Changes for Israel, Gaza and India?",
-   "started": "2026-12-14",
-   "parts_done": [
-    1,
-    2
-   ],
-   "published_url": "https://www.youtube.com/watch?v=x_PFEXzfJx8",
-   "note": "Part 1 done 2026-12-14: 6:11 (371.1 s), CRF18 render (166.2 MB) re-encoded slow/animation CRF20 (95.9 MB = 91.4 MiB). Words spread inside line times (Whisper blocked). Part 2 (script-part2.json) is a DRAFT of ~590 words: expand to 720-1,000 words (5:00-7:30, total ~11.5-13 min) and re-verify per plan.md checklist (did the cabinet approve the Oct 7 commission on 14 Dec? second sources for the Iran quote, two-term limit, Feb 2026 Modi visit, 'six terms'; add India's stated position on Palestine for balance; any 14-16 Dec news). New helpers (knesset hemicycle by groups, revolvingDoor, podium, bar, line61, magnifier, fbig) are in part1-src/shots.js. Thumbnail options in plan.md. Part 2 done 2026-12-15 in the NEW Lemo-Opuscar Constructivist Montage style (kino-montage; Pavan's 2026-12-14 override): 5:52 (352.0 s), 1920x1080 24fps, CRF18 slow (56.2 MB). Script re-verified and expanded to ~790 words (cabinet approved Oct 7 inquiry unanimously 14 Dec; term-limit bill = 8 consecutive years cap, prelim reading 65-48 on 25 Nov; Netanyahu 19+ years; Modi Knesset address confirmed; India's two-state position added; 12 Dec protest). No photos/footage: shell cannot reach Commons/Archive/PIB; maps from Natural Earth. Source in part2-src/. 2026-12-15 publish FAILED at YouTube upload: final.mp4 (12:03.1, 1920x1080 30fps, 805 kbps video + 160 kbps AAC, 88.2 MB; Part 1 graded with brand/grade.txt, Part 2 ungraded because the grade turned its print red neon; two-pass slow/film at 836 kbps target) is on the media branch and in Drive (hydrate file from Drive upload run_d42a6044); thumbnail.jpg committed (58|vs 50 + NO MAJORITY?!); description with chapters in description.txt. Zapier youtube_upload_video returned 'This action has been throttled without retry' 3 times over ~8 min. Next run: Step 5 from the YouTube upload (re-upload final.mp4 raw URL to Drive for a fresh hydrate URL if needed), then thumbnail, log, published_url. Published 2026-12-15 by Pavan manually in YouTube Studio (Zapier upload kept returning 429), public, custom thumbnail set, not made for kids. Category came through as 28 (Science & Technology) and no tags; should be 25 News & Politics."
-  },
-  {
-   "id": "2026-12-15-us-india-trade-deal",
-   "topic": "US–India interim trade deal announced at the G20, Doral/Miami, 14 Dec 2026 (17% tariff; protected farm list; $500bn purchase intent; joint statement signed, agreement text unsigned and unpublished). OPINION: take the deal, but Parliament should read the text before the cabinet signs.",
-   "topic_request": "Pavan's live message 15 Dec 2026: 'use topic us india trade deal' (no MY TAKE line)",
-   "title": "17% Is a Good Deal for India. So Why Can't We Read It?",
-   "thesis": "India should take this deal, because 17% is a real win for millions of export jobs, but Parliament should see the full text before the cabinet signs, because we know what India protected, not what it gave, and its biggest promise is $500 billion.",
-   "started": "2026-12-15",
-   "styles": {
-    "S1 hook+thesis": "caption-news",
-    "S2 ch1 what happened": "news-package",
-    "S3 ch2 jobs case": "caption-news",
-    "S4 ch3 what India gave": "visual-investigation",
-    "S5 ch4 $500bn": "dataviz",
-    "S6 ch5 moving ground + case against": "visual-investigation",
-    "S7 what next + verdict": "caption-news"
-   },
-   "parts_done": [
-    1,
-    2
-   ],
-   "published_url": "https://www.youtube.com/watch?v=fwnG33adPDc",
-   "note": "Part 1 done 2026-12-15: 5:48 (348.4 s), 1920x1080 24fps HEVC CRF20 (76.1 MB), -14.0 LUFS. Built with the Lemo-Opuscar library (styles: S1 caption-news, S2 news-package, S3 caption-news, S4 visual-investigation) on a shared common layer (part1-src/common/common.js). Real footage: White House PD video of the Doral bilateral + joint-statement signing (14 Dec 2026), G20 Miami welcome ceremony (PD), VOA 2017, G7 Evian (PD); CC BY/GODL photos (Pranpur handloom, Tiruppur factory, dairy farmer, Greer, Ramesh). Whisper blocked (huggingface 403): subtitle chunks timed proportionally inside exact line times. Part 2 (script-part2.json) is a DRAFT of ~600 words: expand to 720-1,000 words (5:00-7:00; total 10:00-13:00) and re-check per its status field (published text? official 17%? Winter Session statement? SKM protests? $500bn wording). Planned Part 2 styles: S5 dataviz ($45bn vs $100bn/yr), S6 visual-investigation (moving ground + case against), S7 caption-news (what next + verdict + comment question). Reuse part1-src (common.js unchanged; no title card; lead 0.6). Thumbnail options in plan.md. Part 2 done 2026-12-15: 5:06 (305.8 s), sections S5 dataviz / S6 visual-investigation / S7 caption-news; re-checked 15 Dec afternoon (joint statement mentions no tariff rate; Goyal: 'no commitment; it is an intention'; Kharge demands PM statement in Parliament). Final built straight from the section renders: 10:54 (654.25 s), 1920x1080 24fps HEVC two-pass 942 kbps + AAC 160k, 91.2 MB, -14.0 LUFS, no grade (natural-colour footage). Pushed to media (longform/2026-12-15-us-india-trade-deal/final.mp4) and Drive ('17 Is a Good Deal for India. So Why Cant We Read It.mp4', id 1To1ELZybQ3eq8OfqVBCUjdJgaFw2DtaX). thumbnail.jpg committed (WHAT'S|INSIDE? + $500 BN DEAL; pinned commit 27c729a02e362a4581c7d8445b708518c5f5935e); description.txt has chapters/sources/credits. 2026-12-15 publish FAILED at YouTube upload: Zapier youtube_upload_video 'throttled without retry' 3x over ~9 min. Next run: Step 5 from the YouTube upload (category_id '25' verified via enum; pass thumbnail = pinned raw URL in the upload call), then log + published_url. Minor known flaw: the logo bug is missing during the first ~10 s of Part 2 (S5 opening). PAVAN 15 Dec evening: retry the upload after midnight and SCHEDULE it for 08:00 IST on 16 Dec 2026: youtube_upload_video with privacy_status 'private' and publish_at '2026-12-16T08:00:00+05:30' (never upload it public before 08:00 IST). Before uploading, check the channel (youtube_make_api_get_request search forMine) for an existing copy to avoid duplicates. If publish_at is rejected, do not publish early: wait and upload public at/after 08:00 IST. 2026-12-16 00:03 IST run: Zapier MCP server failed to connect (502, CLIENT_HTTP_NOT_IMPLEMENTED) on 7 tries over ~15 min, so the scheduled upload could not be made; final.mp4 still on media branch (91178786 bytes, 200). Retry scheduled in-session; if it also fails, next run does Step 5 from the YouTube upload (still schedule for 08:00 IST if before then, else upload public). 01:31 IST retry: Zapier now refuses the existing sign-in (needs re-authorization in claude.ai connector settings). Not uploaded. Published 2026-12-16 15:08 IST on Pavan's live 'Try now' after Zapier was reconnected: public (past the 08:00 IST slot), category 25, 8 tags, thumbnail set in the upload call; video uploaded straight from the media-branch raw URL. Drive log written.",
-   "publish_at": "2026-12-16T08:00:00+05:30"
-  },
-  {
-   "id": "2026-12-17-fcra-bill",
-   "topic": "Foreign Contribution (Regulation) Amendment Bill, 2026 (Lok Sabha 25 Mar 2026; 31-member JPC since 12 Aug, chair Sanjay Jaiswal; extension sought 9 Dec): Designated Authority, provisional/permanent vesting of NGO assets, penalty cut 5→1 yr, prior central approval for investigations. OPINION: pass it, with a hearing, a deadline in the Act and a judge before permanent seizure.",
-   "topic_request": "Pavan's long-topic.txt (modified 15 Dec 2026, read 17 Dec 2026): 'FCRA Amendment Bill 2026: Why India Needs Strict Control Over Foreign Funding' — TONE Supportive of FCRA; strong laws must include safeguards; powers subject to judicial scrutiny (no MY TAKE line)",
-   "title": "India Should Police Foreign Money. Not Without a Judge.",
-   "thesis": "India should pass the FCRA Amendment Bill, because foreign money in Indian public life should answer to Indian law and the asset gap it closes is real, but only with three fixes: a hearing before anything is taken, a deadline written into the Act, and a judge, not an official, deciding when it is taken for good.",
-   "started": "2026-12-17",
-   "styles": {
-    "S1 hook+thesis": "caption-news",
-    "S2 ch1 what the bill does": "news-package",
-    "S3 ch2 policing foreign money is fair": "kino-montage",
-    "S4 ch3 the gap is real": "caption-news",
-    "S5 ch4 softer than critics admit": "news-package",
-    "S6 ch5 hearing, clock, judge + case against": "visual-investigation",
-    "S7 ch6 fix the clause + verdict": "caption-news"
-   },
-   "parts_done": [
-    1,
-    2
-   ],
-   "published_url": "https://www.youtube.com/watch?v=_kXEnDTzjT0",
-   "note": "Part 1 done 2026-12-17: 5:30 (330.4 s), 1920x1080 24fps HEVC CRF20 (86.0 MB), -14.0 LUFS, Kokoro af_heart 1.05 (171 wpm). Sections S1 caption-news / S2 news-package / S3 kino-montage / S4 caption-news on the shared common layer (part1-src/common: common.js, kit.js, kino.js, fcra1.js). Real material: 19 stills/documents (PIB archive via archive.org propix CC0, Commons GODL-India/CC BY/PD, NASA PD, Lok Sabha Debates 27 Aug 2010 PD) — NO moving footage: Commons was throttled all run (429 + cirrussearch-too-busy) and no licensed India clip on topic was found; Global Lives Project Delhi 2014 (CC BY 3.0) checked but dominated by a private person. Whisper not run (no ASR check). Part 2 (script-part2.json) is a DRAFT of ~690 words: expand to 900-1,200 words (5:00-7:00; total 10:30-12:30) and re-check per its status field (JPC extension granted? any 17-19 Dec news; MoC wording; FATF R8 second source; Telugu bishops second source). Planned Part 2 styles: S5 news-package, S6 visual-investigation (Christmas 2021 MoC test case: use nirmal2007 / kol_courtyard / Nirmal Hriday Commons photos), S7 caption-news (bookend on 22,498). Reuse part1-src (no title card; lead 0.6; build_timeline.py with no title id). Thumbnail options in plan.md; thumbnail subject needs a licensed person photo (e.g. Nityanand Rai GODL, Commons category listed in part1-src/README). Part 2 done 2026-12-20: 5:34 (334.3 s), 1920x1080 24fps HEVC CRF20 (84.0 MB), -14.0 LUFS, Kokoro af_heart 1.05 (177 wpm, 984 words). Sections S5 news-package / S6 visual-investigation / S7 caption-news on the unchanged common layer (part2-src/common, fcra2.js). Re-checked 20 Dec: JPC extension sought (not yet granted); MoC licence restored 7 Jan 2022 (corrected from 8 Jan); Telugu bishops and MoC-centres lines cut as unverified; added PRS District Judge appeal + no appeal on non-renewal. Real material: 16 photos (GODL-India, PIB CC0, CC BY 2.0/3.0, PD) + 2 Barna village video shots (Global Lives Project CC BY 3.0). Commons still throttled (429) but downloads succeeded with long backoff. Thumbnail: thumbnail.jpg = PASS IT.|WITH A JUDGE. over Parliament House 2010 (GODL) with MoS Home Nityanand Rai (GODL-India, PIB, May 2026). Description in description.txt. Published 2026-12-20 02:37 IST: 11:04.7 (part1 5:30 + part2 5:34), 1920x1080 24fps HEVC two-pass 923 kbps + AAC 160k, 91.0 MB, -14.1 LUFS, no grade (natural colour). Final built from part1.mp4 + Part 2 section renders + master.wav (Part 2's first subtitle fixed to '2021' after part2.mp4 had been pushed; the media-branch part2.mp4 and Drive draft still show 'twenty twenty-one' in that one subtitle; final.mp4 is correct). First pass-2 attempt failed (incomplete CU-tree); fixed with identical graph + -fps_mode cfr -r 24 in both passes. Public, category 25, 8 tags, thumbnail set in the upload call (PASS IT.|WITH A JUDGE.). Drive: final id 1I598dgetMxOK2xG9MUbHXtBqBMCRgdoT; log published-2026-12-20-longform."
-  },
-  {
-   "id": "2026-12-21-cockroach-janta-party",
-   "topic": "The Cockroach Janta Party (CJP, founded 16 May 2026 after CJI Surya Kant's 'cockroaches' remark): the controversies around it and its leaders — the '49% Pakistan' follower claim, the X block and Delhi HC restoration, the SC CBI-probe plea, the 20 July march, AAP links, the Mumbai FIR, lookout circulars and Saurav Das's passport case. OPINION: stop treating it as a security threat and argue with it — but it must open its books and own its marches.",
-   "topic_request": "Pavan's long-topic.txt (modified 20 Dec 2026, read 21 Dec 2026): 'Cockroach Janta Party (CJP): Youth Movement or Political Nuisance? The Controversies Around India's Satire Party' — tone fair, satire nuance, poke every side evenly; no MY TAKE line",
-   "title": "Stop Swatting the Cockroach Janta Party. Start Arguing With It.",
-   "thesis": "The government should stop treating the Cockroach Janta Party as a security threat and start arguing with it — the 'Pakistani followers' claim fell apart, the courts keep handing it wins, and lookout circulars over a protest FIR are a sledgehammer — but a 'pressure group' that marches thousands on Parliament should publish who funds it and own what happens at its marches.",
-   "started": "2026-12-21",
-   "styles": {
-    "S1 hook+thesis": "caption-news",
-    "S2 ch1 a joke became a movement": "news-package",
-    "S3 ch2 the Pakistan claim fell apart": "visual-investigation",
-    "S4 ch3 the courts keep handing it wins": "news-package",
-    "S5 ch4 lookout circulars are a sledgehammer": "visual-investigation",
-    "S6 ch5 the case against us": "kino-montage",
-    "S7 ch6 what should happen + verdict": "caption-news"
-   },
-   "parts_done": [
-    1,
-    2
-   ],
-   "published_url": "https://www.youtube.com/watch?v=VKvgj8Xnloo",
-   "note": "Part 1 done 2026-12-21: 5:25 (325.2 s), 1920x1080 24fps HEVC CRF20 (69.0 MB), -14.0 LUFS, Kokoro af_heart 1.05 (176 wpm, 952 words). Title card at 7.6 s. Shared layer unchanged from the channel's previous video (part1-src/common: common.js, kit.js, kino.js, cjp1.js). Real material: 13 licensed stills (GODL-India, CC0, CC BY 3.0, PD) incl. a CC0 photo of the CJP-backed NEET protest in Bengaluru (June 2026, CJP banner visible), + 2 moving clips (CC BY 2.5 PLoS cockroach lab footage, windowed; CC BY 3.0 Global Lives Dwarka road). Shortfall: no licensed footage of CJP's own Delhi protests (all Commons uploads are CC BY-SA) and no licensed photo of Dipke (Commons still rejected: licence uncertain). Pavan's outline items on Das's lifestyle/father/real name, Dipke's 'Boston funding' and Ranka's 'Pakistan connections' were left out (no reputable report or finding; private family members) — see FACTS.md. Part 2: script-part2.json is a DRAFT of 663 words: expand to 900-1,200 words (5:00-7:00, total 10:30-12:30) and re-check F25-F29 (FIR sections, LOC status, Das passport case next hearing, any 17-21 Dec news, ThePrint AAP-links, Outlook/ECI Ranka donation). Read kino-montage STYLE.md in full for S6. Thumbnail: subject needs a licensed photo of the story's main person; Dipke has none usable — consider CJI Surya Kant (GODL) or a licensed Dipke photo if one appears; headline options in plan.md. Wikimedia rate-limits hard: see part1-src/README.md. Part 2 done 2026-12-22: 5:03 (302.8 s), S5 visual-investigation / S6 kino-montage / S7 caption-news, 916 words, 181 wpm, -14.0 LUFS. Rebuilt around new facts: 5 Nov foreign-funding charge by Jitendra Singh (no evidence made public), October peace bonds + 7 days in Tihar, two High Court standards for lookout circulars, Dipke's 'very transparent' promise vs 1 Oct shrug. Real material: 21 moving clips from 8 films (CC BY 2.5/3.0) + 17 photographs; original aircraft sound under its shots. Published 2026-12-22: 10:28 (part1 5:25 + part2 5:03), 1920x1080 24fps HEVC two-pass 987 kbps + AAC 160k, 91.0 MB, -14.1 LUFS, no grade. Public, category 25, 8 tags, thumbnail set in the upload call (SHOW US PROOF. / OPEN THE BOOKS.). Part 2 not pushed separately (CRF20 file was 129.8 MB; it is inside final.mp4). Drive final id 1GAB9L0qLC6mSDfhzZyAm1FnNm1tUGXzq. Tip: Wikimedia video TRANSCODES download fine when originals return 429 (part2-src/README.md)."
-  },
-  {
-   "id": "2026-12-23-chinakuri-mine",
-   "topic": "Chinakuri No. 3 colliery blast, Kulti/Asansol, West Bengal, 13 Dec 2026 (61 inside, 58 trapped, 42 bodies located by 22 Dec): an ECL (Coal India) mine reopened under the 2022 revenue-sharing scheme for closed mines and run by a private operator (25 years, 8% to ECL). OPINION: keep reopening closed mines with private operators, but Coal India must stay legally on the hook, gas checks must be independent, and contract miners insured like everyone else.",
-   "topic_request": "trending (long-topic.txt unchanged since the CJP cycle, modified 20 Dec; no new request)",
-   "title": "Chinakuri Wasn't Bad Luck. India Outsourced the Risk.",
-   "thesis": "India can keep reopening its closed mines with private operators, but only if Coal India stays legally on the hook for every mine it hands over, someone independent checks the gas before the contractor's word is trusted, and a contract miner's life is insured for the same as anyone else's, because Chinakuri shows what happens when you outsource the risk and not the responsibility.",
-   "started": "2026-12-23",
-   "styles": {
-    "S1 hook+thesis": "caption-news",
-    "S2 ch1 the deal (8%)": "news-package",
-    "S3 ch2 the warning": "visual-investigation",
-    "S4 ch3 the watchmen": "caption-news",
-    "S5 ch4 two prices for a life": "dataviz",
-    "S6 ch5 case against us": "kino-montage",
-    "S7 ch6 what next + verdict": "caption-news"
-   },
-   "parts_done": [
-    1
-   ],
-   "published_url": null,
-   "note": "Part 1 done 2026-12-23: 6:20 (380.4 s), 1920x1080 24fps HEVC CRF24 (69.5 MB; CRF20 overshot 95 MB), -14.0 LUFS, Kokoro af_heart 1.05 (1,035 words, 163 wpm). Sections S1 caption-news / S2 news-package / S3 visual-investigation / S4 caption-news on the shared layer (part1-src/common: common.js unchanged, kit.js, kino.js, chin1.js). Title card at 9.1 s. Real material: PMO India still of the PM's 18 Dec review meeting on the blast (CC BY 4.0, the one real image of the event), Jharia/Dhanbad/open-cast mine photos (CC BY 2.0/4.0), British Library 1867 'Outline Map of the Raneegunj Coal Field' showing 'Cheenacoory' (PD), Birla museum mock-up mine (CC BY 3.0), GODL photos of Anil Swarup, G. Kishan Reddy, Rajya Sabha chamber; moving footage = US MSHA public-domain mine-safety films (1994/1998: methane detector, flame safety lamp, ventilation fan, fire boss chalking his check, rescue drill), always windowed and tagged as US file. No licensed footage of the Chinakuri event itself exists (agency/TV only). Whisper blocked (huggingface 403): subtitles timed proportionally inside exact line times. Part 2 (p2rows.py -> script-part2.json) is a DRAFT of 841 words: expand to ~950-1,100 words (5:00-6:30; total 11:20-12:50) and re-check: high-level committee report (due ~1 Jan), toll/missing count, ECL suspension of the operator, DGMS/state probe findings, any Parliament debate, compensation figures (DH/PTI Rs 40 lakh vs 1-1.5 cr; Wire Rs 65 lakh vs 1.27 cr). Planned Part 2 styles: S5 dataviz (read styles/dataviz/STYLE.md in full), S6 kino-montage (read in full), S7 caption-news; reuse part1-src (lead 0.6, no title card, build_timeline.py without title id, wipe numbers continue). Assets queued for P2 in part1-src/tools/dl1.txt (more mock-up mine photos, CC0 coal train, Singareni 1928 PD). Thumbnail options + subject (Kishan Reddy GODL) in plan.md. Commons: use standard thumbnail widths; API one request at a time. Pushed: media longform/2026-12-23-chinakuri-mine/part1.mp4 (69517043 bytes, 200). Drive draft id 1JIiNoUtmEIO1ykfG0EhmhksBsgXQHe-e (draft-2026-12-23-chinakuri-mine-part1.mp4)."
-  }
- ]
+    "cycles": [
+        {
+            "id": "2026-12-06-delimitation",
+            "topic": "Delimitation package: Constitution (132nd Amendment) Bill, Delimitation (Second) Bill, UT Laws (Amendment) Second Bill \u2014 Lok Sabha 543 to 824, women's reservation",
+            "topic_request": null,
+            "title": "India's Parliament Is Getting 281 New MPs. Who Asked?",
+            "started": "2026-12-06",
+            "parts_done": [
+                1,
+                2
+            ],
+            "published_url": "https://www.youtube.com/watch?v=uakS5TwzNbM",
+            "note": "Published 2026-12-06: 11:37 (part1 4:52 + part2 6:45), final.mp4 90.8 MB graded."
+        },
+        {
+            "id": "2026-12-07-india-bloc-rift",
+            "topic": "Cracks in the INDIA bloc after the delimitation vote (DMK backing, Modi praising DMK, NCP(SP)/RJD cross-voting, disputed vote records, Omar vs Rashid/Owaisi), focus on the Rahul Gandhi factor",
+            "topic_request": "Cracks in the Opposition Bloc (INDIA Alliance) ... Modi praised DMK ... Omar Abdullah accused Engineer Rashid and Owaisi ... mainly focus on rahul gandhi factor as alliance leader (long-topic.txt, read 2026-12-07)",
+            "title": "One Vote Split India's Opposition. Who Leads It Now?",
+            "started": "2026-12-07",
+            "parts_done": [
+                1,
+                2
+            ],
+            "published_url": "https://www.youtube.com/watch?v=0qN64oNhsro",
+            "note": "Part 1 done 2026-12-07: 7:09 (429.4 s), rendered CRF18 then re-encoded slow/animation CRF22 (84.2 MB; CRF20 was 110.6 MB). Part 2 (script-part2.json, ~790 words, ch4 Rahul Gandhi factor + ch5 what happens next) must be 5:00-7:30; total target ~13 min. New kit components are in raw-desk/example kit.js. Part 2 done 2026-12-08: 5:28 (328.4 s), CRF18 render re-encoded slow/animation CRF20 (89.9 MB). Line 36 reattributed to Congress (K C Venugopal / bloc leaders, Quint+DH 4 Dec). Published 2026-12-08: 12:37.8 (part1 7:09 + part2 5:28), final.mp4 90.8 MB graded, two-pass slow/animation at 791 kbps. Thumbnail set (363|YES + WHOSE MPs?)."
+        },
+        {
+            "id": "2026-12-09-winter-session",
+            "topic": "Winter Session 2026 cut to seven working days days after the House grew to 824; Parliament's calendar, shrinking sittings, short sessions under every government, Monsoon Session productivity, FCRA Amendment Bill",
+            "topic_request": null,
+            "title": "India's Parliament Just Got Bigger. Its Winter Session Didn't.",
+            "started": "2026-12-09",
+            "parts_done": [
+                1,
+                2
+            ],
+            "published_url": "https://www.youtube.com/watch?v=Ys3XH1J42XI",
+            "note": "Part 1 done 2026-12-09: 6:05 (364.6 s), CRF18 render re-encoded slow/animation CRF20 (96.3 MB = 91.8 MiB). Part 2 (script-part2.json, ~780 words: ch4 how the time was used, ch5 FCRA bill + what next + recap) must be 5:00-7:30; total target ~11.5 min. New kit components (monthGrid, book, gauge) are in raw-desk/example kit.js. Thumbnail options in plan.md. Part 2 done 2026-12-10: 5:33 (333.3 s), CRF18 render re-encoded slow/animation CRF20 (90.5 MB). Script updated for 9 Dec news: FCRA JPC chairman says the committee will seek an extension (PTI/ETV Bharat + NewzNow); new kit component building(). Published 2026-12-10: 11:38 (part1 6:05 + part2 5:33), final.mp4 90.7 MB graded, two-pass slow/animation at 872 kbps (first pass-2 attempt failed on MB-tree frame mismatch; fixed with -fps_mode cfr -r 30 in both passes). Thumbnail set (7|DAYS + 824 MPs!)."
+        },
+        {
+            "id": "2026-12-11-ganga-treaty",
+            "topic": "The 1996 India-Bangladesh Ganga Water Treaty (Farakka) reaches its 30-year end date on 12 Dec 2026 with no renewal talks: formula, history, letters vs 'urgency', both sides' cases, politics at home (Bihar, West Bengal), what happens after lapse",
+            "topic_request": null,
+            "title": "India and Bangladesh's 30-Year River Deal Runs Out. Now What?",
+            "started": "2026-12-11",
+            "parts_done": [
+                1,
+                2
+            ],
+            "published_url": "https://www.youtube.com/watch?v=io_Drt4Quhk",
+            "note": "Part 1 done 2026-12-11: 6:25 (384.8 s), CRF18 render (165 MB) re-encoded slow/animation CRF22 (77.3 MB; CRF20 was 101.4 MB). Part 2 (script-part2.json) is a DRAFT of ~600 words: expand to 720-1,000 words (5:00-7:30) and update for news of 11-13 Dec (did it lapse? interim deal?); verify 'more than fifty other rivers' and 'its ally governs Patna'. Total target ~12-13 min. New kit components (river, barrage, envelope, bucket, flowTube, tap, salt, tree) are in raw-desk/example kit.js; the schematic riverMap helper is in part1-src/shots.js. Thumbnail options in plan.md. Part 2 done 2026-12-12: 5:28 (328.0 s), CRF18 render (150.6 MB) re-encoded slow/animation CRF20 (93.3 MB). Script expanded to ~800 words and updated for 11-12 Dec news (end date reached with no successor, extension or talks date; Jha 11 Dec post; 54 shared rivers verified; 'its ally governs Patna' corrected to 'same alliance governs New Delhi, Kolkata and Patna'). 2026-12-12 publish FAILED: final.mp4 (11:52.8, 1920x1080 30fps, 90.6 MB, graded two-pass slow/animation at 851 kbps) is on the media branch and in Drive; thumbnail.jpg committed (4 LETTERS|0 DATES + DEAL EXPIRED); Zapier youtube_upload_video returned 'This action has been throttled without retry' 3 times over ~10 min. Next run: Step 5 from upload (description chapters 0:00 Intro, 1:07, 2:42, 4:17, 6:24, 9:08, 11:08 Recap). Published 2026-12-13 (retry run): YouTube upload succeeded first try from the existing Drive copy (re-checked final.mp4: 1920x1080 30fps, 849 kbps video, audio 160 kbps, 11:52.8; ANI 12 Dec confirms expiry without renewal). Thumbnail set (4 LETTERS|0 DATES + DEAL EXPIRED)."
+        },
+        {
+            "id": "2026-12-14-israel-new-government",
+            "topic": "Netanyahu ousted: Gadi Eisenkot's minority government wins a 58-50 Knesset confidence vote (10 Dec 2026); how it happened, the coalition and its draft-exemption deal, the Oct 7 state commission, Gaza/Iran/US, Netanyahu's next move, why India should care",
+            "topic_request": "Netanyahu Ousted! What Changes for Israel, Palestine & the Middle East? (long-topic.txt planning brief, modified 11 Dec 2026, read 2026-12-14)",
+            "title": "Netanyahu Is Out. What Changes for Israel, Gaza and India?",
+            "started": "2026-12-14",
+            "parts_done": [
+                1,
+                2
+            ],
+            "published_url": "https://www.youtube.com/watch?v=x_PFEXzfJx8",
+            "note": "Part 1 done 2026-12-14: 6:11 (371.1 s), CRF18 render (166.2 MB) re-encoded slow/animation CRF20 (95.9 MB = 91.4 MiB). Words spread inside line times (Whisper blocked). Part 2 (script-part2.json) is a DRAFT of ~590 words: expand to 720-1,000 words (5:00-7:30, total ~11.5-13 min) and re-verify per plan.md checklist (did the cabinet approve the Oct 7 commission on 14 Dec? second sources for the Iran quote, two-term limit, Feb 2026 Modi visit, 'six terms'; add India's stated position on Palestine for balance; any 14-16 Dec news). New helpers (knesset hemicycle by groups, revolvingDoor, podium, bar, line61, magnifier, fbig) are in part1-src/shots.js. Thumbnail options in plan.md. Part 2 done 2026-12-15 in the NEW Lemo-Opuscar Constructivist Montage style (kino-montage; Pavan's 2026-12-14 override): 5:52 (352.0 s), 1920x1080 24fps, CRF18 slow (56.2 MB). Script re-verified and expanded to ~790 words (cabinet approved Oct 7 inquiry unanimously 14 Dec; term-limit bill = 8 consecutive years cap, prelim reading 65-48 on 25 Nov; Netanyahu 19+ years; Modi Knesset address confirmed; India's two-state position added; 12 Dec protest). No photos/footage: shell cannot reach Commons/Archive/PIB; maps from Natural Earth. Source in part2-src/. 2026-12-15 publish FAILED at YouTube upload: final.mp4 (12:03.1, 1920x1080 30fps, 805 kbps video + 160 kbps AAC, 88.2 MB; Part 1 graded with brand/grade.txt, Part 2 ungraded because the grade turned its print red neon; two-pass slow/film at 836 kbps target) is on the media branch and in Drive (hydrate file from Drive upload run_d42a6044); thumbnail.jpg committed (58|vs 50 + NO MAJORITY?!); description with chapters in description.txt. Zapier youtube_upload_video returned 'This action has been throttled without retry' 3 times over ~8 min. Next run: Step 5 from the YouTube upload (re-upload final.mp4 raw URL to Drive for a fresh hydrate URL if needed), then thumbnail, log, published_url. Published 2026-12-15 by Pavan manually in YouTube Studio (Zapier upload kept returning 429), public, custom thumbnail set, not made for kids. Category came through as 28 (Science & Technology) and no tags; should be 25 News & Politics."
+        },
+        {
+            "id": "2026-12-15-us-india-trade-deal",
+            "topic": "US\u2013India interim trade deal announced at the G20, Doral/Miami, 14 Dec 2026 (17% tariff; protected farm list; $500bn purchase intent; joint statement signed, agreement text unsigned and unpublished). OPINION: take the deal, but Parliament should read the text before the cabinet signs.",
+            "topic_request": "Pavan's live message 15 Dec 2026: 'use topic us india trade deal' (no MY TAKE line)",
+            "title": "17% Is a Good Deal for India. So Why Can't We Read It?",
+            "thesis": "India should take this deal, because 17% is a real win for millions of export jobs, but Parliament should see the full text before the cabinet signs, because we know what India protected, not what it gave, and its biggest promise is $500 billion.",
+            "started": "2026-12-15",
+            "styles": {
+                "S1 hook+thesis": "caption-news",
+                "S2 ch1 what happened": "news-package",
+                "S3 ch2 jobs case": "caption-news",
+                "S4 ch3 what India gave": "visual-investigation",
+                "S5 ch4 $500bn": "dataviz",
+                "S6 ch5 moving ground + case against": "visual-investigation",
+                "S7 what next + verdict": "caption-news"
+            },
+            "parts_done": [
+                1,
+                2
+            ],
+            "published_url": "https://www.youtube.com/watch?v=fwnG33adPDc",
+            "note": "Part 1 done 2026-12-15: 5:48 (348.4 s), 1920x1080 24fps HEVC CRF20 (76.1 MB), -14.0 LUFS. Built with the Lemo-Opuscar library (styles: S1 caption-news, S2 news-package, S3 caption-news, S4 visual-investigation) on a shared common layer (part1-src/common/common.js). Real footage: White House PD video of the Doral bilateral + joint-statement signing (14 Dec 2026), G20 Miami welcome ceremony (PD), VOA 2017, G7 Evian (PD); CC BY/GODL photos (Pranpur handloom, Tiruppur factory, dairy farmer, Greer, Ramesh). Whisper blocked (huggingface 403): subtitle chunks timed proportionally inside exact line times. Part 2 (script-part2.json) is a DRAFT of ~600 words: expand to 720-1,000 words (5:00-7:00; total 10:00-13:00) and re-check per its status field (published text? official 17%? Winter Session statement? SKM protests? $500bn wording). Planned Part 2 styles: S5 dataviz ($45bn vs $100bn/yr), S6 visual-investigation (moving ground + case against), S7 caption-news (what next + verdict + comment question). Reuse part1-src (common.js unchanged; no title card; lead 0.6). Thumbnail options in plan.md. Part 2 done 2026-12-15: 5:06 (305.8 s), sections S5 dataviz / S6 visual-investigation / S7 caption-news; re-checked 15 Dec afternoon (joint statement mentions no tariff rate; Goyal: 'no commitment; it is an intention'; Kharge demands PM statement in Parliament). Final built straight from the section renders: 10:54 (654.25 s), 1920x1080 24fps HEVC two-pass 942 kbps + AAC 160k, 91.2 MB, -14.0 LUFS, no grade (natural-colour footage). Pushed to media (longform/2026-12-15-us-india-trade-deal/final.mp4) and Drive ('17 Is a Good Deal for India. So Why Cant We Read It.mp4', id 1To1ELZybQ3eq8OfqVBCUjdJgaFw2DtaX). thumbnail.jpg committed (WHAT'S|INSIDE? + $500 BN DEAL; pinned commit 27c729a02e362a4581c7d8445b708518c5f5935e); description.txt has chapters/sources/credits. 2026-12-15 publish FAILED at YouTube upload: Zapier youtube_upload_video 'throttled without retry' 3x over ~9 min. Next run: Step 5 from the YouTube upload (category_id '25' verified via enum; pass thumbnail = pinned raw URL in the upload call), then log + published_url. Minor known flaw: the logo bug is missing during the first ~10 s of Part 2 (S5 opening). PAVAN 15 Dec evening: retry the upload after midnight and SCHEDULE it for 08:00 IST on 16 Dec 2026: youtube_upload_video with privacy_status 'private' and publish_at '2026-12-16T08:00:00+05:30' (never upload it public before 08:00 IST). Before uploading, check the channel (youtube_make_api_get_request search forMine) for an existing copy to avoid duplicates. If publish_at is rejected, do not publish early: wait and upload public at/after 08:00 IST. 2026-12-16 00:03 IST run: Zapier MCP server failed to connect (502, CLIENT_HTTP_NOT_IMPLEMENTED) on 7 tries over ~15 min, so the scheduled upload could not be made; final.mp4 still on media branch (91178786 bytes, 200). Retry scheduled in-session; if it also fails, next run does Step 5 from the YouTube upload (still schedule for 08:00 IST if before then, else upload public). 01:31 IST retry: Zapier now refuses the existing sign-in (needs re-authorization in claude.ai connector settings). Not uploaded. Published 2026-12-16 15:08 IST on Pavan's live 'Try now' after Zapier was reconnected: public (past the 08:00 IST slot), category 25, 8 tags, thumbnail set in the upload call; video uploaded straight from the media-branch raw URL. Drive log written.",
+            "publish_at": "2026-12-16T08:00:00+05:30"
+        },
+        {
+            "id": "2026-12-17-fcra-bill",
+            "topic": "Foreign Contribution (Regulation) Amendment Bill, 2026 (Lok Sabha 25 Mar 2026; 31-member JPC since 12 Aug, chair Sanjay Jaiswal; extension sought 9 Dec): Designated Authority, provisional/permanent vesting of NGO assets, penalty cut 5\u21921 yr, prior central approval for investigations. OPINION: pass it, with a hearing, a deadline in the Act and a judge before permanent seizure.",
+            "topic_request": "Pavan's long-topic.txt (modified 15 Dec 2026, read 17 Dec 2026): 'FCRA Amendment Bill 2026: Why India Needs Strict Control Over Foreign Funding' \u2014 TONE Supportive of FCRA; strong laws must include safeguards; powers subject to judicial scrutiny (no MY TAKE line)",
+            "title": "India Should Police Foreign Money. Not Without a Judge.",
+            "thesis": "India should pass the FCRA Amendment Bill, because foreign money in Indian public life should answer to Indian law and the asset gap it closes is real, but only with three fixes: a hearing before anything is taken, a deadline written into the Act, and a judge, not an official, deciding when it is taken for good.",
+            "started": "2026-12-17",
+            "styles": {
+                "S1 hook+thesis": "caption-news",
+                "S2 ch1 what the bill does": "news-package",
+                "S3 ch2 policing foreign money is fair": "kino-montage",
+                "S4 ch3 the gap is real": "caption-news",
+                "S5 ch4 softer than critics admit": "news-package",
+                "S6 ch5 hearing, clock, judge + case against": "visual-investigation",
+                "S7 ch6 fix the clause + verdict": "caption-news"
+            },
+            "parts_done": [
+                1,
+                2
+            ],
+            "published_url": "https://www.youtube.com/watch?v=_kXEnDTzjT0",
+            "note": "Part 1 done 2026-12-17: 5:30 (330.4 s), 1920x1080 24fps HEVC CRF20 (86.0 MB), -14.0 LUFS, Kokoro af_heart 1.05 (171 wpm). Sections S1 caption-news / S2 news-package / S3 kino-montage / S4 caption-news on the shared common layer (part1-src/common: common.js, kit.js, kino.js, fcra1.js). Real material: 19 stills/documents (PIB archive via archive.org propix CC0, Commons GODL-India/CC BY/PD, NASA PD, Lok Sabha Debates 27 Aug 2010 PD) \u2014 NO moving footage: Commons was throttled all run (429 + cirrussearch-too-busy) and no licensed India clip on topic was found; Global Lives Project Delhi 2014 (CC BY 3.0) checked but dominated by a private person. Whisper not run (no ASR check). Part 2 (script-part2.json) is a DRAFT of ~690 words: expand to 900-1,200 words (5:00-7:00; total 10:30-12:30) and re-check per its status field (JPC extension granted? any 17-19 Dec news; MoC wording; FATF R8 second source; Telugu bishops second source). Planned Part 2 styles: S5 news-package, S6 visual-investigation (Christmas 2021 MoC test case: use nirmal2007 / kol_courtyard / Nirmal Hriday Commons photos), S7 caption-news (bookend on 22,498). Reuse part1-src (no title card; lead 0.6; build_timeline.py with no title id). Thumbnail options in plan.md; thumbnail subject needs a licensed person photo (e.g. Nityanand Rai GODL, Commons category listed in part1-src/README). Part 2 done 2026-12-20: 5:34 (334.3 s), 1920x1080 24fps HEVC CRF20 (84.0 MB), -14.0 LUFS, Kokoro af_heart 1.05 (177 wpm, 984 words). Sections S5 news-package / S6 visual-investigation / S7 caption-news on the unchanged common layer (part2-src/common, fcra2.js). Re-checked 20 Dec: JPC extension sought (not yet granted); MoC licence restored 7 Jan 2022 (corrected from 8 Jan); Telugu bishops and MoC-centres lines cut as unverified; added PRS District Judge appeal + no appeal on non-renewal. Real material: 16 photos (GODL-India, PIB CC0, CC BY 2.0/3.0, PD) + 2 Barna village video shots (Global Lives Project CC BY 3.0). Commons still throttled (429) but downloads succeeded with long backoff. Thumbnail: thumbnail.jpg = PASS IT.|WITH A JUDGE. over Parliament House 2010 (GODL) with MoS Home Nityanand Rai (GODL-India, PIB, May 2026). Description in description.txt. Published 2026-12-20 02:37 IST: 11:04.7 (part1 5:30 + part2 5:34), 1920x1080 24fps HEVC two-pass 923 kbps + AAC 160k, 91.0 MB, -14.1 LUFS, no grade (natural colour). Final built from part1.mp4 + Part 2 section renders + master.wav (Part 2's first subtitle fixed to '2021' after part2.mp4 had been pushed; the media-branch part2.mp4 and Drive draft still show 'twenty twenty-one' in that one subtitle; final.mp4 is correct). First pass-2 attempt failed (incomplete CU-tree); fixed with identical graph + -fps_mode cfr -r 24 in both passes. Public, category 25, 8 tags, thumbnail set in the upload call (PASS IT.|WITH A JUDGE.). Drive: final id 1I598dgetMxOK2xG9MUbHXtBqBMCRgdoT; log published-2026-12-20-longform."
+        },
+        {
+            "id": "2026-12-21-cockroach-janta-party",
+            "topic": "The Cockroach Janta Party (CJP, founded 16 May 2026 after CJI Surya Kant's 'cockroaches' remark): the controversies around it and its leaders \u2014 the '49% Pakistan' follower claim, the X block and Delhi HC restoration, the SC CBI-probe plea, the 20 July march, AAP links, the Mumbai FIR, lookout circulars and Saurav Das's passport case. OPINION: stop treating it as a security threat and argue with it \u2014 but it must open its books and own its marches.",
+            "topic_request": "Pavan's long-topic.txt (modified 20 Dec 2026, read 21 Dec 2026): 'Cockroach Janta Party (CJP): Youth Movement or Political Nuisance? The Controversies Around India's Satire Party' \u2014 tone fair, satire nuance, poke every side evenly; no MY TAKE line",
+            "title": "Stop Swatting the Cockroach Janta Party. Start Arguing With It.",
+            "thesis": "The government should stop treating the Cockroach Janta Party as a security threat and start arguing with it \u2014 the 'Pakistani followers' claim fell apart, the courts keep handing it wins, and lookout circulars over a protest FIR are a sledgehammer \u2014 but a 'pressure group' that marches thousands on Parliament should publish who funds it and own what happens at its marches.",
+            "started": "2026-12-21",
+            "styles": {
+                "S1 hook+thesis": "caption-news",
+                "S2 ch1 a joke became a movement": "news-package",
+                "S3 ch2 the Pakistan claim fell apart": "visual-investigation",
+                "S4 ch3 the courts keep handing it wins": "news-package",
+                "S5 ch4 lookout circulars are a sledgehammer": "visual-investigation",
+                "S6 ch5 the case against us": "kino-montage",
+                "S7 ch6 what should happen + verdict": "caption-news"
+            },
+            "parts_done": [
+                1,
+                2
+            ],
+            "published_url": "https://www.youtube.com/watch?v=VKvgj8Xnloo",
+            "note": "Part 1 done 2026-12-21: 5:25 (325.2 s), 1920x1080 24fps HEVC CRF20 (69.0 MB), -14.0 LUFS, Kokoro af_heart 1.05 (176 wpm, 952 words). Title card at 7.6 s. Shared layer unchanged from the channel's previous video (part1-src/common: common.js, kit.js, kino.js, cjp1.js). Real material: 13 licensed stills (GODL-India, CC0, CC BY 3.0, PD) incl. a CC0 photo of the CJP-backed NEET protest in Bengaluru (June 2026, CJP banner visible), + 2 moving clips (CC BY 2.5 PLoS cockroach lab footage, windowed; CC BY 3.0 Global Lives Dwarka road). Shortfall: no licensed footage of CJP's own Delhi protests (all Commons uploads are CC BY-SA) and no licensed photo of Dipke (Commons still rejected: licence uncertain). Pavan's outline items on Das's lifestyle/father/real name, Dipke's 'Boston funding' and Ranka's 'Pakistan connections' were left out (no reputable report or finding; private family members) \u2014 see FACTS.md. Part 2: script-part2.json is a DRAFT of 663 words: expand to 900-1,200 words (5:00-7:00, total 10:30-12:30) and re-check F25-F29 (FIR sections, LOC status, Das passport case next hearing, any 17-21 Dec news, ThePrint AAP-links, Outlook/ECI Ranka donation). Read kino-montage STYLE.md in full for S6. Thumbnail: subject needs a licensed photo of the story's main person; Dipke has none usable \u2014 consider CJI Surya Kant (GODL) or a licensed Dipke photo if one appears; headline options in plan.md. Wikimedia rate-limits hard: see part1-src/README.md. Part 2 done 2026-12-22: 5:03 (302.8 s), S5 visual-investigation / S6 kino-montage / S7 caption-news, 916 words, 181 wpm, -14.0 LUFS. Rebuilt around new facts: 5 Nov foreign-funding charge by Jitendra Singh (no evidence made public), October peace bonds + 7 days in Tihar, two High Court standards for lookout circulars, Dipke's 'very transparent' promise vs 1 Oct shrug. Real material: 21 moving clips from 8 films (CC BY 2.5/3.0) + 17 photographs; original aircraft sound under its shots. Published 2026-12-22: 10:28 (part1 5:25 + part2 5:03), 1920x1080 24fps HEVC two-pass 987 kbps + AAC 160k, 91.0 MB, -14.1 LUFS, no grade. Public, category 25, 8 tags, thumbnail set in the upload call (SHOW US PROOF. / OPEN THE BOOKS.). Part 2 not pushed separately (CRF20 file was 129.8 MB; it is inside final.mp4). Drive final id 1GAB9L0qLC6mSDfhzZyAm1FnNm1tUGXzq. Tip: Wikimedia video TRANSCODES download fine when originals return 429 (part2-src/README.md)."
+        },
+        {
+            "id": "2026-12-23-chinakuri-mine",
+            "topic": "Chinakuri No. 3 colliery blast, Kulti/Asansol, West Bengal, 13 Dec 2026 (61 inside, 58 trapped, 42 bodies located by 22 Dec): an ECL (Coal India) mine reopened under the 2022 revenue-sharing scheme for closed mines and run by a private operator (25 years, 8% to ECL). OPINION: keep reopening closed mines with private operators, but Coal India must stay legally on the hook, gas checks must be independent, and contract miners insured like everyone else.",
+            "topic_request": "trending (long-topic.txt unchanged since the CJP cycle, modified 20 Dec; no new request)",
+            "title": "Chinakuri Wasn't Bad Luck. India Outsourced the Risk.",
+            "thesis": "India can keep reopening its closed mines with private operators, but only if Coal India stays legally on the hook for every mine it hands over, someone independent checks the gas before the contractor's word is trusted, and a contract miner's life is insured for the same as anyone else's, because Chinakuri shows what happens when you outsource the risk and not the responsibility.",
+            "started": "2026-12-23",
+            "styles": {
+                "S1 hook+thesis": "caption-news",
+                "S2 ch1 the deal (8%)": "news-package",
+                "S3 ch2 the warning": "visual-investigation",
+                "S4 ch3 the watchmen": "caption-news",
+                "S5 ch4 two prices for a life": "dataviz",
+                "S6 ch5 case against us": "kino-montage",
+                "S7 ch6 what next + verdict": "caption-news"
+            },
+            "parts_done": [
+                1,
+                2
+            ],
+            "published_url": null,
+            "note": "Part 1 done 2026-12-23: 6:20 (380.4 s), 1920x1080 24fps HEVC CRF24 (69.5 MB; CRF20 overshot 95 MB), -14.0 LUFS, Kokoro af_heart 1.05 (1,035 words, 163 wpm). Sections S1 caption-news / S2 news-package / S3 visual-investigation / S4 caption-news on the shared layer (part1-src/common: common.js unchanged, kit.js, kino.js, chin1.js). Title card at 9.1 s. Real material: PMO India still of the PM's 18 Dec review meeting on the blast (CC BY 4.0, the one real image of the event), Jharia/Dhanbad/open-cast mine photos (CC BY 2.0/4.0), British Library 1867 'Outline Map of the Raneegunj Coal Field' showing 'Cheenacoory' (PD), Birla museum mock-up mine (CC BY 3.0), GODL photos of Anil Swarup, G. Kishan Reddy, Rajya Sabha chamber; moving footage = US MSHA public-domain mine-safety films (1994/1998: methane detector, flame safety lamp, ventilation fan, fire boss chalking his check, rescue drill), always windowed and tagged as US file. No licensed footage of the Chinakuri event itself exists (agency/TV only). Whisper blocked (huggingface 403): subtitles timed proportionally inside exact line times. Part 2 (p2rows.py -> script-part2.json) is a DRAFT of 841 words: expand to ~950-1,100 words (5:00-6:30; total 11:20-12:50) and re-check: high-level committee report (due ~1 Jan), toll/missing count, ECL suspension of the operator, DGMS/state probe findings, any Parliament debate, compensation figures (DH/PTI Rs 40 lakh vs 1-1.5 cr; Wire Rs 65 lakh vs 1.27 cr). Planned Part 2 styles: S5 dataviz (read styles/dataviz/STYLE.md in full), S6 kino-montage (read in full), S7 caption-news; reuse part1-src (lead 0.6, no title card, build_timeline.py without title id, wipe numbers continue). Assets queued for P2 in part1-src/tools/dl1.txt (more mock-up mine photos, CC0 coal train, Singareni 1928 PD). Thumbnail options + subject (Kishan Reddy GODL) in plan.md. Commons: use standard thumbnail widths; API one request at a time. Pushed: media longform/2026-12-23-chinakuri-mine/part1.mp4 (69517043 bytes, 200). Drive draft id 1JIiNoUtmEIO1ykfG0EhmhksBsgXQHe-e (draft-2026-12-23-chinakuri-mine-part1.mp4). Part 2 done 2026-12-24: 5:42 (342.0 s), S5 dataviz / S6 kino-montage / S7 caption-news on the unchanged common layer (part2-src/common, chin2.js), 970 words, 170 wpm, -14.0 LUFS. Re-checked 24 Dec: 36 bodies brought out, ~20 still feared trapped, ECL agreed permanent jobs for dependants (PTI 23 Dec); committee report not out. Commons throttled (429) all run: mock-up/Singareni/RS-chamber photos dropped; real material = 12 photos (CC BY 2.0/4.0, CC0, GODL) + 10 MSHA PD clip ranges. Part 2 not pushed separately (CRF20 107 MB); it is inside final.mp4. Thumbnail C 'COAL INDIA|MUST OWN IT.' over Jharia (CC BY 2.0) with G. Kishan Reddy 2025 portrait (GODL)."
+        }
+    ]
 }

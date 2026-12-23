@@ -1,0 +1,1385 @@
+{
+ "dur": 341.999,
+ "title": null,
+ "sections": [
+  {
+   "id": "S5",
+   "style": "dataviz",
+   "t0": 0.0,
+   "t1": 131.456
+  },
+  {
+   "id": "S6",
+   "style": "kino-montage",
+   "t0": 131.456,
+   "t1": 259.623
+  },
+  {
+   "id": "S7",
+   "style": "caption-news",
+   "t0": 259.623,
+   "t1": 341.999
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "wav": "p2_01",
+   "off": 0.0,
+   "dur": 7.232,
+   "t0": 0.6,
+   "t1": 7.832,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "First, an update. By 23 December, 36 bodies had been brought out. About 20 men were still feared trapped.",
+   "chunks": [
+    {
+     "t0": 0.6,
+     "t1": 4.772,
+     "text": "First, an update. By 23 December, 36 bodies had been brought"
+    },
+    {
+     "t0": 4.772,
+     "t1": 7.832,
+     "text": "out. About 20 men were still feared trapped."
+    }
+   ],
+   "gap": 0.6,
+   "chapter": {
+    "n": 4,
+    "title": "One blast, two prices for a life"
+   }
+  },
+  {
+   "id": "p2_02",
+   "wav": "p2_02",
+   "off": 0.0,
+   "dur": 4.903,
+   "t0": 8.432,
+   "t1": 13.335,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "On 22 December, the coal minister told the Rajya Sabha what the families will get.",
+   "chunks": [
+    {
+     "t0": 8.432,
+     "t1": 12.245,
+     "text": "On 22 December, the coal minister told the Rajya Sabha what the"
+    },
+    {
+     "t0": 12.245,
+     "t1": 13.335,
+     "text": "families will get."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_03",
+   "wav": "p2_03",
+   "off": 0.0,
+   "dur": 4.894,
+   "t0": 13.635,
+   "t1": 18.529,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Life insurance for a permanent Coal India worker: \u20b91 to 1.5 crore.",
+   "chunks": [
+    {
+     "t0": 13.635,
+     "t1": 18.529,
+     "text": "Life insurance for a permanent Coal India worker: \u20b91 to 1.5 crore."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_04",
+   "wav": "p2_04",
+   "off": 0.0,
+   "dur": 2.158,
+   "t0": 18.829,
+   "t1": 20.987,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "For a contract worker: \u20b940 lakh.",
+   "chunks": [
+    {
+     "t0": 18.829,
+     "t1": 20.987,
+     "text": "For a contract worker: \u20b940 lakh."
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "id": "p2_05",
+   "wav": "p2_05",
+   "off": 0.0,
+   "dur": 3.95,
+   "t0": 21.887,
+   "t1": 25.837,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "An earlier answer in Parliament, reported by The Wire, put it another way.",
+   "chunks": [
+    {
+     "t0": 21.887,
+     "t1": 25.837,
+     "text": "An earlier answer in Parliament, reported by The Wire, put it another way."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_06",
+   "wav": "p2_06",
+   "off": 0.0,
+   "dur": 6.838,
+   "t0": 26.137,
+   "t1": 32.975,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "About \u20b91.27 crore for a Coal India employee's family. \u20b965 lakh for a contract miner's.",
+   "chunks": [
+    {
+     "t0": 26.137,
+     "t1": 30.401,
+     "text": "About \u20b91.27 crore for a Coal India employee's family."
+    },
+    {
+     "t0": 30.401,
+     "t1": 32.975,
+     "text": "\u20b965 lakh for a contract miner's."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_07",
+   "wav": "p2_07",
+   "off": 0.0,
+   "dur": 3.741,
+   "t0": 33.275,
+   "t1": 37.016,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Same mine. Same gas. Same blast. Roughly half the price.",
+   "chunks": [
+    {
+     "t0": 33.275,
+     "t1": 35.452,
+     "text": "Same mine. Same gas. Same blast."
+    },
+    {
+     "t0": 35.452,
+     "t1": 37.016,
+     "text": "Roughly half the price."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_08",
+   "wav": "p2_08",
+   "off": 0.0,
+   "dur": 6.805,
+   "t0": 37.616,
+   "t1": 44.421,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Two men can walk down the same incline, minutes apart. The one who signed with the contractor is insured for less than half.",
+   "chunks": [
+    {
+     "t0": 37.616,
+     "t1": 40.604,
+     "text": "Two men can walk down the same incline, minutes apart."
+    },
+    {
+     "t0": 40.604,
+     "t1": 44.421,
+     "text": "The one who signed with the contractor is insured for less than half."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_09",
+   "wav": "p2_09",
+   "off": 0.0,
+   "dur": 5.673,
+   "t0": 44.721,
+   "t1": 50.394,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "To be fair, this time the Centre and the state have added \u20b999 lakh for every family.",
+   "chunks": [
+    {
+     "t0": 44.721,
+     "t1": 48.89,
+     "text": "To be fair, this time the Centre and the state have added \u20b999"
+    },
+    {
+     "t0": 48.89,
+     "t1": 50.394,
+     "text": "lakh for every family."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_10",
+   "wav": "p2_10",
+   "off": 0.0,
+   "dur": 3.836,
+   "t0": 50.694,
+   "t1": 54.53,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "That's real money, and I'm glad they did it. But look at why they did it.",
+   "chunks": [
+    {
+     "t0": 50.694,
+     "t1": 53.038,
+     "text": "That's real money, and I'm glad they did it."
+    },
+    {
+     "t0": 53.038,
+     "t1": 54.53,
+     "text": "But look at why they did it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_11",
+   "wav": "p2_11",
+   "off": 0.0,
+   "dur": 5.717,
+   "t0": 54.83,
+   "t1": 60.547,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Forty-two bodies made the national news. A miner crushed alone in a roof fall next March won't.",
+   "chunks": [
+    {
+     "t0": 54.83,
+     "t1": 57.263,
+     "text": "Forty-two bodies made the national news."
+    },
+    {
+     "t0": 57.263,
+     "t1": 60.547,
+     "text": "A miner crushed alone in a roof fall next March won't."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_12",
+   "wav": "p2_12",
+   "off": 0.0,
+   "dur": 3.635,
+   "t0": 60.847,
+   "t1": 64.482,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "His family gets the contract rate. No headline, no top-up.",
+   "chunks": [
+    {
+     "t0": 60.847,
+     "t1": 63.015,
+     "text": "His family gets the contract rate."
+    },
+    {
+     "t0": 63.015,
+     "t1": 64.482,
+     "text": "No headline, no top-up."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_13",
+   "wav": "p2_13",
+   "off": 0.0,
+   "dur": 6.811,
+   "t0": 64.782,
+   "t1": 71.593,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "And contract workers are most of the people dying. More than half of coal mine deaths, every year since 2023.",
+   "chunks": [
+    {
+     "t0": 64.782,
+     "t1": 67.935,
+     "text": "And contract workers are most of the people dying."
+    },
+    {
+     "t0": 67.935,
+     "t1": 71.593,
+     "text": "More than half of coal mine deaths, every year since 2023."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_14",
+   "wav": "p2_14",
+   "off": 0.0,
+   "dur": 4.176,
+   "t0": 71.893,
+   "t1": 76.069,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "At Chinakuri, the unions say every man trapped was a contract worker.",
+   "chunks": [
+    {
+     "t0": 71.893,
+     "t1": 76.069,
+     "text": "At Chinakuri, the unions say every man trapped was a contract worker."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_15",
+   "wav": "p2_15",
+   "off": 0.0,
+   "dur": 8.216,
+   "t0": 76.369,
+   "t1": 84.585,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Families have clashed with police over the slow recovery. Some, after identifying their dead by DNA, refused to take the bodies home.",
+   "chunks": [
+    {
+     "t0": 76.369,
+     "t1": 79.917,
+     "text": "Families have clashed with police over the slow recovery."
+    },
+    {
+     "t0": 79.917,
+     "t1": 84.585,
+     "text": "Some, after identifying their dead by DNA, refused to take the bodies home."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_16",
+   "wav": "p2_16",
+   "off": 0.0,
+   "dur": 9.096,
+   "t0": 84.885,
+   "t1": 93.981,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "They wanted a permanent job for one family member. With Coal India, not with a contractor. They sat outside Asansol District Hospital to ask for it.",
+   "chunks": [
+    {
+     "t0": 84.885,
+     "t1": 88.0,
+     "text": "They wanted a permanent job for one family member."
+    },
+    {
+     "t0": 88.0,
+     "t1": 90.43,
+     "text": "With Coal India, not with a contractor."
+    },
+    {
+     "t0": 90.43,
+     "t1": 93.981,
+     "text": "They sat outside Asansol District Hospital to ask for it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_17",
+   "wav": "p2_17",
+   "off": 0.0,
+   "dur": 6.86,
+   "t0": 94.281,
+   "t1": 101.141,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "On 23 December, Eastern Coalfields agreed. A permanent job for an eligible dependent of each dead worker.",
+   "chunks": [
+    {
+     "t0": 94.281,
+     "t1": 97.051,
+     "text": "On 23 December, Eastern Coalfields agreed."
+    },
+    {
+     "t0": 97.051,
+     "t1": 101.141,
+     "text": "A permanent job for an eligible dependent of each dead worker."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_18",
+   "wav": "p2_18",
+   "off": 0.0,
+   "dur": 5.074,
+   "t0": 101.741,
+   "t1": 106.815,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Good. But think about what it took. A sit-in, outside a hospital, beside your father's body.",
+   "chunks": [
+    {
+     "t0": 101.741,
+     "t1": 103.693,
+     "text": "Good. But think about what it took."
+    },
+    {
+     "t0": 103.693,
+     "t1": 106.815,
+     "text": "A sit-in, outside a hospital, beside your father's body."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_19",
+   "wav": "p2_19",
+   "off": 0.0,
+   "dur": 4.663,
+   "t0": 107.115,
+   "t1": 111.778,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "A permanent worker's family gets that by right. These families had to bargain for it.",
+   "chunks": [
+    {
+     "t0": 107.115,
+     "t1": 109.724,
+     "text": "A permanent worker's family gets that by right."
+    },
+    {
+     "t0": 109.724,
+     "t1": 111.778,
+     "text": "These families had to bargain for it."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_20",
+   "wav": "p2_20",
+   "off": 0.0,
+   "dur": 3.709,
+   "t0": 112.378,
+   "t1": 116.087,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Here's why this matters beyond fairness. Prices change behaviour.",
+   "chunks": [
+    {
+     "t0": 112.378,
+     "t1": 114.696,
+     "text": "Here's why this matters beyond fairness."
+    },
+    {
+     "t0": 114.696,
+     "t1": 116.087,
+     "text": "Prices change behaviour."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_21",
+   "wav": "p2_21",
+   "off": 0.0,
+   "dur": 7.333,
+   "t0": 116.387,
+   "t1": 123.72,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "If the cheapest life underground is the contract worker's, then the cheapest way to run a dangerous mine is with contract workers.",
+   "chunks": [
+    {
+     "t0": 116.387,
+     "t1": 119.968,
+     "text": "If the cheapest life underground is the contract worker's, then"
+    },
+    {
+     "t0": 119.968,
+     "t1": 123.72,
+     "text": "the cheapest way to run a dangerous mine is with contract workers."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_22",
+   "wav": "p2_22",
+   "off": 0.0,
+   "dur": 3.499,
+   "t0": 124.02,
+   "t1": 127.519,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "I'm not saying anyone planned that. I'm saying the rules reward it.",
+   "chunks": [
+    {
+     "t0": 124.02,
+     "t1": 125.876,
+     "text": "I'm not saying anyone planned that."
+    },
+    {
+     "t0": 125.876,
+     "t1": 127.519,
+     "text": "I'm saying the rules reward it."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_23",
+   "wav": "p2_23",
+   "off": 0.0,
+   "dur": 3.387,
+   "t0": 128.119,
+   "t1": 131.506,
+   "sec": "S5",
+   "kind": "bridge",
+   "sub": "Now, I promised you the strongest case against me. Here it is.",
+   "chunks": [
+    {
+     "t0": 128.119,
+     "t1": 131.506,
+     "text": "Now, I promised you the strongest case against me. Here it is."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_24",
+   "wav": "p2_24",
+   "off": 0.0,
+   "dur": 3.519,
+   "t0": 131.806,
+   "t1": 135.325,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "India still imports coal, and the government wants that to stop.",
+   "chunks": [
+    {
+     "t0": 131.806,
+     "t1": 135.325,
+     "text": "India still imports coal, and the government wants that to stop."
+    }
+   ],
+   "gap": 0.3,
+   "chapter": {
+    "n": 5,
+    "title": "The case against us: India needs this coal"
+   }
+  },
+  {
+   "id": "p2_25",
+   "wav": "p2_25",
+   "off": 0.0,
+   "dur": 6.782,
+   "t0": 135.625,
+   "t1": 142.407,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "When Coal India offered those 20 closed mines, the minister said the target was \"to minimize the import of thermal coal\".",
+   "chunks": [
+    {
+     "t0": 135.625,
+     "t1": 139.242,
+     "text": "When Coal India offered those 20 closed mines, the minister said"
+    },
+    {
+     "t0": 139.242,
+     "t1": 142.407,
+     "text": "the target was \"to minimize the import of thermal coal\"."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_26",
+   "wav": "p2_26",
+   "off": 0.0,
+   "dur": 5.308,
+   "t0": 142.707,
+   "t1": 148.015,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Thermal coal is the coal power stations burn. The coal behind the fan in your room in May.",
+   "chunks": [
+    {
+     "t0": 142.707,
+     "t1": 145.391,
+     "text": "Thermal coal is the coal power stations burn."
+    },
+    {
+     "t0": 145.391,
+     "t1": 148.015,
+     "text": "The coal behind the fan in your room in May."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_27",
+   "wav": "p2_27",
+   "off": 0.0,
+   "dur": 4.666,
+   "t0": 148.315,
+   "t1": 152.981,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "The ministry said those mines held about 380 million tonnes of coal.",
+   "chunks": [
+    {
+     "t0": 148.315,
+     "t1": 152.981,
+     "text": "The ministry said those mines held about 380 million tonnes of coal."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_28",
+   "wav": "p2_28",
+   "off": 0.0,
+   "dur": 4.904,
+   "t0": 153.281,
+   "t1": 158.185,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Coal India had given up on them. A private firm with lower costs might make them work.",
+   "chunks": [
+    {
+     "t0": 153.281,
+     "t1": 155.127,
+     "text": "Coal India had given up on them."
+    },
+    {
+     "t0": 155.127,
+     "t1": 158.185,
+     "text": "A private firm with lower costs might make them work."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_29",
+   "wav": "p2_29",
+   "off": 0.0,
+   "dur": 4.996,
+   "t0": 158.485,
+   "t1": 163.481,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "And in a town like Kulti, a reopened mine is the difference between work and leaving home.",
+   "chunks": [
+    {
+     "t0": 158.485,
+     "t1": 161.797,
+     "text": "And in a town like Kulti, a reopened mine is the difference"
+    },
+    {
+     "t0": 161.797,
+     "t1": 163.481,
+     "text": "between work and leaving home."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_30",
+   "wav": "p2_30",
+   "off": 0.0,
+   "dur": 3.751,
+   "t0": 163.781,
+   "t1": 167.532,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Then there's the bigger point. State ownership never made a mine safe.",
+   "chunks": [
+    {
+     "t0": 163.781,
+     "t1": 165.412,
+     "text": "Then there's the bigger point."
+    },
+    {
+     "t0": 165.412,
+     "t1": 167.532,
+     "text": "State ownership never made a mine safe."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_31",
+   "wav": "p2_31",
+   "off": 0.0,
+   "dur": 8.207,
+   "t0": 167.832,
+   "t1": 176.039,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Chasnala, near Dhanbad, 1975. Water burst in after an explosion. 375 men died.",
+   "chunks": [
+    {
+     "t0": 167.832,
+     "t1": 170.923,
+     "text": "Chasnala, near Dhanbad, 1975."
+    },
+    {
+     "t0": 170.923,
+     "t1": 176.039,
+     "text": "Water burst in after an explosion. 375 men died."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_32",
+   "wav": "p2_32",
+   "off": 0.0,
+   "dur": 6.156,
+   "t0": 176.339,
+   "t1": 182.495,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Gaslitand, 1995, a mine of the state-owned Bharat Coking Coal. More than 60 dead.",
+   "chunks": [
+    {
+     "t0": 176.339,
+     "t1": 181.11,
+     "text": "Gaslitand, 1995, a mine of the state-owned Bharat Coking Coal."
+    },
+    {
+     "t0": 181.11,
+     "t1": 182.495,
+     "text": "More than 60 dead."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_33",
+   "wav": "p2_33",
+   "off": 0.0,
+   "dur": 3.275,
+   "t0": 182.795,
+   "t1": 186.07,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Bhatdih, 2006. Same company. 50 dead.",
+   "chunks": [
+    {
+     "t0": 182.795,
+     "t1": 186.07,
+     "text": "Bhatdih, 2006. Same company. 50 dead."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_34",
+   "wav": "p2_34",
+   "off": 0.0,
+   "dur": 6.498,
+   "t0": 186.67,
+   "t1": 193.168,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "So if you think the answer is to throw the private operators out and nationalise everything again, history doesn't back you.",
+   "chunks": [
+    {
+     "t0": 186.67,
+     "t1": 190.051,
+     "text": "So if you think the answer is to throw the private operators out"
+    },
+    {
+     "t0": 190.051,
+     "t1": 193.168,
+     "text": "and nationalise everything again, history doesn't back you."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_35",
+   "wav": "p2_35",
+   "off": 0.0,
+   "dur": 7.568,
+   "t0": 193.468,
+   "t1": 201.036,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "I accept all of that. Ownership isn't what kills miners. Gas, bad air, and nobody checking. That's what kills miners.",
+   "chunks": [
+    {
+     "t0": 193.468,
+     "t1": 197.153,
+     "text": "I accept all of that. Ownership isn't what kills miners."
+    },
+    {
+     "t0": 197.153,
+     "t1": 199.391,
+     "text": "Gas, bad air, and nobody checking."
+    },
+    {
+     "t0": 199.391,
+     "t1": 201.036,
+     "text": "That's what kills miners."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_36",
+   "wav": "p2_36",
+   "off": 0.0,
+   "dur": 5.867,
+   "t0": 201.336,
+   "t1": 207.203,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "If Coal India had run Chinakuri itself, it could have blown up too. And I could be wrong about the cause.",
+   "chunks": [
+    {
+     "t0": 201.336,
+     "t1": 204.834,
+     "text": "If Coal India had run Chinakuri itself, it could have blown up"
+    },
+    {
+     "t0": 204.834,
+     "t1": 207.203,
+     "text": "too. And I could be wrong about the cause."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_37",
+   "wav": "p2_37",
+   "off": 0.0,
+   "dur": 4.936,
+   "t0": 207.503,
+   "t1": 212.439,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "Methane is the suspected cause. It's not confirmed. The inquiry hasn't reported.",
+   "chunks": [
+    {
+     "t0": 207.503,
+     "t1": 209.44,
+     "text": "Methane is the suspected cause."
+    },
+    {
+     "t0": 209.44,
+     "t1": 212.439,
+     "text": "It's not confirmed. The inquiry hasn't reported."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_38",
+   "wav": "p2_38",
+   "off": 0.0,
+   "dur": 5.953,
+   "t0": 213.039,
+   "t1": 218.992,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "But here's my problem with the case against me. It defends the idea. It doesn't defend the way it was done.",
+   "chunks": [
+    {
+     "t0": 213.039,
+     "t1": 215.679,
+     "text": "But here's my problem with the case against me."
+    },
+    {
+     "t0": 215.679,
+     "t1": 218.992,
+     "text": "It defends the idea. It doesn't defend the way it was done."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_39",
+   "wav": "p2_39",
+   "off": 0.0,
+   "dur": 2.985,
+   "t0": 219.292,
+   "t1": 222.277,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "This model put three parties around one hole in the ground.",
+   "chunks": [
+    {
+     "t0": 219.292,
+     "t1": 222.277,
+     "text": "This model put three parties around one hole in the ground."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_40",
+   "wav": "p2_40",
+   "off": 0.0,
+   "dur": 8.132,
+   "t0": 222.577,
+   "t1": 230.709,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "An owner who says safety is someone else's job. An operator who keeps 92% of the money. And a regulator inspecting less.",
+   "chunks": [
+    {
+     "t0": 222.577,
+     "t1": 225.816,
+     "text": "An owner who says safety is someone else's job."
+    },
+    {
+     "t0": 225.816,
+     "t1": 228.504,
+     "text": "An operator who keeps 92% of the money."
+    },
+    {
+     "t0": 228.504,
+     "t1": 230.709,
+     "text": "And a regulator inspecting less."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_41",
+   "wav": "p2_41",
+   "off": 0.0,
+   "dur": 3.547,
+   "t0": 231.009,
+   "t1": 234.556,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Three parties. And when it went wrong, each could point at the other two.",
+   "chunks": [
+    {
+     "t0": 231.009,
+     "t1": 234.556,
+     "text": "Three parties. And when it went wrong, each could point at the other two."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_42",
+   "wav": "p2_42",
+   "off": 0.0,
+   "dur": 6.206,
+   "t0": 235.156,
+   "t1": 241.362,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "It's like a building where the owner, the builder and the inspector each think the fire exit is someone else's job.",
+   "chunks": [
+    {
+     "t0": 235.156,
+     "t1": 238.259,
+     "text": "It's like a building where the owner, the builder and the"
+    },
+    {
+     "t0": 238.259,
+     "t1": 241.362,
+     "text": "inspector each think the fire exit is someone else's job."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_43",
+   "wav": "p2_43",
+   "off": 0.0,
+   "dur": 6.55,
+   "t0": 241.662,
+   "t1": 248.212,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "What would change my mind? If the inquiry finds the operator did everything by the book, and the blast couldn't have been caught.",
+   "chunks": [
+    {
+     "t0": 241.662,
+     "t1": 244.937,
+     "text": "What would change my mind? If the inquiry finds the operator did"
+    },
+    {
+     "t0": 244.937,
+     "t1": 248.212,
+     "text": "everything by the book, and the blast couldn't have been caught."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_44",
+   "wav": "p2_44",
+   "off": 0.0,
+   "dur": 8.351,
+   "t0": 248.512,
+   "t1": 256.863,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Or if the data show these handed-over mines are no more dangerous than Coal India's own. If that's what we learn, I'll say so, right here.",
+   "chunks": [
+    {
+     "t0": 248.512,
+     "t1": 251.889,
+     "text": "Or if the data show these handed-over mines are no more"
+    },
+    {
+     "t0": 251.889,
+     "t1": 253.854,
+     "text": "dangerous than Coal India's own."
+    },
+    {
+     "t0": 253.854,
+     "t1": 256.863,
+     "text": "If that's what we learn, I'll say so, right here."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_45",
+   "wav": "p2_45",
+   "off": 0.0,
+   "dur": 2.21,
+   "t0": 257.463,
+   "t1": 259.673,
+   "sec": "S6",
+   "kind": "bridge",
+   "sub": "Until then, here's what I think should happen.",
+   "chunks": [
+    {
+     "t0": 257.463,
+     "t1": 259.673,
+     "text": "Until then, here's what I think should happen."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_46",
+   "wav": "p2_46",
+   "off": 0.0,
+   "dur": 5.565,
+   "t0": 259.973,
+   "t1": 265.538,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "First, publish the committee's report in full, the day it's finished. Not a summary. The report.",
+   "chunks": [
+    {
+     "t0": 259.973,
+     "t1": 263.429,
+     "text": "First, publish the committee's report in full, the day it's"
+    },
+    {
+     "t0": 263.429,
+     "t1": 265.538,
+     "text": "finished. Not a summary. The report."
+    }
+   ],
+   "gap": 0.3,
+   "chapter": {
+    "n": 6,
+    "title": "Keep the model. Make someone own the risk"
+   }
+  },
+  {
+   "id": "p2_47",
+   "wav": "p2_47",
+   "off": 0.0,
+   "dur": 4.214,
+   "t0": 265.838,
+   "t1": 270.052,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Second, until it's out, no more handovers of underground gassy mines.",
+   "chunks": [
+    {
+     "t0": 265.838,
+     "t1": 270.052,
+     "text": "Second, until it's out, no more handovers of underground gassy mines."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_48",
+   "wav": "p2_48",
+   "off": 0.0,
+   "dur": 8.146,
+   "t0": 270.352,
+   "t1": 278.498,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Third, write it into every contract. Coal India stays the owner in law, and its own officer signs off the gas check before every shift.",
+   "chunks": [
+    {
+     "t0": 270.352,
+     "t1": 272.557,
+     "text": "Third, write it into every contract."
+    },
+    {
+     "t0": 272.557,
+     "t1": 276.477,
+     "text": "Coal India stays the owner in law, and its own officer signs off"
+    },
+    {
+     "t0": 276.477,
+     "t1": 278.498,
+     "text": "the gas check before every shift."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_49",
+   "wav": "p2_49",
+   "off": 0.0,
+   "dur": 6.804,
+   "t0": 278.798,
+   "t1": 285.602,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Fourth, the gas readings from these mines go straight to the regulator. Live. Not a register someone fills in later.",
+   "chunks": [
+    {
+     "t0": 278.798,
+     "t1": 282.348,
+     "text": "Fourth, the gas readings from these mines go straight to the"
+    },
+    {
+     "t0": 282.348,
+     "t1": 285.602,
+     "text": "regulator. Live. Not a register someone fills in later."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_50",
+   "wav": "p2_50",
+   "off": 0.0,
+   "dur": 5.251,
+   "t0": 285.902,
+   "t1": 291.153,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Fifth, one insurance floor for everyone who goes underground. Whoever signs the pay slip.",
+   "chunks": [
+    {
+     "t0": 285.902,
+     "t1": 289.542,
+     "text": "Fifth, one insurance floor for everyone who goes underground."
+    },
+    {
+     "t0": 289.542,
+     "t1": 291.153,
+     "text": "Whoever signs the pay slip."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_51",
+   "wav": "p2_51",
+   "off": 0.0,
+   "dur": 7.101,
+   "t0": 291.453,
+   "t1": 298.554,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "If Eastern Coalfields can promise a family a job after a disaster, it can write that promise into the contract before one.",
+   "chunks": [
+    {
+     "t0": 291.453,
+     "t1": 294.739,
+     "text": "If Eastern Coalfields can promise a family a job after a"
+    },
+    {
+     "t0": 294.739,
+     "t1": 298.554,
+     "text": "disaster, it can write that promise into the contract before one."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_52",
+   "wav": "p2_52",
+   "off": 0.0,
+   "dur": 7.137,
+   "t0": 298.854,
+   "t1": 305.991,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "And sixth, put more inspectors underground, and publish every inspection, mine by mine. Let the rest of us read them.",
+   "chunks": [
+    {
+     "t0": 298.854,
+     "t1": 302.607,
+     "text": "And sixth, put more inspectors underground, and publish every"
+    },
+    {
+     "t0": 302.607,
+     "t1": 305.991,
+     "text": "inspection, mine by mine. Let the rest of us read them."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_53",
+   "wav": "p2_53",
+   "off": 0.0,
+   "dur": 6.131,
+   "t0": 306.591,
+   "t1": 312.722,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "None of that bans anybody. None of it stops a single tonne of coal. It just puts a name next to the risk.",
+   "chunks": [
+    {
+     "t0": 306.591,
+     "t1": 310.187,
+     "text": "None of that bans anybody. None of it stops a single tonne of"
+    },
+    {
+     "t0": 310.187,
+     "t1": 312.722,
+     "text": "coal. It just puts a name next to the risk."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_54",
+   "wav": "p2_54",
+   "off": 0.0,
+   "dur": 2.688,
+   "t0": 313.022,
+   "t1": 315.71,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Here's my verdict. Chinakuri wasn't bad luck.",
+   "chunks": [
+    {
+     "t0": 313.022,
+     "t1": 315.71,
+     "text": "Here's my verdict. Chinakuri wasn't bad luck."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_55",
+   "wav": "p2_55",
+   "off": 0.0,
+   "dur": 4.096,
+   "t0": 316.31,
+   "t1": 320.406,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "It was a deal that let everyone believe the danger belonged to somebody else.",
+   "chunks": [
+    {
+     "t0": 316.31,
+     "t1": 320.406,
+     "text": "It was a deal that let everyone believe the danger belonged to somebody else."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_56",
+   "wav": "p2_56",
+   "off": 0.0,
+   "dur": 2.828,
+   "t0": 320.706,
+   "t1": 323.534,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Keep the deal if you want. But somebody has to own it.",
+   "chunks": [
+    {
+     "t0": 320.706,
+     "t1": 323.534,
+     "text": "Keep the deal if you want. But somebody has to own it."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_57",
+   "wav": "p2_57",
+   "off": 0.0,
+   "dur": 6.025,
+   "t0": 324.134,
+   "t1": 330.159,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "61 men went down for the second shift that Sunday. Every one of them was somebody's responsibility.",
+   "chunks": [
+    {
+     "t0": 324.134,
+     "t1": 327.208,
+     "text": "61 men went down for the second shift that Sunday."
+    },
+    {
+     "t0": 327.208,
+     "t1": 330.159,
+     "text": "Every one of them was somebody's responsibility."
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "id": "p2_58",
+   "wav": "p2_58",
+   "off": 0.0,
+   "dur": 9.74,
+   "t0": 331.059,
+   "t1": 340.799,
+   "sec": "S7",
+   "kind": "bridge",
+   "sub": "So here's my question. Should Coal India be legally responsible for deaths in a mine it has handed to a private company? Yes or no, and why? Tell me in the comments.",
+   "chunks": [
+    {
+     "t0": 331.059,
+     "t1": 334.824,
+     "text": "So here's my question. Should Coal India be legally responsible"
+    },
+    {
+     "t0": 334.824,
+     "t1": 338.17,
+     "text": "for deaths in a mine it has handed to a private company?"
+    },
+    {
+     "t0": 338.17,
+     "t1": 340.799,
+     "text": "Yes or no, and why? Tell me in the comments."
+    }
+   ],
+   "gap": 0.6
+  }
+ ]
+}

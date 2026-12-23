@@ -51,3 +51,15 @@ All pages opened and read on 23 Dec 2026 (00:05-00:45 IST) unless stated. Quotes
 - Reuters "nearly 100 deaths this year" (single outlet; the ministry figures are used instead).
 - CM's statement about the traced attendance register/CCTV (single outlet).
 - 2025 death figure 90 (SuperKalam; conflicts with official 52/54).
+
+## Part 2 additions and re-checks (pages opened and read 24 Dec 2026, ~00:05 IST)
+| # | Claim (as used) | Supporting wording | Source(s) |
+|---|---|---|---|
+| F36 | By 23 Dec: 36 bodies brought out; about 20 still feared trapped (replaces the P1 "42 found / 16+ missing" as the latest figure; 42 = located, 6 of them not yet retrieved) | PTI: "DNA matching has been completed for 32 of the 36 bodies recovered from the mine. Twenty-five bodies have been handed over to the families"; "Twenty miners are still feared trapped inside the mine"; six more located bodies "yet to be retrieved". The Wire 23 Dec: "about 20 workers were still feared trapped" | deccanherald.com …4265608 (PTI, 23 Dec 22:26 IST); deccanchronicle.com …2016877 (PTI, 23 Dec); m.thewire.in …mdo-the-model-behind-workers-deaths… (23 Dec) |
+| F37 | Families wanted permanent jobs with Coal India, not via contractors; on 23 Dec ECL agreed "permanent employment to an eligible dependent of each deceased worker" | PTI: families had demanded permanent jobs "within Coal India or its subsidiaries rather than jobs through private contractors"; ECL agreed to "permanent employment to an eligible dependent of each deceased worker" (CMD Satish Jha confirmed) | Deccan Herald / Deccan Chronicle (PTI), 23 Dec |
+| F38 | 8 of 10 accused arrested (consistent with F20) | CM: "Eight of the 10 accused in the case had been arrested" | PTI, 23 Dec |
+| F39 | Committee report not yet published (due within 15 days of 17/18 Dec) | The Wire 23 Dec: committee chaired by Shailesh Kumar Singh to report "within 15 days"; no report reported by PTI 23 Dec | The Wire 23 Dec; PTI 23 Dec |
+| F40 | Thermal coal = coal burned in power stations | standard usage; the PIB release speaks of cutting "import of thermal coal" (F7) | PIB1823245 (context) |
+| F41 | The 2023-25 contract-worker share of deaths: shown as "more than half every year"; the waffle shows 53 of 100, the lowest reported year (Al Jazeera 53% in 2025) | F23 | AJ 14 Dec; Reuters 17 Dec |
+Re-checked unchanged for Part 2: F7, F8, F22, F23, F25-F29, F32-F34.
+Not used (single source, not verifiable on 24 Dec): union claim of ₹600-650 daily wages vs a ₹1,341 Coal India rate (The Wire only); DGMS "87 of 269 inspecting posts vacant" (The Wire only) — hence "put more inspectors underground", not "fill vacant posts"; ECL "didn't have full operational control" (second-hand).

@@ -56,3 +56,13 @@ Subject: Coal Minister G. Kishan Reddy (GODL-India PIB photo) — the minister w
 
 ## Sources (outlet + date) — see FACTS.md for wording
 Business Standard 22 Dec; Deccan Herald/PTI 22 Dec; Telangana Today/IANS 22 Dec; Nation Press 22 Dec; Al Jazeera 14, 20, 22 Dec; Reuters via Yahoo 16 Dec, via SRN 17 Dec; The Wire 20 & 21 Dec; Open 20 Dec; Outlook 13-14 & 16 Dec; RNA Media 17 Dec; VisionIAS (Indian Express summary) 17 & 19 Dec; The Federal 16 Dec; PIB releases 24 Feb 2022 and 6 May 2022; Wikipedia (2026 Kulti coal mine disaster; Chasnala) for orientation only.
+
+## Part 2 as made (24 Dec 2026)
+Re-checked 24 Dec: 36 bodies brought out and ~20 still feared trapped (PTI, 23 Dec); ECL agreed permanent jobs for an eligible dependent of each dead worker (PTI, 23 Dec); committee report not yet out. Script expanded to 970 words / 5:42 (p2_01 update, p2_08, p2_16-19, p2_26, p2_42, p2_51); "fill the inspectors' posts" softened to "put more inspectors underground" (vacancy figure single-sourced).
+| Section | Style | Why | Main real material |
+|---|---|---|---|
+| S5 ch4 two prices | dataviz | two prices for one life must sit on ONE true rupee scale; a waffle shows "more than half" | PMO review still (CC BY 4.0), Coal Minister photo (GODL) pinned, US MSHA miner footage (PD), Asansol police commissionerate (CC BY 4.0), Jharia prints (CC BY 2.0) |
+| S6 ch5 case against us | kino-montage | the opposing case is national power and history: bands/blocks/windows give it full force | coal train (CC0), open-cast/Dhanbad/Jharia/Raniganj photos, Coal Ministry–CIL MoU (GODL), Asansol court (CC BY 4.0), MSHA fire-boss and inspector footage |
+| S7 ch6 fixes + verdict | caption-news | six fixes and the verdict must read sound-off; bookends S1's "61" over the same lamp-in-the-dark film | PMO still, Jharia, Raniganj, MSHA gas-check / miners / inspectors footage |
+Dropped for Commons throttling (HTTP 429 all run): mock-up mine photos, Singareni 1928 archive prints, Rajya Sabha chamber.
+Thumbnail: C "COAL INDIA|MUST OWN IT." (hi "MUST OWN IT.") chosen over A "OUTSOURCED THE RISK.|NOT THE BLAME." and B "SOMEBODY MUST|OWN THIS RISK." — reads instantly at 320x180; background Jharia open pit (CC BY 2.0), subject G. Kishan Reddy official 2025 portrait (GODL-India; the Guwahati ceremony photo was rejected: a smiling event picture beside a disaster headline could mislead).

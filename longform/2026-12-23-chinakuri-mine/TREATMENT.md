@@ -85,3 +85,38 @@ One theme: low strings + soft pulse (≈ 96 BPM), re-coloured: caption-news adds
 
 ## Type
 Shared: Oswald (display), Inter Tight (subtitles/body), IBM Plex Mono (tags), Barlow Condensed (news-package), Source Serif 4 Italic (quotes). English only.
+
+## Part 2 shot list (written 24 Dec 2026, before opening any DEMO.md; line → style → picture, and why)
+Re-check on 24 Dec: PTI (via Deccan Herald / Deccan Chronicle, 23 Dec): 36 bodies brought out, about 20 still feared trapped, ECL agreed a permanent job for an eligible dependent of each dead worker; committee report not yet out. Script updated (p2_01, p2_16-19, p2_51).
+S5 dataviz (chapter 4: two prices) — one cream sheet, ink + red/blue pencil, real photos pinned to it as taped prints; the chart does what footage can't: put two prices for one life on ONE true rupee scale.
+- p2_01 chapter card over the PMO review still (the only real image of the aftermath); pinned note 36 BROUGHT OUT / ~20 STILL FEARED TRAPPED (PTI).
+- p2_02 the sheet; headline "WHAT A FAMILY GETS"; empty ₹ axis 0–1.5 crore; Rajya Sabha chamber print pinned (GODL) — where it was said.
+- p2_03-04 pencil draws PERMANENT ₹1–1.5 cr (range bar, ink) then CONTRACT ₹40 lakh (red) on the same scale.
+- p2_05-06 second pair under it: ₹1.27 cr vs ₹65 lakh (RS answer via The Wire).
+- p2_07 pencil brackets the halves; handwritten "same mine, same gas, same blast" (OPINION).
+- p2_08 real footage: a miner walking a heading with his cap lamp (MSHA 1994, windowed, tagged US file) — two men, one incline.
+- p2_09-10 the ₹99 lakh one-off top-up as a dashed bar; pencil circles it: "why this time?" (OPINION).
+- p2_11 mock-up mine gallery photo (Birla museum, CC BY 3.0, tagged MOCK-UP) for the miner alone underground.
+- p2_12 pencil strikes the dashed bar out: the contract rate alone (OPINION).
+- p2_13 encoding morph: the bars fall into a 10×10 waffle; a 50% line; more than half every year since 2023 (Al Jazeera, Reuters).
+- p2_14 58 marks, all red (unions say all were contract workers, via The Wire).
+- p2_15-16 Asansol photos (Pinakpani, CC BY 4.0, 2025-26): the police commissionerate office, the town — where families waited; tagged FILE.
+- p2_17 the PTI line pinned as a clipping, pencil underline: "permanent employment to an eligible dependent of each deceased worker".
+- p2_18-19 two handwritten rows: by right vs after a sit-in (OPINION), Jharia miners print pinned.
+- p2_20-22 back to the scale: arrow to the cheapest bar: "the rules reward it" (OPINION).
+- p2_23 pull back; the wipe carries the red ₹40 LAKH block into S6.
+S6 kino-montage (chapter 5: the case against us) — the opposing case is about national power and history: bands, blocks and windows give it full force. Real photos stay natural colour; only the 1928 Singareni archive prints are print-graded.
+- p2_24-26 coal train (CC0) window + band INDIA STILL IMPORTS COAL; PIB quote block "TO MINIMIZE THE IMPORT OF THERMAL COAL"; power-station/open-cast photo, THE COAL BEHIND YOUR FAN.
+- p2_27 digits 380 stamped, MILLION TONNES (PIB), Dhanbad mine window.
+- p2_28-29 mine wagon mock-up window, GIVEN UP ON; Raniganj town-and-mine photo, WORK — OR LEAVE HOME.
+- p2_30-33 staircase of state-owned disasters 1975 CHASNALA 375 · 1995 GASLITAND 60+ · 2006 BHATDIH 50 over Singareni 1928 archive windows (tagged: not these mines).
+- p2_34-37 "NATIONALISE EVERYTHING?" / HISTORY SAYS NO; GAS · BAD AIR · NOBODY CHECKING blocks over the fire-boss clip; CAUSE NOT CONFIRMED stamp over the PMO still.
+- p2_38-41 three windows — OWNER (Coal Ministry–CIL MoU photo, GODL), OPERATOR (mock-up mine), REGULATOR (4,278 → 3,565 inspections) — red arrows pointing at each other: A + B + C → nobody.
+- p2_42 Asansol court building photo: the building where the fire exit is someone else's job (OPINION).
+- p2_43-45 ink ground: WHAT WOULD CHANGE MY MIND 1 / 2; the wipe carries "WHAT SHOULD HAPPEN".
+S7 caption-news (chapter 6 + verdict) — six fixes must read sound-off, one huge numbered caption each over real pictures; bookends S1's "61".
+- p2_46 PMO still: 1 · PUBLISH {THE REPORT} · p2_47 Jharia: 2 · NO NEW {HANDOVERS} · p2_48 fire-boss lamp clip: 3 · COAL INDIA {SIGNS} THE GAS CHECK · p2_49 underground gear clip: 4 · GAS READINGS {LIVE} · p2_50-51 miners with lamps clip, Jharia: 5 · {ONE} INSURANCE FLOOR · p2_52 MSHA inspection team clip: 6 · MORE {INSPECTORS} · p2_53 open-cast mines: NO BAN. {A NAME} NEXT TO THE RISK.
+- p2_54-56 silence, then freeze on Jharia: NOT {BAD LUCK} / SOMEBODY HAS TO {OWN IT}.
+- p2_57 the S1 lamp-in-the-dark shot returns, hook number 61 rolls again.
+- p2_58 the question over the PMO still: SHOULD COAL INDIA BE {LEGALLY RESPONSIBLE}? → comments.
+Sound: the same 96 BPM D-minor family from Part 1 (mix.py unchanged), dataviz re-colour = soft plonks and pencil ticks; silences before p2_04 landing, p2_54 verdict.
