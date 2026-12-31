@@ -1,0 +1,394 @@
+[
+ {
+  "id": "p1_01",
+  "text": "On Monday afternoon, a new railway law reached the Rajya Sabha.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_02",
+  "text": "By that evening, the Rajya Sabha had passed it. By voice vote.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_03",
+  "text": "The next night, the Lok Sabha passed it too.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_04",
+  "text": "Now, a lot of this bill is good. Some of it is overdue.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_05",
+  "text": "Throw a stone at a train, and you now face a penalty of three thousand rupees.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_06",
+  "text": "Fine. I have no sympathy there.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_07",
+  "text": "But tucked into the same bill is a power that worries me far more than any stone.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_08",
+  "text": "The government can pick any railway, call it a notified railway, and exempt it from any of the provisions of the Railways Act.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_09",
+  "text": "So here's what I think. Fine the stone-throwers. But Parliament should not have signed a blank cheque in two days.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_10",
+  "text": "That power needs limits written into the law before the first railway is notified.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_11",
+  "text": "Some things, like compensation for passengers and inquiries into accidents, nobody should be able to switch off.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_12",
+  "text": "Let me show you how I got there. Starting with those two days.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_13",
+  "text": "The Railways Act dates from nineteen eighty-nine. It's the rulebook for Indian tracks.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_14",
+  "text": "Who runs a train. Who pays when a passenger is hurt. Who investigates when something goes wrong.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_15",
+  "text": "This amendment's statement of reasons is dated the twenty-fourth of December. Christmas Eve.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_16",
+  "text": "On Monday the twenty-eighth, Railway Minister Ashwini Vaishnaw introduced it in the Rajya Sabha.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_17",
+  "text": "The opposition asked for it to go to a parliamentary committee first. Congress, the DMK and the Left all objected.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_18",
+  "text": "Congress's Jairam Ramesh said: clause three of the bill opens the door for privatisation.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_19",
+  "text": "The Deccan Herald reported the government had given no commitment to send it to a committee.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_20",
+  "text": "The debate went ahead that same evening. Congress walked out. The House passed the bill by voice vote.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_21",
+  "text": "Tuesday, the Lok Sabha. Nearly five hours of debate. Another voice vote, late at night.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_22",
+  "text": "So, introduced on Monday afternoon. Passed by both Houses before Tuesday was over.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_23",
+  "text": "That's faster than most of us get a Tatkal refund.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_24",
+  "text": "Now, speed alone isn't a crime. Parliament passes small, simple bills quickly all the time.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_25",
+  "text": "But this bill isn't small. And to be fair to it, let's start with the part I actually like.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_26",
+  "text": "The minister told Parliament there have been about fifteen thousand cases of stone-pelting on trains in the last four to five years.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_27",
+  "text": "And five hundred and twenty-five attempts to derail trains, by putting things on the tracks.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_28",
+  "text": "The new rule is simple. Throw a stone, or anything else, at a train: a penalty of three thousand rupees.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_29",
+  "text": "Don't pay, and you're taken to court.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_30",
+  "text": "Hurt someone or damage the train, and it's up to a year in jail, a five-thousand-rupee fine, or both. A repeat offence can mean three years.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_31",
+  "text": "Damage a seat or a switch: three thousand rupees. Walk off with the railway's linen: two thousand.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_32",
+  "text": "And the minister had a number for the linen, too. About thirty-five lakh bedsheets, twenty-eight lakh pillowcases and eight lakh blankets, stolen in four years.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_33",
+  "text": "Thirty-five lakh bedsheets. That's not petty theft. That's a textile industry.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_34",
+  "text": "The worst crime, wrecking a train in a way meant to kill, can now be investigated by the National Investigation Agency.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_35",
+  "text": "I think all of this is fair. A stone through a window isn't mischief. It can blind somebody.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_36",
+  "text": "And a small penalty that people actually pay can do more than a big sentence that stays on paper.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_37",
+  "text": "Honestly, if the bill were only this, I'd have voted for it on Monday afternoon.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_38",
+  "text": "But it isn't only this. Clause three is short. Let's read it.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_39",
+  "text": "Clause three adds a new section to the Railways Act. Section two C.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_40",
+  "text": "It says the central government may notify one or more railways, or part thereof.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_41",
+  "text": "And that it may exempt such notified railway from any of the provisions of this Act.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_42",
+  "text": "Any of the provisions. Hold on to those four words.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_43",
+  "text": "The bill also lets the government decide who runs a notified railway. In its words, such person as the central government may notify.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_44",
+  "text": "And for a notified railway, it can name an authority, a board, or any other body as the safety commissioner.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_45",
+  "text": "Now look at what lives inside the Railways Act today.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_46",
+  "text": "Section one twenty-four A. If a passenger is killed or hurt in an untoward incident, the railway pays compensation, whether or not it was at fault.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_47",
+  "text": "Section one fourteen. After a serious passenger train accident, the Commissioner of Railway Safety must hold an inquiry.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_48",
+  "text": "On my reading of the bill, nothing in it stops a future government from switching either of those off for a notified railway.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_49",
+  "text": "I'm not saying this government will. I'm saying the law no longer says it can't.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_50",
+  "text": "Here's what the government says it's for. The bill calls this framework generic and technology agnostic. It's meant for high-speed rail, and for things like maglev and hyperloop.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_51",
+  "text": "The minister told Parliament there was no question of privatising the railways. The bullet train company, he said, belongs to the Centre, Maharashtra and Gujarat.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_52",
+  "text": "I believe him about the bullet train. My problem is that the law isn't about this bullet train.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_53",
+  "text": "It says any railway, or part of one. Any person to run it. Any provision switched off.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_54",
+  "text": "It's like giving your building's watchman a master key, and promising he'll only use it for the new lift.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_55",
+  "text": "Maybe he will. But the next watchman gets the same key.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ },
+ {
+  "id": "p1_56",
+  "text": "So why did nobody in Parliament get the time to fix this? That's the bigger story. And it's not really about trains.",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lang": "en-us"
+ }
+]

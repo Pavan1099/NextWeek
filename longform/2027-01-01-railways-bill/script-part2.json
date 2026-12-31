@@ -1,0 +1,304 @@
+{
+ "part": 2,
+ "lead": 0.6,
+ "voice": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 1.05
+ },
+ "lines": [
+  {
+   "id": "p2_01",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "Parliament has a place where bills are meant to be read slowly. Its committees.",
+   "sub": "Parliament has a place where bills are meant to be read slowly. Its committees.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 4,
+    "title": "Parliament has stopped reading its laws"
+   }
+  },
+  {
+   "id": "p2_02",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "MPs from every party sit together, call in experts, and go through a bill clause by clause. No cameras, no walkouts.",
+   "sub": "MPs from every party sit together, call in experts, and go through a bill clause by clause. No cameras, no walkouts.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_03",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "Between two thousand four and two thousand fourteen, the fourteenth and fifteenth Lok Sabhas sent sixty and seventy-one percent of bills to committees.",
+   "sub": "Between 2004 and 2014, the 14th and 15th Lok Sabhas sent 60% and 71% of bills to committees.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_04",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "The sixteenth Lok Sabha: about a quarter. The seventeenth: sixteen percent.",
+   "sub": "The 16th Lok Sabha: about a quarter. The 17th: 16%.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_05",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "This Lok Sabha, up to this monsoon: twenty-two percent.",
+   "sub": "This Lok Sabha, up to the 2026 Monsoon Session: 22%.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_06",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "And more than half the bills in this Lok Sabha were passed in the same session they were introduced.",
+   "sub": "And more than half the bills in this Lok Sabha were passed in the same session they were introduced.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_07",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "In the monsoon session, nine bills passed the Lok Sabha with no MP speaking except the minister.",
+   "sub": "In the 2026 Monsoon Session, 9 bills passed the Lok Sabha with no MP speaking except the minister.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_08",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "Now, I want to be fair here. The decline began under this government, but committees aren't a gift any government enjoys giving.",
+   "sub": "Now, I want to be fair here. The decline began under this government, but committees aren't a gift any government enjoys giving.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_09",
+   "sec": "S5",
+   "kind": "fact",
+   "tts": "And this year, some bills did go to committees. The foreign contribution amendment went to a joint committee in August.",
+   "sub": "And this year, some bills did go to committees. The foreign contribution amendment went to a joint committee in August.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_10",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "So it can be done. The question is who decides which bills deserve it.",
+   "sub": "So it can be done. The question is who decides which bills deserve it.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_11",
+   "sec": "S5",
+   "kind": "opinion",
+   "tts": "Right now, the answer is the government of the day. And a government will always think its own bill is simple.",
+   "sub": "Right now, the answer is the government of the day. And a government will always think its own bill is simple.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_12",
+   "sec": "S5",
+   "kind": "bridge",
+   "tts": "But let me give the other side its best shot. Because there is a serious case for moving fast.",
+   "sub": "But let me give the other side its best shot. Because there is a serious case for moving fast.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_13",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Here's how the bill's supporters would put it, and they're not wrong about much.",
+   "sub": "Here's how the bill's supporters would put it, and they're not wrong about much.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 5,
+    "title": "The case against us: a bullet train cannot wait"
+   }
+  },
+  {
+   "id": "p2_14",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "India's first high-speed line, Mumbai to Ahmedabad, is five hundred and eight kilometres long, built for three hundred and fifty kilometres an hour.",
+   "sub": "India's first high-speed line, Mumbai to Ahmedabad, is 508 km long, built for 350 km/h.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_15",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "The bill itself says that corridor is getting ready to run commercially.",
+   "sub": "The bill itself says that corridor is getting ready to run commercially.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_16",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "The minister says seven more high-speed corridors, about four thousand kilometres, were announced in the Budget.",
+   "sub": "The minister says 7 more high-speed corridors, about 4,000 km, were announced in the Budget.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_17",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "And a law written in nineteen eighty-nine, for diesel engines and paper tickets, wasn't built for any of that.",
+   "sub": "And a law written in 1989, for diesel engines and paper tickets, wasn't built for any of that.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_18",
+   "sec": "S6",
+   "kind": "fact",
+   "tts": "The government's answer to the committee demand: every rule made under this law will be laid before Parliament. And the standing committees can still ask questions.",
+   "sub": "The government's answer to the committee demand: every rule made under this law will be laid before Parliament. And the standing committees can still ask questions.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_19",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Their case, in one line: you don't send a bullet train to a committee and wait a year.",
+   "sub": "Their case, in one line: you don't send a bullet train to a committee and wait a year.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_20",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Here's what I concede. The old Act doesn't fit a bullet train. A new framework was needed. And the minister may well be right that this is about technology, not a sale.",
+   "sub": "Here's what I concede. The old Act doesn't fit a bullet train. A new framework was needed. And the minister may well be right that this is about technology, not a sale.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_21",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "Here's my problem. Laying rules before Parliament isn't the same as Parliament reading them.",
+   "sub": "Here's my problem. Laying rules before Parliament isn't the same as Parliament reading them.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_22",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "And the fix I'm asking for doesn't take a year. It takes one list. The sections nobody can switch off.",
+   "sub": "And the fix I'm asking for doesn't take a year. It takes one list. The sections nobody can switch off.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_23",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "A committee could write that in a week. The bullet train would not have noticed.",
+   "sub": "A committee could write that in a week. The bullet train would not have noticed.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_24",
+   "sec": "S6",
+   "kind": "opinion",
+   "tts": "What would change my mind? If the first notification and its rules arrive with those protections already in them, and Parliament gets to debate them. I'd happily say I was too worried.",
+   "sub": "What would change my mind? If the first notification and its rules arrive with those protections already in them, and Parliament gets to debate them. I'd happily say I was too worried.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_25",
+   "sec": "S6",
+   "kind": "bridge",
+   "tts": "So what should happen now? The good news is it isn't too late.",
+   "sub": "So what should happen now? The good news is it isn't too late.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_26",
+   "sec": "S7",
+   "kind": "fact",
+   "tts": "The bill still needs the President's assent, and the new rules start only on a date the government notifies.",
+   "sub": "The bill still needs the President's assent, and the new rules start only on a date the government notifies.",
+   "gap": 0.3,
+   "chapter": {
+    "n": 6,
+    "title": "Fence the cheque before anyone cashes it"
+   }
+  },
+  {
+   "id": "p2_27",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "So, three things. First, before any railway is notified, send the draft rules to the Standing Committee on Railways.",
+   "sub": "So, three things. First, before any railway is notified, send the draft rules to the Standing Committee on Railways.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_28",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Second, in the next session, amend section two C with a short list of protections no notification can touch.",
+   "sub": "Second, in the next session, amend Section 2C with a short list of protections no notification can touch.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_29",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Compensation for passengers. Accident inquiries. The stone-pelting penalties themselves.",
+   "sub": "Compensation for passengers. Accident inquiries. The stone-pelting penalties themselves.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_30",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Third, every notification should say, in plain words, which sections it switches off and why. And Parliament should debate it.",
+   "sub": "Third, every notification should say, in plain words, which sections it switches off and why. And Parliament should debate it.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_31",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "None of that slows a single train. All of it protects the passenger who'll be sitting on one.",
+   "sub": "None of that slows a single train. All of it protects the passenger who'll be sitting on one.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_32",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "So here's where I land. The stone-throwers got what they deserved. A fine they'll actually feel.",
+   "sub": "So here's where I land. The stone-throwers got what they deserved. A fine they'll actually feel.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_33",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Parliament gave away something it shouldn't have. A power with no fence around it, in less than two days, without reading it in a committee.",
+   "sub": "Parliament gave away something it shouldn't have. A power with no fence around it, in less than two days, without reading it in a committee.",
+   "gap": 0.3
+  },
+  {
+   "id": "p2_34",
+   "sec": "S7",
+   "kind": "opinion",
+   "tts": "Fine the stone-throwers. Fence the blank cheque.",
+   "sub": "Fine the stone-throwers. Fence the blank cheque.",
+   "gap": 0.6
+  },
+  {
+   "id": "p2_35",
+   "sec": "S7",
+   "kind": "bridge",
+   "tts": "Now, I'd like to hear from people who disagree. Should Parliament be allowed to pass a bill like this in two days without a committee? And if not, where would you draw the line? Tell me in the comments.",
+   "sub": "Now, I'd like to hear from people who disagree. Should Parliament be allowed to pass a bill like this in two days without a committee? And if not, where would you draw the line? Tell me in the comments.",
+   "gap": 0.3
+  }
+ ]
+}
