@@ -75,3 +75,75 @@ S4 (visual-investigation, natural-colour sources; dark ground only around docume
 
 ## Subtitle and title design
 Shared common.js: InterTight 600 34 px on a deep-purple strip at y 972, numbers in yellow; source tags purple PlexMono; footage tags dark with pink edge, top-left; logo bug top-right; chapter card purple gradient with logo, yellow CHAPTER label, pink underline; title card per BRAND.md.
+
+---
+# TREATMENT — Part 2 (written 2 Jan 2027, before opening any DEMO.md or demo code)
+
+## Three candidate structures for Part 2
+1. **The document answers the question** (chosen): Part 1 ended "why did nobody get the time to fix this?". Part 2 opens on a real 1961 Lok Sabha Select Committee report on an *Indian Railways (Amendment) Bill* (public domain, Parliament Digital Library) — the answer to "what reading a railway bill used to look like" — then the same sheet of paper pulls back and becomes the first mark of PRS's committee-referral chart. Then the best case against us in full force, our concession and answer, and the three fixes and verdict over the trains of Part 1's opening.
+2. *Countdown to notification*: build Part 2 round the empty date on which the first railway is notified. Rejected: no date exists; a countdown to nothing invents urgency.
+3. *Debate format*: alternate "their case / our case" line by line. Rejected: it turns into on-one-hand/on-the-other; we want their case whole, then our answer.
+
+## Logline and arc (Part 2)
+Sixty-five years ago a railway bill went to a committee that read it clause by clause and changed the compensation clause; this one got two days. Setup: the 1961 report. Turn: the chart falls from 71% to 16%. Counter-turn: the bullet-train case, given its best shot. Ending: the President has signed; nothing is notified yet; three fixes; verdict echoing Part 1's opening over the same Rajdhani arrival.
+
+## Section styles (Part 2)
+| Section | Style | Why | Main real material |
+|---|---|---|---|
+| S5 Ch4 Parliament stopped reading | dataviz | one idea: the share of bills read by committees over five Lok Sabhas, on one true scale; opening "the object before the axis": the 1961 report page pinned to the sheet is the first mark | 1961 Select Committee report scans (Lok Sabha Secretariat, public domain, archive.org/eparlib), Parliament House at the start of this Winter Session 21 Dec 2026 (PMO, GODL), Lok Sabha / Rajya Sabha chambers (GODL), PRS data |
+| S6 Ch5 the case against us | kino-montage | the supporters' case is speed, scale, machines and national ambition: slammed numbers on a red −18° band over windows of trains, maglev and construction | Shanghai maglev ride (archive.org, CC BY 2.5, 960×540, windowed ≤1.5×), Vande Bharat/Chenab (PMO, GODL), freight/coach footage (CC0/CC BY), minister (GODL), high-speed-rail photos if Commons yields any licensed ones |
+| S7 Ch6 fixes + verdict | caption-news | three fixes and the verdict must read with the sound off; bookends S1 (same Rajdhani arrival, same claim grammar) | Ludhiana Rajdhani, Gwalior narrow gauge, Mumbai local, Dum Dum (CC0/CC BY), Parliament (GODL) |
+Adaptation (brief wins): real footage and photos stay in NATURAL COLOUR in kino-montage windows; only the 1961 scans get the print/grey treatment (they are documents). Dataviz's cream sheet holds real photos as pinned prints. The common layer is unchanged: subtitles strip, tags, logo bug, chapter card, purple push-through wipe carrying one object: S5→S6 the "3 MONTHS" block, S6→S7 the "2C" tag.
+
+## Shot list (Part 2) — line → picture → why
+S5 (dataviz; camera over one cream sheet; red–blue pencil)
+- p2_01 chapter 4 card over **ws_2026** (Parliament House, 21 Dec 2026, start of this Winter Session, GODL) full frame — the institution, this session.
+- p2_02 **ls_chamber** (Lok Sabha chamber, GODL), slow push — where the reading should happen.
+- p2_03 cut to the cream sheet: **r1961 cover** pinned as a print left; pencil writes "1961" on a time axis; tag DOCUMENT · LOK SABHA SECRETARIAT · AUG 1961 · PUBLIC DOMAIN.
+- p2_04 camera to **r1961 p.5**, red pencil underlines para 2 (Deputy Minister of Railways moved the reference; adopted the same day).
+- p2_05 same page, pencil rings "6 sittings", "Nine memoranda", "heard evidence"; handwritten notes pinned: 6 · 9 · evidence.
+- p2_06 underline para 7 "clause by clause".
+- p2_07 **r1961 p.6** para 11(ii), red underline "compensation … should be treated as claim for compensation"; note "changed it".
+- p2_08 back to p.5 para 10 (Hindi phrase omitted as redundant), blue ring — the joke sits on the real sentence.
+- p2_09 pencil draws a dated strip 2 May → 5 May → 11–13 Jul → 7 Aug 1961, "≈ 3 months"; **ghum** (Darjeeling station) clip as a small pinned print: trains kept running.
+- p2_10 pull back: the report shrinks to the first dot of a chart sheet — the pattern arrives.
+- p2_11 y axis grows ("% of bills sent to committees"), bars 14th 60, 15th 71 drawn in pencil; SOURCE · PRS 2019.
+- p2_12 16th drawn as a range 26–28 (two PRS figures, honestly shown); 17th 16 in red lead; SOURCE · PRS.
+- p2_13 18th 22 dashed "so far (to Monsoon 2026)"; SOURCE · PRS MONSOON 2026.
+- p2_14 morph: a unit chart of 64 squares, 34 filled, "passed in the session introduced"; SOURCE · PTI, 22 AUG 2026.
+- p2_15 nine dots "only the minister spoke"; SOURCE · PRS.
+- p2_16–17 **r1961 p.5** reappears as a pinned print beside an empty dashed frame "2026 · NO REPORT" (the empty next cell) — opinion tag.
+- p2_18–19 blue note on the 18th bar: "FCRA amendment → joint committee, Aug 2026"; **rs_chamber** pinned print.
+- p2_20–21 handwritten "WHO DECIDES? → the government of the day".
+- p2_22 red X dot "Railways (Amendment) Bill 2026: 0 committees" at the right edge.
+- p2_23 hold on the 1961 dot vs the 2026 X, pull back — the answer to Part 1's question; wipe carries "3 MONTHS".
+S6 (kino-montage; paper ground, ink, one red; −18° bands; natural-colour windows)
+- p2_24–25 chapter 5 card over **maglev** window (speed); band "THEIR BEST CASE".
+- p2_26 digits 508 KM stamp red, then 350 KM/H block; window **vb_katra**/**chenab** (India's new lines; tagged as Vande Bharat/Chenab, not the bullet train).
+- p2_27 typeset transcription of the Statement of Objects line "The first high speed railway corridor is getting ready to be commercially operated" with a red marker bar (labelled TRANSCRIPTION).
+- p2_28 counter 7 CORRIDORS · ≈4,000 KM over **ddj**/**suryanagari** window strips.
+- p2_29 **maglev** window full width of the band, block "MAGLEV" / "HYPERLOOP" (hyperloop: type only — no footage exists we can use).
+- p2_30 block "1989" on ink; **dumdum** diesel/electric freight window.
+- p2_31 **vaishnaw_cab** window + three blocks CENTRE · MAHARASHTRA · GUJARAT.
+- p2_32 **ls_chamber** window + block "MONTHS" (the cost of delay).
+- p2_33 band "EVERY RULE LAID BEFORE PARLIAMENT".
+- p2_34 **rs_chamber** / **parl** windows, counter ≈5 HRS, block "MAJORITY: YES".
+- p2_35 long red band with the one-line case over **maglev**.
+- p2_36–37 OPINION tag; ink blocks "OLD ACT DOESN'T FIT ✓" "NEW FRAMEWORK NEEDED ✓".
+- p2_38 A + B: "ON THE TABLE" (chamber) ≠ "DEBATED" — red ≠.
+- p2_39 red block "ONE LIST".
+- p2_40 staircase: 1961 · 3 MONTHS → 2026 · < 2 DAYS → OUR ASK · 3 WEEKS.
+- p2_41 maglev window passes; silence beat before it.
+- p2_42–43 band "WHAT WOULD CHANGE MY MIND", **parl** window.
+S7 (caption-news; full-bleed natural-colour footage, claims with one yellow keyword)
+- p2_44 chapter 6 over **lud_arr** (bookend of Part 1's first shot).
+- p2_45 **parl** + claim "SIGNED. {AN ACT.}"; SOURCE · TRIBUNE · SHAFAQNA, 1 JAN 2027.
+- p2_46 **gwalior** + claim "NOTIFIED RAILWAYS: {NONE YET}"; SOURCE · NO NOTIFICATION REPORTED, 2 JAN 2027.
+- p2_47–50 lit grid 1 / 2 / 3 (rules → committee · a list in 2C · say what's switched off) with **tvm**, **ml_a**, **aurangabad**; p2_49 claims over **crowded**/**ml_b** coaches.
+- p2_51 **ls_chamber** + claim "OPPOSITION: {TABLE IT}".
+- p2_52 **ml_a** commuters — the passenger.
+- p2_53–55 **ddj** then **lud_arr**: verdict claims, last one "FINE THE STONE-THROWERS. {FENCE THE BLANK CHEQUE.}"
+- p2_56–57 **aurangabad** footbridge; claim "2 DAYS · NO COMMITTEE: {OK?}" and "TELL ME IN THE COMMENTS".
+
+## Cue map / sound (Part 2)
+Same 96 BPM, D minor family. S5: soft plonk notes (pitch = bar value) on each bar landing, paper/pencil foley, pad; true silence before p2_12 (the fall). S6: the machine ostinato (kino branch of mix.py), slams on blocks; silence beat before p2_41. S7: caption-news pluck/kit pulse; silence before p2_55; Ludhiana arrival's own sound under p2_53–55 (CC BY 3.0).

@@ -58,3 +58,10 @@ Subject: Railway Minister Ashwini Vaishnaw (GODL-India official photo) — the m
 
 ## Sources (outlet + date) — see FACTS.md for wording
 PRS Legislative Research (bill text as introduced; Bill Track, updated 31 Dec 2026; Vital Stats 17th LS, Monsoon 2026; 2019 article); Deccan Herald 28 Dec; DD News 28 Dec; The Quint 29 Dec; PTI via Varthabharati and Awaz the Voice 30 Dec; BW Businessworld 30 Dec; Angel One 30 Dec; NewsBytes 30 Dec; Particle 30 Dec; Times Indian 29 Dec; Outlook live 30 Dec; Business Standard/ThePrint (PTI) 22 Aug 2026; Railways Act 1989 ss. 114, 124A (bare act).
+
+## Part 2 run (2 Jan 2027)
+- Re-checked: President's assent reported 1 Jan 2027 (Tribune, Shafaqna); no notified railway or rules reported. Script updated (p2_45-46).
+- Added the 1961 Select Committee report on the Indian Railways (Amendment) Bill (public domain, Parliament Digital Library) as the opening evidence of Ch4.
+- Styles used: S5 dataviz, S6 kino-montage, S7 caption-news (as planned). Whole video: caption-news, news-package, visual-investigation, dataviz, kino-montage (5).
+- Thumbnail: rendered A/B/C; chose **A "FENCE THE|BLANK CHEQUE."** (reads instantly at phone size; B's longer line is smaller; C repeats the title's rhythm). Subject: vaishnaw_rb (GODL-India, 2024, eyes open, namaste; vaishnaw_media rejected because another politician's poster is behind him). Background: Rajdhani arriving at Ludhiana, source frame at 172 s (Sohan Lal Saini, CC BY 3.0).
+- Title: "Fine the Stone-Throwers. Don't Sign a Blank Cheque." (51 chars)

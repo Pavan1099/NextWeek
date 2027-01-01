@@ -1,0 +1,1376 @@
+{
+ "dur": 318.058,
+ "title": null,
+ "sections": [
+  {
+   "id": "S5",
+   "style": "dataviz",
+   "t0": 0.0,
+   "t1": 121.734
+  },
+  {
+   "id": "S6",
+   "style": "kino-montage",
+   "t0": 121.734,
+   "t1": 233.87
+  },
+  {
+   "id": "S7",
+   "style": "caption-news",
+   "t0": 233.87,
+   "t1": 318.058
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "wav": "p2_01",
+   "off": 0.0,
+   "dur": 3.787,
+   "t0": 0.6,
+   "t1": 4.387,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Parliament does have a place where bills get read slowly. Its committees.",
+   "chunks": [
+    {
+     "t0": 0.6,
+     "t1": 4.387,
+     "text": "Parliament does have a place where bills get read slowly. Its committees."
+    }
+   ],
+   "gap": 0.3,
+   "chapter": {
+    "n": 4,
+    "title": "Parliament has stopped reading its laws"
+   }
+  },
+  {
+   "id": "p2_02",
+   "wav": "p2_02",
+   "off": 0.0,
+   "dur": 3.806,
+   "t0": 4.687,
+   "t1": 8.493,
+   "sec": "S5",
+   "kind": "bridge",
+   "sub": "So I went looking for an old example. And I found one about trains.",
+   "chunks": [
+    {
+     "t0": 4.687,
+     "t1": 6.821,
+     "text": "So I went looking for an old example."
+    },
+    {
+     "t0": 6.821,
+     "t1": 8.493,
+     "text": "And I found one about trains."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_03",
+   "wav": "p2_03",
+   "off": 0.0,
+   "dur": 5.727,
+   "t0": 8.793,
+   "t1": 14.52,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "In May 1961, an Indian Railways (Amendment) Bill was introduced in the Lok Sabha.",
+   "chunks": [
+    {
+     "t0": 8.793,
+     "t1": 13.303,
+     "text": "In May 1961, an Indian Railways (Amendment) Bill was introduced"
+    },
+    {
+     "t0": 13.303,
+     "t1": 14.52,
+     "text": "in the Lok Sabha."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_04",
+   "wav": "p2_04",
+   "off": 0.0,
+   "dur": 7.538,
+   "t0": 14.82,
+   "t1": 22.358,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Three days later, the government's own deputy railway minister moved to send it to a select committee. The House agreed the same day.",
+   "chunks": [
+    {
+     "t0": 14.82,
+     "t1": 18.388,
+     "text": "Three days later, the government's own deputy railway minister"
+    },
+    {
+     "t0": 18.388,
+     "t1": 20.632,
+     "text": "moved to send it to a select committee."
+    },
+    {
+     "t0": 20.632,
+     "t1": 22.358,
+     "text": "The House agreed the same day."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_05",
+   "wav": "p2_05",
+   "off": 0.0,
+   "dur": 4.982,
+   "t0": 22.658,
+   "t1": 27.64,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "That committee held six sittings. It received nine written submissions. It heard evidence.",
+   "chunks": [
+    {
+     "t0": 22.658,
+     "t1": 24.526,
+     "text": "That committee held six sittings."
+    },
+    {
+     "t0": 24.526,
+     "t1": 26.621,
+     "text": "It received nine written submissions."
+    },
+    {
+     "t0": 26.621,
+     "t1": 27.64,
+     "text": "It heard evidence."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_06",
+   "wav": "p2_06",
+   "off": 0.0,
+   "dur": 1.999,
+   "t0": 27.94,
+   "t1": 29.939,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "And it went through the bill clause by clause.",
+   "chunks": [
+    {
+     "t0": 27.94,
+     "t1": 29.939,
+     "text": "And it went through the bill clause by clause."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_07",
+   "wav": "p2_07",
+   "off": 0.0,
+   "dur": 7.066,
+   "t0": 30.239,
+   "t1": 37.305,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "It even changed the part about compensation, so that any letter a claimant sent to the railway in time would count as a claim.",
+   "chunks": [
+    {
+     "t0": 30.239,
+     "t1": 33.8,
+     "text": "It even changed the part about compensation, so that any letter"
+    },
+    {
+     "t0": 33.8,
+     "t1": 37.305,
+     "text": "a claimant sent to the railway in time would count as a claim."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_08",
+   "wav": "p2_08",
+   "off": 0.0,
+   "dur": 5.087,
+   "t0": 37.605,
+   "t1": 42.692,
+   "sec": "S5",
+   "kind": "joke",
+   "sub": "It also deleted a phrase about Hindi for being redundant. That's how closely they read.",
+   "chunks": [
+    {
+     "t0": 37.605,
+     "t1": 40.977,
+     "text": "It also deleted a phrase about Hindi for being redundant."
+    },
+    {
+     "t0": 40.977,
+     "t1": 42.692,
+     "text": "That's how closely they read."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_09",
+   "wav": "p2_09",
+   "off": 0.0,
+   "dur": 3.367,
+   "t0": 42.992,
+   "t1": 46.359,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Start to finish, about three months. And the trains kept running.",
+   "chunks": [
+    {
+     "t0": 42.992,
+     "t1": 44.886,
+     "text": "Start to finish, about three months."
+    },
+    {
+     "t0": 44.886,
+     "t1": 46.359,
+     "text": "And the trains kept running."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_10",
+   "wav": "p2_10",
+   "off": 0.0,
+   "dur": 2.409,
+   "t0": 46.959,
+   "t1": 49.368,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "That used to be normal. Here's what happened to it.",
+   "chunks": [
+    {
+     "t0": 46.959,
+     "t1": 49.368,
+     "text": "That used to be normal. Here's what happened to it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_11",
+   "wav": "p2_11",
+   "off": 0.0,
+   "dur": 8.692,
+   "t0": 49.668,
+   "t1": 58.36,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "Between 2004 and 2014, the 14th and 15th Lok Sabhas sent 60% and 71% of bills to committees.",
+   "chunks": [
+    {
+     "t0": 49.668,
+     "t1": 55.781,
+     "text": "Between 2004 and 2014, the 14th and 15th Lok Sabhas sent 60% and"
+    },
+    {
+     "t0": 55.781,
+     "t1": 58.36,
+     "text": "71% of bills to committees."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_12",
+   "wav": "p2_12",
+   "off": 0.0,
+   "dur": 4.552,
+   "t0": 58.66,
+   "t1": 63.212,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "The 16th Lok Sabha: about a quarter. The 17th: 16%.",
+   "chunks": [
+    {
+     "t0": 58.66,
+     "t1": 63.212,
+     "text": "The 16th Lok Sabha: about a quarter. The 17th: 16%."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_13",
+   "wav": "p2_13",
+   "off": 0.0,
+   "dur": 3.214,
+   "t0": 63.512,
+   "t1": 66.726,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "This Lok Sabha, up to the 2026 Monsoon Session: 22%.",
+   "chunks": [
+    {
+     "t0": 63.512,
+     "t1": 66.726,
+     "text": "This Lok Sabha, up to the 2026 Monsoon Session: 22%."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_14",
+   "wav": "p2_14",
+   "off": 0.0,
+   "dur": 3.871,
+   "t0": 67.026,
+   "t1": 70.897,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "More than half its bills were passed in the same session they were introduced.",
+   "chunks": [
+    {
+     "t0": 67.026,
+     "t1": 70.897,
+     "text": "More than half its bills were passed in the same session they were introduced."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_15",
+   "wav": "p2_15",
+   "off": 0.0,
+   "dur": 5.843,
+   "t0": 71.197,
+   "t1": 77.04,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "And in the 2026 Monsoon Session, 9 bills passed the Lok Sabha with no MP speaking except the minister.",
+   "chunks": [
+    {
+     "t0": 71.197,
+     "t1": 74.726,
+     "text": "And in the 2026 Monsoon Session, 9 bills passed the Lok Sabha"
+    },
+    {
+     "t0": 74.726,
+     "t1": 77.04,
+     "text": "with no MP speaking except the minister."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_16",
+   "wav": "p2_16",
+   "off": 0.0,
+   "dur": 7.304,
+   "t0": 77.64,
+   "t1": 84.944,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "And that matters later. When a judge or a lawyer asks what Parliament meant by a clause, the committee report is where they look.",
+   "chunks": [
+    {
+     "t0": 77.64,
+     "t1": 80.95,
+     "text": "And that matters later. When a judge or a lawyer asks what"
+    },
+    {
+     "t0": 80.95,
+     "t1": 84.944,
+     "text": "Parliament meant by a clause, the committee report is where they look."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_17",
+   "wav": "p2_17",
+   "off": 0.0,
+   "dur": 3.08,
+   "t0": 85.244,
+   "t1": 88.324,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Think of it as the law's working notes. This law has none.",
+   "chunks": [
+    {
+     "t0": 85.244,
+     "t1": 87.351,
+     "text": "Think of it as the law's working notes."
+    },
+    {
+     "t0": 87.351,
+     "t1": 88.324,
+     "text": "This law has none."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_18",
+   "wav": "p2_18",
+   "off": 0.0,
+   "dur": 4.433,
+   "t0": 88.924,
+   "t1": 93.357,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Now, I want to be fair. Committees aren't a gift any government enjoys giving.",
+   "chunks": [
+    {
+     "t0": 88.924,
+     "t1": 93.357,
+     "text": "Now, I want to be fair. Committees aren't a gift any government enjoys giving."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_19",
+   "wav": "p2_19",
+   "off": 0.0,
+   "dur": 5.858,
+   "t0": 93.657,
+   "t1": 99.515,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "And this year, some bills did go. The foreign contribution amendment went to a joint committee in August.",
+   "chunks": [
+    {
+     "t0": 93.657,
+     "t1": 95.516,
+     "text": "And this year, some bills did go."
+    },
+    {
+     "t0": 95.516,
+     "t1": 99.515,
+     "text": "The foreign contribution amendment went to a joint committee in August."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_20",
+   "wav": "p2_20",
+   "off": 0.0,
+   "dur": 4.016,
+   "t0": 99.815,
+   "t1": 103.831,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "So it can still be done. The question is who decides which bills deserve it.",
+   "chunks": [
+    {
+     "t0": 99.815,
+     "t1": 103.831,
+     "text": "So it can still be done. The question is who decides which bills deserve it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_21",
+   "wav": "p2_21",
+   "off": 0.0,
+   "dur": 4.832,
+   "t0": 104.131,
+   "t1": 108.963,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "Right now, that's the government of the day. And every government thinks its own bill is simple.",
+   "chunks": [
+    {
+     "t0": 104.131,
+     "t1": 106.369,
+     "text": "Right now, that's the government of the day."
+    },
+    {
+     "t0": 106.369,
+     "t1": 108.963,
+     "text": "And every government thinks its own bill is simple."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_22",
+   "wav": "p2_22",
+   "off": 0.0,
+   "dur": 5.358,
+   "t0": 109.263,
+   "t1": 114.621,
+   "sec": "S5",
+   "kind": "fact",
+   "sub": "The railways bill got no committee at all. Not for the stone-pelting half. Not for Clause 3.",
+   "chunks": [
+    {
+     "t0": 109.263,
+     "t1": 111.736,
+     "text": "The railways bill got no committee at all."
+    },
+    {
+     "t0": 111.736,
+     "t1": 114.621,
+     "text": "Not for the stone-pelting half. Not for Clause 3."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_23",
+   "wav": "p2_23",
+   "off": 0.0,
+   "dur": 6.563,
+   "t0": 114.921,
+   "t1": 121.484,
+   "sec": "S5",
+   "kind": "opinion",
+   "sub": "So that's my answer from the end of Part 1. Nobody had time to fix Clause 3, because nobody was given any.",
+   "chunks": [
+    {
+     "t0": 114.921,
+     "t1": 117.609,
+     "text": "So that's my answer from the end of Part 1."
+    },
+    {
+     "t0": 117.609,
+     "t1": 121.484,
+     "text": "Nobody had time to fix Clause 3, because nobody was given any."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_24",
+   "wav": "p2_24",
+   "off": 0.0,
+   "dur": 4.898,
+   "t0": 122.084,
+   "t1": 126.982,
+   "sec": "S6",
+   "kind": "bridge",
+   "sub": "But let me give the other side its best shot. Because there's a serious case for moving fast.",
+   "chunks": [
+    {
+     "t0": 122.084,
+     "t1": 124.48,
+     "text": "But let me give the other side its best shot."
+    },
+    {
+     "t0": 124.48,
+     "t1": 126.982,
+     "text": "Because there's a serious case for moving fast."
+    }
+   ],
+   "gap": 0.3,
+   "chapter": {
+    "n": 5,
+    "title": "The case against us: a bullet train cannot wait"
+   }
+  },
+  {
+   "id": "p2_25",
+   "wav": "p2_25",
+   "off": 0.0,
+   "dur": 3.553,
+   "t0": 127.282,
+   "t1": 130.835,
+   "sec": "S6",
+   "kind": "bridge",
+   "sub": "Here's how the bill's supporters would put it. And they're not wrong about much.",
+   "chunks": [
+    {
+     "t0": 127.282,
+     "t1": 129.351,
+     "text": "Here's how the bill's supporters would put it."
+    },
+    {
+     "t0": 129.351,
+     "t1": 130.835,
+     "text": "And they're not wrong about much."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_26",
+   "wav": "p2_26",
+   "off": 0.0,
+   "dur": 8.819,
+   "t0": 131.135,
+   "t1": 139.954,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "India's first high-speed line, Mumbai to Ahmedabad, is 508 km long, built for 350 km/h.",
+   "chunks": [
+    {
+     "t0": 131.135,
+     "t1": 137.39,
+     "text": "India's first high-speed line, Mumbai to Ahmedabad, is 508 km"
+    },
+    {
+     "t0": 137.39,
+     "t1": 139.954,
+     "text": "long, built for 350 km/h."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_27",
+   "wav": "p2_27",
+   "off": 0.0,
+   "dur": 3.632,
+   "t0": 140.254,
+   "t1": 143.886,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "The bill itself says that corridor is getting ready to run commercially.",
+   "chunks": [
+    {
+     "t0": 140.254,
+     "t1": 143.886,
+     "text": "The bill itself says that corridor is getting ready to run commercially."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_28",
+   "wav": "p2_28",
+   "off": 0.0,
+   "dur": 6.096,
+   "t0": 144.186,
+   "t1": 150.282,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "The minister says 7 more high-speed corridors, about 4,000 km, were announced in the Budget.",
+   "chunks": [
+    {
+     "t0": 144.186,
+     "t1": 148.339,
+     "text": "The minister says 7 more high-speed corridors, about 4,000 km,"
+    },
+    {
+     "t0": 148.339,
+     "t1": 150.282,
+     "text": "were announced in the Budget."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_29",
+   "wav": "p2_29",
+   "off": 0.0,
+   "dur": 3.441,
+   "t0": 150.582,
+   "t1": 154.023,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "And the bill names what comes after that. Maglev. Hyperloop.",
+   "chunks": [
+    {
+     "t0": 150.582,
+     "t1": 152.973,
+     "text": "And the bill names what comes after that."
+    },
+    {
+     "t0": 152.973,
+     "t1": 154.023,
+     "text": "Maglev. Hyperloop."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_30",
+   "wav": "p2_30",
+   "off": 0.0,
+   "dur": 5.781,
+   "t0": 154.323,
+   "t1": 160.104,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "A law written in 1989, for diesel engines and paper tickets, wasn't built for any of it.",
+   "chunks": [
+    {
+     "t0": 154.323,
+     "t1": 158.31,
+     "text": "A law written in 1989, for diesel engines and paper tickets,"
+    },
+    {
+     "t0": 158.31,
+     "t1": 160.104,
+     "text": "wasn't built for any of it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_31",
+   "wav": "p2_31",
+   "off": 0.0,
+   "dur": 6.825,
+   "t0": 160.404,
+   "t1": 167.229,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "The company building the bullet train is a government company. The Centre, Maharashtra and Gujarat. Not a private owner.",
+   "chunks": [
+    {
+     "t0": 160.404,
+     "t1": 163.99,
+     "text": "The company building the bullet train is a government company."
+    },
+    {
+     "t0": 163.99,
+     "t1": 166.072,
+     "text": "The Centre, Maharashtra and Gujarat."
+    },
+    {
+     "t0": 166.072,
+     "t1": 167.229,
+     "text": "Not a private owner."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_32",
+   "wav": "p2_32",
+   "off": 0.0,
+   "dur": 4.795,
+   "t0": 167.529,
+   "t1": 172.324,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "And committees aren't free. A bill can sit with one for months, while the project waits.",
+   "chunks": [
+    {
+     "t0": 167.529,
+     "t1": 171.001,
+     "text": "And committees aren't free. A bill can sit with one for months,"
+    },
+    {
+     "t0": 171.001,
+     "t1": 172.324,
+     "text": "while the project waits."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_33",
+   "wav": "p2_33",
+   "off": 0.0,
+   "dur": 5.831,
+   "t0": 172.624,
+   "t1": 178.455,
+   "sec": "S6",
+   "kind": "fact",
+   "sub": "The government's answer to the committee demand: every rule made under this law will be laid before Parliament.",
+   "chunks": [
+    {
+     "t0": 172.624,
+     "t1": 175.168,
+     "text": "The government's answer to the committee demand:"
+    },
+    {
+     "t0": 175.168,
+     "t1": 178.455,
+     "text": "every rule made under this law will be laid before Parliament."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_34",
+   "wav": "p2_34",
+   "off": 0.0,
+   "dur": 7.653,
+   "t0": 178.755,
+   "t1": 186.408,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "And Parliament did debate it. Nearly five hours in the Lok Sabha. The majority voted yes. That's democracy working, they'd say.",
+   "chunks": [
+    {
+     "t0": 178.755,
+     "t1": 180.53,
+     "text": "And Parliament did debate it."
+    },
+    {
+     "t0": 180.53,
+     "t1": 182.673,
+     "text": "Nearly five hours in the Lok Sabha."
+    },
+    {
+     "t0": 182.673,
+     "t1": 186.408,
+     "text": "The majority voted yes. That's democracy working, they'd say."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_35",
+   "wav": "p2_35",
+   "off": 0.0,
+   "dur": 4.359,
+   "t0": 186.708,
+   "t1": 191.067,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Their case, in one line: you don't send a bullet train to a committee and wait a year.",
+   "chunks": [
+    {
+     "t0": 186.708,
+     "t1": 189.734,
+     "text": "Their case, in one line: you don't send a bullet train to a"
+    },
+    {
+     "t0": 189.734,
+     "t1": 191.067,
+     "text": "committee and wait a year."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_36",
+   "wav": "p2_36",
+   "off": 0.0,
+   "dur": 4.963,
+   "t0": 191.667,
+   "t1": 196.63,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Here's what I concede. The old Act doesn't fit a bullet train. A new framework was needed.",
+   "chunks": [
+    {
+     "t0": 191.667,
+     "t1": 195.124,
+     "text": "Here's what I concede. The old Act doesn't fit a bullet train."
+    },
+    {
+     "t0": 195.124,
+     "t1": 196.63,
+     "text": "A new framework was needed."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_37",
+   "wav": "p2_37",
+   "off": 0.0,
+   "dur": 3.958,
+   "t0": 196.93,
+   "t1": 200.888,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "And the minister may well be right that this is about technology, not a sale.",
+   "chunks": [
+    {
+     "t0": 196.93,
+     "t1": 199.69,
+     "text": "And the minister may well be right that this is about"
+    },
+    {
+     "t0": 199.69,
+     "t1": 200.888,
+     "text": "technology, not a sale."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_38",
+   "wav": "p2_38",
+   "off": 0.0,
+   "dur": 7.043,
+   "t0": 201.188,
+   "t1": 208.231,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Here's my problem. Laying rules before Parliament means putting them on the table. It doesn't mean anyone has to debate them.",
+   "chunks": [
+    {
+     "t0": 201.188,
+     "t1": 204.766,
+     "text": "Here's my problem. Laying rules before Parliament means putting"
+    },
+    {
+     "t0": 204.766,
+     "t1": 208.231,
+     "text": "them on the table. It doesn't mean anyone has to debate them."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_39",
+   "wav": "p2_39",
+   "off": 0.0,
+   "dur": 5.875,
+   "t0": 208.531,
+   "t1": 214.406,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "And the fix I'm asking for doesn't take a year. It takes one list. The sections nobody can switch off.",
+   "chunks": [
+    {
+     "t0": 208.531,
+     "t1": 211.265,
+     "text": "And the fix I'm asking for doesn't take a year."
+    },
+    {
+     "t0": 211.265,
+     "t1": 214.406,
+     "text": "It takes one list. The sections nobody can switch off."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_40",
+   "wav": "p2_40",
+   "off": 0.0,
+   "dur": 5.781,
+   "t0": 214.706,
+   "t1": 220.487,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "The 1961 committee took three months over a bill about lost goods. I'd settle for three weeks.",
+   "chunks": [
+    {
+     "t0": 214.706,
+     "t1": 218.374,
+     "text": "The 1961 committee took three months over a bill about lost"
+    },
+    {
+     "t0": 218.374,
+     "t1": 220.487,
+     "text": "goods. I'd settle for three weeks."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_41",
+   "wav": "p2_41",
+   "off": 0.0,
+   "dur": 1.79,
+   "t0": 220.787,
+   "t1": 222.577,
+   "sec": "S6",
+   "kind": "joke",
+   "sub": "The bullet train would not have noticed.",
+   "chunks": [
+    {
+     "t0": 220.787,
+     "t1": 222.577,
+     "text": "The bullet train would not have noticed."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_42",
+   "wav": "p2_42",
+   "off": 0.0,
+   "dur": 8.34,
+   "t0": 223.177,
+   "t1": 231.517,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "What would change my mind? If the first notification and its rules arrive with those protections already in them, and Parliament gets to debate them.",
+   "chunks": [
+    {
+     "t0": 223.177,
+     "t1": 226.581,
+     "text": "What would change my mind? If the first notification and its"
+    },
+    {
+     "t0": 226.581,
+     "t1": 229.758,
+     "text": "rules arrive with those protections already in them, and"
+    },
+    {
+     "t0": 229.758,
+     "t1": 231.517,
+     "text": "Parliament gets to debate them."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_43",
+   "wav": "p2_43",
+   "off": 0.0,
+   "dur": 1.803,
+   "t0": 231.817,
+   "t1": 233.62,
+   "sec": "S6",
+   "kind": "opinion",
+   "sub": "Then I'd happily say I was too worried.",
+   "chunks": [
+    {
+     "t0": 231.817,
+     "t1": 233.62,
+     "text": "Then I'd happily say I was too worried."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_44",
+   "wav": "p2_44",
+   "off": 0.0,
+   "dur": 3.314,
+   "t0": 234.22,
+   "t1": 237.534,
+   "sec": "S7",
+   "kind": "bridge",
+   "sub": "So what should happen now? The good news is, it isn't too late.",
+   "chunks": [
+    {
+     "t0": 234.22,
+     "t1": 237.534,
+     "text": "So what should happen now? The good news is, it isn't too late."
+    }
+   ],
+   "gap": 0.3,
+   "chapter": {
+    "n": 6,
+    "title": "Fence the cheque before anyone cashes it"
+   }
+  },
+  {
+   "id": "p2_45",
+   "wav": "p2_45",
+   "off": 0.0,
+   "dur": 2.673,
+   "t0": 237.834,
+   "t1": 240.507,
+   "sec": "S7",
+   "kind": "fact",
+   "sub": "The President has now signed the bill. It's an Act.",
+   "chunks": [
+    {
+     "t0": 237.834,
+     "t1": 240.507,
+     "text": "The President has now signed the bill. It's an Act."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_46",
+   "wav": "p2_46",
+   "off": 0.0,
+   "dur": 7.991,
+   "t0": 240.807,
+   "t1": 248.798,
+   "sec": "S7",
+   "kind": "fact",
+   "sub": "But the notified railway powers only matter once the government notifies a railway. And no notified railway has been reported yet.",
+   "chunks": [
+    {
+     "t0": 240.807,
+     "t1": 244.71,
+     "text": "But the notified railway powers only matter once the government"
+    },
+    {
+     "t0": 244.71,
+     "t1": 248.798,
+     "text": "notifies a railway. And no notified railway has been reported yet."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_47",
+   "wav": "p2_47",
+   "off": 0.0,
+   "dur": 7.054,
+   "t0": 249.098,
+   "t1": 256.152,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "So, three things. First, before any railway is notified, send the draft rules to the Standing Committee on Railways.",
+   "chunks": [
+    {
+     "t0": 249.098,
+     "t1": 252.84,
+     "text": "So, three things. First, before any railway is notified, send"
+    },
+    {
+     "t0": 252.84,
+     "t1": 256.152,
+     "text": "the draft rules to the Standing Committee on Railways."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_48",
+   "wav": "p2_48",
+   "off": 0.0,
+   "dur": 6.825,
+   "t0": 256.452,
+   "t1": 263.277,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Second, in the next session, amend Section 2C with a short list of protections no notification can touch.",
+   "chunks": [
+    {
+     "t0": 256.452,
+     "t1": 260.586,
+     "text": "Second, in the next session, amend Section 2C with a short list"
+    },
+    {
+     "t0": 260.586,
+     "t1": 263.277,
+     "text": "of protections no notification can touch."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_49",
+   "wav": "p2_49",
+   "off": 0.0,
+   "dur": 5.451,
+   "t0": 263.577,
+   "t1": 269.028,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Compensation for passengers. Accident inquiries. The stone-pelting penalties themselves.",
+   "chunks": [
+    {
+     "t0": 263.577,
+     "t1": 266.584,
+     "text": "Compensation for passengers. Accident inquiries."
+    },
+    {
+     "t0": 266.584,
+     "t1": 269.028,
+     "text": "The stone-pelting penalties themselves."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_50",
+   "wav": "p2_50",
+   "off": 0.0,
+   "dur": 7.108,
+   "t0": 269.328,
+   "t1": 276.436,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Third, every notification should say, in plain words, which sections it switches off and why. And Parliament should debate it.",
+   "chunks": [
+    {
+     "t0": 269.328,
+     "t1": 272.71,
+     "text": "Third, every notification should say, in plain words, which"
+    },
+    {
+     "t0": 272.71,
+     "t1": 274.602,
+     "text": "sections it switches off and why."
+    },
+    {
+     "t0": 274.602,
+     "t1": 276.436,
+     "text": "And Parliament should debate it."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_51",
+   "wav": "p2_51",
+   "off": 0.0,
+   "dur": 6.638,
+   "t0": 276.736,
+   "t1": 283.374,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "And if the opposition is serious about this, it should table that amendment next session, not just walk out of the last one.",
+   "chunks": [
+    {
+     "t0": 276.736,
+     "t1": 279.974,
+     "text": "And if the opposition is serious about this, it should table"
+    },
+    {
+     "t0": 279.974,
+     "t1": 283.374,
+     "text": "that amendment next session, not just walk out of the last one."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_52",
+   "wav": "p2_52",
+   "off": 0.0,
+   "dur": 4.884,
+   "t0": 283.674,
+   "t1": 288.558,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "None of that slows a single train. All of it protects the passenger who'll be sitting on one.",
+   "chunks": [
+    {
+     "t0": 283.674,
+     "t1": 285.479,
+     "text": "None of that slows a single train."
+    },
+    {
+     "t0": 285.479,
+     "t1": 288.558,
+     "text": "All of it protects the passenger who'll be sitting on one."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_53",
+   "wav": "p2_53",
+   "off": 0.0,
+   "dur": 5.217,
+   "t0": 289.158,
+   "t1": 294.375,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "So here's where I land. The stone-throwers got what they deserved. A fine they'll actually feel.",
+   "chunks": [
+    {
+     "t0": 289.158,
+     "t1": 292.233,
+     "text": "So here's where I land. The stone-throwers got what they"
+    },
+    {
+     "t0": 292.233,
+     "t1": 294.375,
+     "text": "deserved. A fine they'll actually feel."
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_54",
+   "wav": "p2_54",
+   "off": 0.0,
+   "dur": 7.932,
+   "t0": 294.675,
+   "t1": 302.607,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "But Parliament gave away something it shouldn't have. A power with no fence around it, in less than two days, without a committee reading a word of it.",
+   "chunks": [
+    {
+     "t0": 294.675,
+     "t1": 297.496,
+     "text": "But Parliament gave away something it shouldn't have."
+    },
+    {
+     "t0": 297.496,
+     "t1": 300.85,
+     "text": "A power with no fence around it, in less than two days, without"
+    },
+    {
+     "t0": 300.85,
+     "t1": 302.607,
+     "text": "a committee reading a word of it."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_55",
+   "wav": "p2_55",
+   "off": 0.0,
+   "dur": 2.486,
+   "t0": 303.207,
+   "t1": 305.693,
+   "sec": "S7",
+   "kind": "opinion",
+   "sub": "Fine the stone-throwers. Fence the blank cheque.",
+   "chunks": [
+    {
+     "t0": 303.207,
+     "t1": 305.693,
+     "text": "Fine the stone-throwers. Fence the blank cheque."
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "id": "p2_56",
+   "wav": "p2_56",
+   "off": 0.0,
+   "dur": 6.996,
+   "t0": 306.293,
+   "t1": 313.289,
+   "sec": "S7",
+   "kind": "bridge",
+   "sub": "Now, I'd like to hear from people who disagree. Should Parliament be allowed to pass a bill like this in two days, without a committee?",
+   "chunks": [
+    {
+     "t0": 306.293,
+     "t1": 308.765,
+     "text": "Now, I'd like to hear from people who disagree."
+    },
+    {
+     "t0": 308.765,
+     "t1": 311.921,
+     "text": "Should Parliament be allowed to pass a bill like this in two"
+    },
+    {
+     "t0": 311.921,
+     "t1": 313.289,
+     "text": "days, without a committee?"
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "id": "p2_57",
+   "wav": "p2_57",
+   "off": 0.0,
+   "dur": 3.069,
+   "t0": 313.589,
+   "t1": 316.658,
+   "sec": "S7",
+   "kind": "bridge",
+   "sub": "And if not, where would you draw the line? Tell me in the comments.",
+   "chunks": [
+    {
+     "t0": 313.589,
+     "t1": 315.542,
+     "text": "And if not, where would you draw the line?"
+    },
+    {
+     "t0": 315.542,
+     "t1": 316.658,
+     "text": "Tell me in the comments."
+    }
+   ],
+   "gap": 0.8
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+ls_chamber	File:View of Lok Sabha chamber in the New Parliament building, New Delhi.jpg	0
+rs_chamber	File:New Rajya Sabha chamber in the New Parliament building.jpg	0
+ws_2026	File:The Prime Minister of Bharat, Shri Narendra Damodardas Modi addressing the media ahead of Parliament’s Winter Session at Parliament House, in New Delhi on December 21, 2026.jpg	1920
+parl_1926	File:Parliament House, British India (1926).png	0
+parl_2009	File:A view of an illuminated Parliament House on the occasion of 60th Republic Day celebrations, in New Delhi on January 26, 2009.jpg	0
